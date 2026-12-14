@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "v1.7";
+  const APP_VERSION = "v1.8";
   const BASE_QUESTIONS = window.ICM_QUESTIONS || [];
   const TOPICS = window.ICM_TOPICS || [];
   const CLUSTERS = window.ICM_CLUSTERS || [];

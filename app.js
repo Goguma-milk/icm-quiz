@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "v1.10";
+  const APP_VERSION = "v1.11";
   const BASE_QUESTIONS = window.ICM_QUESTIONS || [];
   const TOPICS = window.ICM_TOPICS || [];
   const CLUSTERS = window.ICM_CLUSTERS || [];
@@ -44,6 +44,7 @@
   let currentIdx = 0;
   let currentSelections = {}; // qid -> number[] (session selection before submit for multi-select, or currently shown)
   let choicePerms = {}; // qid -> number[] (original indices in displayed order)
+  let sessionAnswered = {}; // qid -> { selected: number[], isCorrect: boolean|null, revealed: boolean }
   let clusterOpen = false;
   let currentView = "home"; // "home" | "quiz"
   let homeTab = "topics"; // "topics" | "professors" | "years"
@@ -236,6 +237,12 @@
     $("quizColRight").scrollTop = 0;
   }
 
+  function resetQuizSession() {
+    sessionAnswered = {};
+    currentSelections = {};
+    choicePerms = {};
+  }
+
   function showHomeView(opts = {}) {
     closeLightbox();
     document.querySelectorAll(".modal").forEach((m) => m.classList.add("hidden"));
@@ -250,6 +257,7 @@
     }
 
     currentView = "home";
+    resetQuizSession();
     document.body.classList.add("view-home");
     document.body.classList.remove("view-quiz");
     closeMobileSidebar();
@@ -265,6 +273,9 @@
   function showQuizView(opts = {}) {
     const wasHome = currentView !== "quiz";
     currentView = "quiz";
+    if (wasHome) {
+      resetQuizSession();
+    }
     document.body.classList.add("view-quiz");
     document.body.classList.remove("view-home");
     $("homeView").classList.add("hidden");
@@ -308,6 +319,7 @@
     syncFilterControlsFromState();
     clusterOpen = false;
     memoMobileExpanded = false;
+    resetQuizSession();
     showQuizView();
     rebuildFilteredList(true);
     resetQuizColumnScroll();
@@ -955,7 +967,10 @@
     // Progress & History meta
     $("qCounter").textContent = `${currentIdx + 1} / ${filteredIds.length}`;
     const histParts = [];
-    if (prog.attempts > 0) histParts.push(`시도 ${prog.attempts}회`);
+    if (prog.attempts > 0) {
+      const lastLabel = prog.lastCorrect === true ? "직전 정답" : prog.lastCorrect === false ? "직전 오답" : "";
+      histParts.push(`시도 ${prog.attempts}회${lastLabel ? ` (${lastLabel})` : ""}`);
+    }
     if (prog.wrongCount > 0) histParts.push(`누적 오답 ${prog.wrongCount}회`);
     $("qHistoryMeta").textContent = histParts.join(" · ");
 
@@ -967,9 +982,10 @@
     $("noAnswerBanner").classList.toggle("hidden", !q.noAnswer);
     $("noAnswerReasonText").textContent = q.noAnswerReason || "원본 자료에 정답 정보가 누락되어 있습니다.";
 
-    // Choices
-    const isAnswered = !q.noAnswer && prog.revealed && prog.lastSelected.length > 0;
-    const isNoAnsRevealed = q.noAnswer && prog.revealed;
+    // Choices (locked/revealed per current quiz session so revisiting from Home allows re-solving)
+    const sess = sessionAnswered[qid];
+    const isAnswered = !q.noAnswer && Boolean(sess && sess.revealed && sess.selected && sess.selected.length > 0);
+    const isNoAnsRevealed = q.noAnswer && Boolean(sess && sess.revealed);
 
     const order = getChoiceOrder(q);
     const choicesHint = $("choicesHint");
@@ -984,7 +1000,7 @@
     }
 
     const pendingSel = currentSelections[qid] || [];
-    const activeSel = isAnswered ? prog.lastSelected : pendingSel;
+    const activeSel = isAnswered ? sess.selected : pendingSel;
     const ansSet = new Set(q.answers || []);
 
     const listEl = $("choicesList");
@@ -1053,7 +1069,7 @@
           .map((origIdx, dispIdx) => (ansSet.has(origIdx) ? dispIdx + 1 : null))
           .filter((x) => x !== null)
           .join(", ");
-        if (prog.lastCorrect) {
+        if (sess && sess.isCorrect) {
           resBanner.className = "result-banner ok";
           resBanner.textContent = `✓ 정답입니다! (정답: ${dispCorrectNums}번)`;
         } else {
@@ -1166,8 +1182,8 @@
 
   function handleChoiceClick(q, origIdx) {
     const qid = q.id;
-    const prog = getProg(qid);
-    if (q.noAnswer || (prog.revealed && prog.lastSelected.length > 0)) return;
+    const sess = sessionAnswered[qid];
+    if (q.noAnswer || (sess && sess.revealed && sess.selected && sess.selected.length > 0)) return;
 
     if (q.multiSelect) {
       const cur = currentSelections[qid] ? [...currentSelections[qid]] : [];
@@ -1185,6 +1201,11 @@
     if (!selectedIndices.length) return;
     const isCorrect = arraysEqualAsSet(selectedIndices, q.answers || []);
     const prev = getProg(q.id);
+    sessionAnswered[q.id] = {
+      selected: selectedIndices.slice(),
+      isCorrect,
+      revealed: true,
+    };
     setProg(q.id, {
       attempts: prev.attempts + 1,
       wrongCount: isCorrect ? prev.wrongCount : prev.wrongCount + 1,
@@ -1413,6 +1434,7 @@
         $("chkShuffleChoices").checked = prefs.shuffleChoices;
         updateOrderBtnUI();
         populateDropdowns();
+        resetQuizSession();
         rebuildFilteredList(false);
         if (currentView === "home") renderHomeView();
         $("backupModal").classList.add("hidden");
@@ -1632,14 +1654,19 @@
 
     $("btnRevealNoAns").addEventListener("click", () => {
       const q = getQuestionById(filteredIds[currentIdx]);
+      sessionAnswered[q.id] = {
+        selected: [],
+        isCorrect: null,
+        revealed: true,
+      };
       setProg(q.id, { revealed: true });
+      updateCountersOnly();
       renderCurrentQuestion();
     });
 
     $("btnRetryCurrent").addEventListener("click", () => {
       const q = getQuestionById(filteredIds[currentIdx]);
-      const prev = getProg(q.id);
-      setProg(q.id, { lastSelected: [], revealed: false, lastCorrect: prev.lastCorrect });
+      delete sessionAnswered[q.id];
       delete choicePerms[q.id];
       delete currentSelections[q.id];
       renderCurrentQuestion();
@@ -1727,6 +1754,7 @@
         userState.progress = {};
         userState.bookmarks = {};
         saveState();
+        resetQuizSession();
         $("backupModal").classList.add("hidden");
         rebuildFilteredList(true);
         if (currentView === "home") renderHomeView();
@@ -1738,6 +1766,7 @@
         userEdits = {};
         saveState();
         saveEdits();
+        resetQuizSession();
         $("backupModal").classList.add("hidden");
         populateDropdowns();
         rebuildFilteredList(true);
@@ -1853,8 +1882,9 @@
       if (!filteredIds.length) return;
 
       const q = getQuestionById(filteredIds[currentIdx]);
-      const prog = getProg(q.id);
-      const isAnswered = !q.noAnswer && prog.revealed && prog.lastSelected.length > 0;
+      const sess = sessionAnswered[q.id];
+      const isAnswered = !q.noAnswer && Boolean(sess && sess.revealed && sess.selected && sess.selected.length > 0);
+      const isNoAnsRevealed = q.noAnswer && Boolean(sess && sess.revealed);
 
       if (e.key >= "1" && e.key <= "5") {
         const dispIdx = Number(e.key) - 1;
@@ -1867,7 +1897,7 @@
         e.preventDefault();
         if (q.multiSelect && !q.noAnswer && !isAnswered) {
           $("btnSubmitMulti").click();
-        } else if (q.noAnswer && !prog.revealed) {
+        } else if (q.noAnswer && !isNoAnsRevealed) {
           $("btnRevealNoAns").click();
         } else if (currentIdx < filteredIds.length - 1) {
           $("btnNext").click();

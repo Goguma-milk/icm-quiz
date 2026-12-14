@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>임상의학입문 족보 마스터 (2021–2025)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top App Bar -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="btnToggleSidebar" class="icon-btn hidden" title="필터 사이드바 열기/닫기" aria-label="필터 사이드바">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <button id="btnBackHome" class="btn btn-sm btn-outline hidden" title="홈 화면으로 돌아가기 (H)">← 홈</button>
+      <div id="btnBrandHome" class="brand" role="button" tabindex="0" title="홈으로 이동">
+        <span class="brand-badge">ICM</span>
+        <div>
+          <div class="brand-title-row">
+            <h1 class="brand-title">임상의학입문 족보 퀴즈</h1>
+            <span id="appVersionBadge" class="version-badge" title="현재 프로그램 버전">v1.5</span>
+          </div>
+          <span class="brand-sub">2021–2025 기출 · 2026 시간표 기준</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="topbar-stats" id="topbarStats">
+      <span class="stat-pill" id="statSolved">풀이 0/0</span>
+      <span class="stat-pill stat-acc" id="statAccuracy">정답률 -%</span>
+      <span class="stat-pill stat-wrong" id="statWrongCount">오답 0</span>
+    </div>
+
+    <div class="topbar-actions">
+      <label class="toggle-chip" title="선지 순서 랜덤 섞기 (번호 암기 방지)">
+        <input type="checkbox" id="chkShuffleChoices" />
+        <span>선지 섞기</span>
+      </label>
+      <button id="btnOrderToggle" class="btn btn-sm btn-ghost" title="출제 순서 전환 (순서대로 / 랜덤)">
+        <span id="orderLabel">순서대로</span>
+      </button>
+      <button id="btnReshuffle" class="btn btn-sm btn-ghost hidden" title="랜덤 순서 다시 섞기">↻</button>
+      <button id="btnOpenBackup" class="btn btn-sm btn-ghost" title="학습 기록 백업 및 복원">백업/복원</button>
+      <button id="btnOpenShortcuts" class="btn btn-sm btn-ghost" title="키보드 단축키 (?)">?</button>
+      <button id="btnThemeToggle" class="icon-btn" title="라이트/다크 모드 전환" aria-label="테마 전환">
+        <span id="themeIcon">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Home Screen -->
+  <section id="homeView" class="home-view">
+    <div class="home-hero">
+      <div class="home-hero-main">
+        <div class="home-hero-eyebrow">2026 시간표 · 2021–2025 기출 완전 수록</div>
+        <h2 class="home-hero-title">임상의학입문 족보 학습 홈</h2>
+        <p class="home-hero-sub" id="homeProgressText">전체 학습 현황을 불러오는 중...</p>
+        <div class="progress-track progress-track-lg">
+          <div id="homeProgressFill" class="progress-fill" style="width: 0%"></div>
+        </div>
+      </div>
+      <div class="home-quick-actions">
+        <button id="homeQuickAll" class="quick-btn quick-btn-primary" type="button">
+          <span>전체 풀기</span>
+          <span class="cnt" id="hqAllCnt">0</span>
+        </button>
+        <button id="homeQuickUnsolved" class="quick-btn" type="button">
+          <span>미풀이</span>
+          <span class="cnt" id="hqUnsolvedCnt">0</span>
+        </button>
+        <button id="homeQuickWrong" class="quick-btn quick-btn-wrong" type="button">
+          <span>오답노트</span>
+          <span class="cnt" id="hqWrongCnt">0</span>
+        </button>
+        <button id="homeQuickBookmarked" class="quick-btn" type="button">
+          <span>북마크 ★</span>
+          <span class="cnt" id="hqBookmarkedCnt">0</span>
+        </button>
+        <button id="homeQuickFrequent" class="quick-btn" type="button">
+          <span>고빈도 🔥</span>
+          <span class="cnt" id="hqFrequentCnt">0</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="home-controls">
+      <div id="homeTabRow" class="home-tabs" role="tablist">
+        <button type="button" class="home-tab active" data-home-tab="topics" role="tab">
+          강의별 <span class="cnt" id="htTopicCnt">0</span>
+        </button>
+        <button type="button" class="home-tab" data-home-tab="professors" role="tab">
+          교수별 <span class="cnt" id="htProfCnt">0</span>
+        </button>
+        <button type="button" class="home-tab" data-home-tab="years" role="tab">
+          연도별 <span class="cnt" id="htYearCnt">0</span>
+        </button>
+        <button type="button" class="home-tab" data-home-tab="matrix" role="tab">
+          출제 현황
+        </button>
+      </div>
+      <div class="home-search-wrap">
+        <input type="search" id="homeSearchInput" class="input home-search" placeholder="강의명, 번호, 교수님, 진료과 검색..." />
+      </div>
+    </div>
+
+    <div id="homeGrid" class="home-grid"></div>
+    <div id="homeMatrixWrap" class="home-matrix-wrap hidden"></div>
+    <div id="homeEmptyState" class="empty-state hidden">
+      <div class="empty-icon">🔍</div>
+      <h2>검색 조건에 맞는 블럭이 없습니다</h2>
+      <p>검색어를 지우거나 다른 탭(강의별 · 교수별 · 연도별)을 확인해 보세요.</p>
+      <button id="btnHomeResetSearch" class="btn btn-primary" type="button">검색어 지우기</button>
+    </div>
+  </section>
+
+  <div id="quizLayout" class="layout hidden">
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
+
+    <!-- Left Filter Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-inner">
+        <!-- Search -->
+        <div class="filter-group">
+          <label class="filter-label" for="searchInput">키워드 검색</label>
+          <div class="search-wrap">
+            <input type="search" id="searchInput" class="input" placeholder="문제, 선지, 해설, 메모, 번호(2025-17)..." />
+          </div>
+        </div>
+
+        <!-- Study Status Mode -->
+        <div class="filter-group">
+          <span class="filter-label">학습 모드</span>
+          <div class="status-grid" id="statusTabs">
+            <button class="status-btn active" data-status="all">전체 <span class="cnt" data-cnt="all">0</span></button>
+            <button class="status-btn" data-status="unsolved">미풀이 <span class="cnt" data-cnt="unsolved">0</span></button>
+            <button class="status-btn" data-status="wrong">오답노트 <span class="cnt" data-cnt="wrong">0</span></button>
+            <button class="status-btn" data-status="weak">취약 문항 <span class="cnt" data-cnt="weak">0</span></button>
+            <button class="status-btn" data-status="bookmarked">북마크 ★ <span class="cnt" data-cnt="bookmarked">0</span></button>
+            <button class="status-btn" data-status="frequent">고빈도(2회+) <span class="cnt" data-cnt="frequent">0</span></button>
+          </div>
+        </div>
+
+        <!-- Year Filter -->
+        <div class="filter-group">
+          <span class="filter-label">출제 연도</span>
+          <div class="chip-row" id="yearFilterRow">
+            <button class="chip active" data-year="all">전체</button>
+            <button class="chip" data-year="2021">2021</button>
+            <button class="chip" data-year="2022">2022</button>
+            <button class="chip" data-year="2023">2023</button>
+            <button class="chip" data-year="2024">2024</button>
+            <button class="chip" data-year="2025">2025</button>
+          </div>
+        </div>
+
+        <!-- Topic Filter (2026 Schedule 1-31) -->
+        <div class="filter-group">
+          <label class="filter-label" for="topicSelect">2026 수업 번호 / 주제</label>
+          <select id="topicSelect" class="select"></select>
+        </div>
+
+        <!-- Professor Filter -->
+        <div class="filter-group">
+          <label class="filter-label" for="profSelect">2026 담당 교수님</label>
+          <select id="profSelect" class="select"></select>
+        </div>
+
+        <!-- Special Tags Inclusion/Exclusion -->
+        <div class="filter-group">
+          <span class="filter-label">특수 문항 필터</span>
+          <div class="tag-filter-list" id="specialTagFilters">
+            <label class="tag-check">
+              <input type="checkbox" data-tag="영상누락/정답없음" checked />
+              <span>영상누락/정답없음 포함</span>
+            </label>
+            <label class="tag-check">
+              <input type="checkbox" data-tag="복수정답" checked />
+              <span>복수정답 포함</span>
+            </label>
+            <label class="tag-check">
+              <input type="checkbox" data-tag="AI 추정" checked />
+              <span>2025 AI 추정 포함</span>
+            </label>
+            <label class="tag-check">
+              <input type="checkbox" data-tag="2026 미편성" checked />
+              <span>2026 미편성 포함</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="filter-actions">
+          <button id="btnResetFilters" class="btn btn-sm btn-outline full-width">필터 초기화</button>
+        </div>
+
+        <!-- Quick Question Grid -->
+        <div class="filter-group">
+          <div class="filter-label-row">
+            <span class="filter-label">문항 목록 (<span id="filteredCountLabel">0</span>)</span>
+          </div>
+          <div id="questionGrid" class="q-grid"></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Study Area -->
+    <main class="main">
+      <div id="quizContextBar" class="quiz-context-bar">
+        <div class="quiz-context-info">
+          <span id="quizContextTitle" class="quiz-context-title">전체 문항</span>
+          <span id="quizContextMeta" class="quiz-context-meta"></span>
+        </div>
+        <button id="btnContextHome" class="btn btn-sm btn-outline" type="button">← 홈으로</button>
+      </div>
+
+      <div id="emptyState" class="empty-state hidden">
+        <div class="empty-icon">🔍</div>
+        <h2>조건에 맞는 문항이 없습니다</h2>
+        <p>필터나 검색어를 조정하거나 필터 초기화를 눌러보세요.</p>
+        <button id="btnEmptyReset" class="btn btn-primary">필터 초기화</button>
+      </div>
+
+      <article id="quizCard" class="quiz-card">
+        <!-- Card Meta Bar -->
+        <div class="card-header">
+          <div class="card-badges" id="cardBadges"></div>
+          <div class="card-header-actions">
+            <button id="btnBookmark" class="icon-btn bookmark-btn" title="북마크 (B)" aria-label="북마크">☆</button>
+            <button id="btnEditQuestion" class="btn btn-sm btn-ghost" title="문항/정답/해설 편집">✏️ 편집</button>
+          </div>
+        </div>
+
+        <!-- Topic & Cluster Bar -->
+        <div class="card-submeta">
+          <span id="cardTopicLabel" class="topic-text"></span>
+          <button id="btnClusterToggle" class="cluster-btn hidden" title="중복·유사 기출 묶어보기"></button>
+        </div>
+
+        <!-- Expandable Cluster Comparison Panel -->
+        <section id="clusterPanel" class="cluster-panel hidden">
+          <div class="cluster-panel-head">
+            <strong id="clusterPanelTitle">유사 기출 모음</strong>
+            <button id="btnCloseCluster" class="btn btn-xs btn-ghost">접기</button>
+          </div>
+          <div id="clusterList" class="cluster-list"></div>
+        </section>
+
+        <!-- Question Body -->
+        <section class="question-body">
+          <div class="q-progress-row">
+            <span id="qCounter" class="q-counter">1 / 1</span>
+            <span id="qHistoryMeta" class="q-history-meta"></span>
+          </div>
+          <div id="questionText" class="question-text"></div>
+          <div id="questionImages" class="image-gallery"></div>
+        </section>
+
+        <!-- No-Answer Notice Banner -->
+        <div id="noAnswerBanner" class="notice-banner hidden">
+          <span class="notice-icon">ℹ️</span>
+          <div>
+            <strong>정답 미확정 문항</strong>
+            <p id="noAnswerReasonText"></p>
+          </div>
+        </div>
+
+        <!-- Choices -->
+        <section id="choicesSection" class="choices-section">
+          <div id="choicesHint" class="choices-hint hidden"></div>
+          <div id="choicesList" class="choices-list"></div>
+          <div id="multiSubmitWrap" class="multi-submit-wrap hidden">
+            <button id="btnSubmitMulti" class="btn btn-primary">정답 확인 (Enter)</button>
+          </div>
+          <div id="revealNoAnsWrap" class="multi-submit-wrap hidden">
+            <button id="btnRevealNoAns" class="btn btn-primary">해설 / 강의록 슬라이드 보기 (Enter)</button>
+          </div>
+        </section>
+
+        <!-- Result & Explanation Panel -->
+        <section id="explanationSection" class="explanation-section hidden">
+          <div id="resultBanner" class="result-banner"></div>
+          <div class="exp-header">
+            <span class="exp-title">해설 및 참고자료</span>
+            <span id="expSourceBadge" class="badge"></span>
+          </div>
+          <div id="explanationText" class="explanation-text"></div>
+          <div id="explanationImages" class="image-gallery"></div>
+        </section>
+
+        <!-- Personal Memo -->
+        <section class="memo-section">
+          <div class="memo-header">
+            <label for="memoTextarea" class="memo-title">📝 개인 메모 (M)</label>
+            <span id="memoStatus" class="memo-status"></span>
+          </div>
+          <textarea id="memoTextarea" class="memo-input" rows="2" placeholder="헷갈리는 포인트, 암기법, 교수님 강조 사항을 기록하세요..."></textarea>
+        </section>
+
+        <!-- Card Footer Navigation -->
+        <footer class="card-footer">
+          <div class="footer-left">
+            <button id="btnPrev" class="btn btn-outline">← 이전</button>
+            <button id="btnRetryCurrent" class="btn btn-ghost hidden">↻ 다시 풀기</button>
+            <button id="btnClearWrong" class="btn btn-ghost hidden">✓ 오답노트 해제</button>
+          </div>
+          <div class="footer-right">
+            <span id="sourceRefText" class="source-ref"></span>
+            <button id="btnNext" class="btn btn-primary">다음 →</button>
+          </div>
+        </footer>
+      </article>
+    </main>
+  </div>
+
+  <!-- Image Lightbox Modal (Mouse-Wheel Zoom + Pan) -->
+  <div id="lightboxModal" class="lightbox hidden" role="dialog" aria-modal="true">
+    <div class="lightbox-toolbar">
+      <span id="lightboxCaption" class="lightbox-caption"></span>
+      <div class="lightbox-controls">
+        <button id="btnZoomOut" class="lb-btn" title="축소">−</button>
+        <span id="zoomLevelText" class="lb-zoom-label">100%</span>
+        <button id="btnZoomIn" class="lb-btn" title="확대">+</button>
+        <button id="btnZoomReset" class="lb-btn" title="원래 크기">맞춤</button>
+        <button id="btnLbClose" class="lb-btn lb-close" title="닫기 (Esc)">✕</button>
+      </div>
+    </div>
+    <button id="btnLbPrev" class="lb-nav lb-prev" title="이전 이미지">‹</button>
+    <div id="lightboxViewport" class="lightbox-viewport">
+      <img id="lightboxImg" src="" alt="확대 이미지" draggable="false" />
+    </div>
+    <button id="btnLbNext" class="lb-nav lb-next" title="다음 이미지">›</button>
+    <div class="lightbox-hint">마우스 휠로 확대/축소 · 드래그로 이동 · 더블클릭으로 배율 전환 · Esc 닫기</div>
+  </div>
+
+  <!-- Inline Question Editor Modal -->
+  <div id="editorModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <h2>문항 편집 (<span id="editorQid"></span>)</h2>
+        <button class="icon-btn modal-close" data-close="editorModal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-row-3">
+          <div class="form-field">
+            <label for="edTopic">2026 수업 주제</label>
+            <select id="edTopic" class="select"></select>
+          </div>
+          <div class="form-field">
+            <label for="edProf">2026 담당 교수님</label>
+            <input type="text" id="edProf" class="input" />
+          </div>
+          <div class="form-field">
+            <label for="edExamProf">출제 당시 교수님</label>
+            <input type="text" id="edExamProf" class="input" />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="edQuestion">문제 지문</label>
+          <textarea id="edQuestion" class="textarea" rows="4"></textarea>
+        </div>
+        <div class="form-row-checks">
+          <label><input type="checkbox" id="edMultiSelect" /> 복수정답 문항</label>
+          <label><input type="checkbox" id="edNoAnswer" /> 정답 미확정(영상누락 등)</label>
+        </div>
+        <div class="form-field">
+          <label>선지 및 정답 체크</label>
+          <div id="edChoicesList" class="ed-choices-list"></div>
+        </div>
+        <div class="form-field">
+          <label for="edExplanation">해설</label>
+          <textarea id="edExplanation" class="textarea" rows="5"></textarea>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="btnEditorRestore" class="btn btn-outline">원본으로 복원</button>
+        <div class="modal-footer-right">
+          <button class="btn btn-ghost modal-close" data-close="editorModal">취소</button>
+          <button id="btnEditorSave" class="btn btn-primary">저장</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Backup / Restore Modal -->
+  <div id="backupModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2>학습 데이터 백업 및 복원</h2>
+        <button class="icon-btn modal-close" data-close="backupModal">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted-text">풀이 기록, 오답노트, 북마크, 개인 메모, 문항 수정 내역은 현재 브라우저에 자동 저장됩니다. 다른 기기로 옮기려면 JSON 파일로 내보내세요.</p>
+        <div id="backupSummary" class="backup-summary"></div>
+        <div class="backup-actions">
+          <button id="btnExportJson" class="btn btn-primary">📥 JSON 백업 내보내기</button>
+          <label class="btn btn-outline file-btn">
+            📤 JSON 백업 불러오기
+            <input type="file" id="inputImportJson" accept=".json,application/json" hidden />
+          </label>
+        </div>
+        <hr class="divider" />
+        <div class="danger-zone">
+          <div>
+            <strong>학습 기록 초기화</strong>
+            <p class="muted-text">풀이 기록, 오답노트, 북마크를 초기화합니다. (메모와 문항 수정은 유지 옵션 선택 가능)</p>
+          </div>
+          <div class="danger-btns">
+            <button id="btnResetProgressOnly" class="btn btn-sm btn-danger-outline">풀이·오답만 초기화</button>
+            <button id="btnResetAllUserData" class="btn btn-sm btn-danger">전체 초기화</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Keyboard Shortcuts Modal -->
+  <div id="shortcutsModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card modal-sm">
+      <div class="modal-header">
+        <h2>키보드 단축키</h2>
+        <button class="icon-btn modal-close" data-close="shortcutsModal">✕</button>
+      </div>
+      <div class="modal-body">
+        <ul class="shortcut-list">
+          <li><kbd>1</kbd> ~ <kbd>5</kbd> <span>선지 선택 (섞기 모드 시 화면 표시 순서 기준)</span></li>
+          <li><kbd>Enter</kbd> / <kbd>Space</kbd> <span>정답 확인 또는 다음 문제로 이동</span></li>
+          <li><kbd>←</kbd> / <kbd>→</kbd> <span>이전 / 다음 문제 이동</span></li>
+          <li><kbd>B</kbd> <span>현재 문항 북마크(★) 전환</span></li>
+          <li><kbd>M</kbd> <span>개인 메모 입력창 포커스</span></li>
+          <li><kbd>H</kbd> <span>홈 화면으로 돌아가기</span></li>
+          <li><kbd>Esc</kbd> <span>이미지 확대창 / 모달 닫기</span></li>
+          <li><kbd>?</kbd> <span>단축키 안내 열기</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/topics.js"></script>
+  <script src="data/questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

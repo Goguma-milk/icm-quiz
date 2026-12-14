@@ -1,0 +1,102 @@
+{
+  "2021-40": {
+    "choices": [
+      {"text": "1번 (이미지 심전도 참조 - 맥박 없음)", "image": null},
+      {"text": "2번 (이미지 심전도 참조 - 맥박 없음)", "image": null},
+      {"text": "3번 (이미지 심전도 참조 - 맥박 없음)", "image": null},
+      {"text": "4번 (이미지 심전도 참조 - 맥박 있음)", "image": null},
+      {"text": "5번 (이미지 심전도 참조 - 맥박 없음)", "image": null}
+    ]
+  },
+  "2021-58": {
+    "choices": [
+      {"text": "1번 (이미지 안저 사진 참조)", "image": null},
+      {"text": "2번 (이미지 안저 사진 참조)", "image": null},
+      {"text": "3번 (이미지 안저 사진 참조)", "image": null},
+      {"text": "4번 (이미지 안저 사진 참조)", "image": null},
+      {"text": "5번 (이미지 안저 사진 참조)", "image": null}
+    ]
+  },
+  "2021-64": {
+    "number": 64
+  },
+  "2021-65": {
+    "question": "검체의 양이 너무 적어 통상적인 고식적/전통적 방법으로는 병리진단을 위한 세포병리슬라이드를 만들 수 없는 소량의 체액(body fluid) 세포병리검체는 그 검체내의 미량의 세포성분을 원심침전법으로 직접 슬라이드상에 집중도말되게 하는 방법으로 세포병리슬라이들 제작한다. 다음 중 이 방법과 관계있는 것을 고르시오.",
+    "choices": [
+      {"text": "Fine-needle aspiration cytology", "image": null},
+      {"text": "Liquid-based cytology", "image": null},
+      {"text": "Conventional smear preparation", "image": null},
+      {"text": "Cytospin preparation", "image": null},
+      {"text": "Frozen section diagnosis", "image": null}
+    ]
+  },
+  "2021-66": {
+    "question": "임신 40+0주 임신부의 복부촉진 레오폴드 제 1방법에서 단단하고 자유롭게 움직이면서 뜬 느낌을 주는 태아 부위를 만질 수 있었다. 제 2 방법에서 단단하고 저항감 있는 태아 부위를 임신부의 좌측에서 만져졌다. 제 3방법에서 크고 울퉁불퉁한 부위를 만질 수 있었다. 태아 심박동 청취를 위해 도플러 부착 부위로 가장 적절한 위치는?",
+    "choices": [
+      {"text": "배꼽 부위", "image": null},
+      {"text": "배꼽 위 우측 자궁저부", "image": null},
+      {"text": "배꼽 위 좌측 자궁저부", "image": null},
+      {"text": "배꼽 아래 우측 자궁하부", "image": null},
+      {"text": "배꼽 아래 좌측 자궁하부", "image": null}
+    ]
+  },
+  "2022-38": {"answers": [2]},
+  "2022-39": {"answers": [0]},
+  "2022-40": {"answers": [1]},
+  "2022-43": {"answers": [3]},
+  "2022-45": {"answers": [4]},
+  "2022-48": {"answers": [0]},
+  "2022-49": {"answers": [2]},
+  "2022-52": {"answers": [0]},
+  "2022-59": {"answers": [4]},
+  "2024-05": {
+    "question": "환자가 구음 장애로 내원하였다. 혀를 내밀라고 했을 때 다음과 같은 이상 소견을 보였으며 이외의 이상 소견은 없었다. 병변의 위치와 발생 시기를 가장 알맞게 고른 것은?",
+    "choices": [
+      {"text": "좌측 7번 뇌신경, 하루전", "image": null},
+      {"text": "우측 9번 뇌신경, 하루전", "image": null},
+      {"text": "좌측 11번 뇌신경, 하루전 발생", "image": null},
+      {"text": "우측 12번 뇌신경, 6달전 발생", "image": null},
+      {"text": "좌측 12번 뇌신경, 하루전 발생", "image": null}
+    ],
+    "answers": [3]
+  },
+  "2024-09": {
+    "question": "다음은 손위생 방법에 대한 설명이다. 물과 비누를 이용한 손씻기(handwashing) 또는 알코올 손소독제를 이용한 손마찰(handrubbing)에 대한 다음 설명 중 바른 것은?",
+    "choices": [
+      {"text": "손씻기가 더 빠르다.", "image": null},
+      {"text": "손마찰이 더 효과적이다.", "image": null},
+      {"text": "손씻기 수행이 손마찰 수행보다 쉽다.", "image": null},
+      {"text": "눈에 보이는 오염물질이 묻었을 때 손마찰을 한다.", "image": null},
+      {"text": "손마찰로 Clostridioides difficile 감염 전파가 차단된다.", "image": null}
+    ]
+  },
+  "2024-10": {
+    "question": "73세 여환으로 전일 내린 눈길에 미끄러져 넘어지면서 우측 손목을 짚은 후 발생한 통증으로 응급실로 내원하였다. 우측 손목 부위에 심한 통증을 호소하였으며, 육안적으로 심한 부종이 관찰되었으나, 개방성 창상은 관찰되지 않았다. 응급실에서 시행한 X-ray 는 아래와 같았다. 다음 중 가장 적절한 정형외과적 응급처치는?",
+    "choices": [
+      {"text": "Long arm splint", "image": null},
+      {"text": "Sugar Tongue splint", "image": null},
+      {"text": "ulnar gutter splint", "image": null},
+      {"text": "Radial gutter splint", "image": null},
+      {"text": "Short arm splint", "image": null}
+    ]
+  },
+  "2024-19": {
+    "question": "suture needle point 의 도식이다. 장문합에 사용하는 바늘은?",
+    "choices": [
+      {"text": "1번 (이미지 바늘 도식 참조)", "image": null},
+      {"text": "2번 (이미지 바늘 도식 참조)", "image": null},
+      {"text": "3번 (이미지 바늘 도식 참조)", "image": null},
+      {"text": "4번 (이미지 바늘 도식 참조)", "image": null},
+      {"text": "5번 (이미지 바늘 도식 참조)", "image": null}
+    ]
+  },
+  "2024-28": {
+    "choices": [
+      {"text": "1번 (이미지 심전도 참조)", "image": null},
+      {"text": "2번 (이미지 심전도 참조)", "image": null},
+      {"text": "3번 (이미지 심전도 참조)", "image": null},
+      {"text": "4번 (이미지 심전도 참조)", "image": null},
+      {"text": "5번 (이미지 심전도 참조)", "image": null}
+    ]
+  }
+}

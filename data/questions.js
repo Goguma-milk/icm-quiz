@@ -12560,7 +12560,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 2번 (2022년 1번, 2023년 1번 동일 기출)\n• 보기 1: 주소(C.C)는 환자가 내원한 주된 이유와 기간을 최대한 명확하고 간결하게 기록합니다.\n• 보기 2 (맞음): 현병력(HPI)에는 주소의 발생 경과, 관련 주요 증상 및 주소와 직접 연관된 과거력을 시간순으로 상세히 기록합니다.\n• 보기 3: 계통 문진(ROS)은 환자가 호소하는 주관적 증상을 묻는 항목으로 Subjective 기록에 속합니다.\n• 보기 4: 제한된 진료 시간 내에서는 병력 청취로 얻은 정보를 토대로 관련 부위에 집중해 효율적으로 신체 검사를 시행합니다.\n• 보기 5: 유도 질문과 복수 질문은 환자의 답변을 왜곡할 수 있으므로 피하고, 증상이 모호할 때는 촉진·명료화 등의 면담 기법을 사용합니다.",
+    "explanation": "[강의록 반영] 정답: 2번 (2022-01, 2023-01 동일 기출)\n• 근거 강의록: `4. 병력청취와 신체검사, POMR (조진현).pdf` (p.8, p.9, p.10, p.16, p.20)\n• 보기 1 (틀림, p.9): 주소(C.C)는 환자가 내원한 주된 이유와 기간을 최대한 명확하고 **간결하게** 정리합니다.\n• 보기 2 (맞음, p.10): 현병력(P.I)은 **주소를 중심으로 증상을 자세히 정리**하고, **그와 관련된 과거력 및 특이사항**을 포함하여 기록합니다.\n• 보기 3 (틀림, p.16): 계통조사(R.O.S)는 환자가 호소하는 **주관적 증상**을 확인하는 기록(Subjective)입니다.\n• 보기 4 (틀림, p.20): 진료 시간이 부족할 경우 모든 부위를 억지로 검사하기보다 **중요한 부위 위주로 집중해** 신체 검사를 진행합니다.\n• 보기 5 (틀림, p.8): **유도 질문과 복수 질문은 피하는 것이 좋다**고 명시되어 있습니다(증상이 모호할 때는 촉진·명료화 등 사용).",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -12607,7 +12607,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 2번 Objective (2021-63, 2022-02, 2023-02 동일 기출)\n• Subjective: 환자의 소변 배출량 감소(24시간 700cc)와 호흡수(25회/분)는 측정·관찰 가능한 객관적 자료(Objective)에 해당하므로 부적절합니다.\n• Objective (맞음): Chest X-ray에서 관찰된 양측 폐 음영 증가는 객관적 검사 소견으로 올바르게 기록되었습니다.\n• Assessment: Bilateral pulmonary consolidation은 X-ray 판독 소견(Objective)일 뿐 임상적 평가/추정 진단(예: pulmonary edema, pneumonia)이 아닙니다.\n• Plan: 산소 투여와 저염식 공급은 Diagnostic/Educational plan이 아니라 Therapeutic(Treatment) plan에 해당합니다.",
+    "explanation": "[강의록 반영] 정답: 2번 Objective (2021-63, 2022-02, 2023-02 동일 기출)\n• 근거 강의록: `4. 병력청취와 신체검사, POMR (조진현).pdf` (p.30, p.38, p.40)\n• SOAP 정의(p.40): **S**=환자·보호자의 주관적 정보 / **O**=의사의 객관적 관찰(신체검사·lab·image 등) / **A**=문제의 분석·진단적 가설·예후 판정 / **P**=관리 계획.\n• Subjective (틀림): '24시간 소변량 700cc'와 '호흡수 25회/분'은 측정·관찰된 **객관적 자료(Objective)**가 S에 잘못 혼입되었습니다.\n• Objective (맞음): 'Chest X-ray에서 양측 폐의 음영 증가'는 영상 검사에서 확인된 **객관적 소견(O)**으로 정확히 작성되었습니다.\n• Assessment (틀림): 'Bilateral pulmonary consolidation'은 진단/예후 평가가 아니라 X-ray **영상 소견(O)** 자체입니다.\n• Plan (틀림, p.38): Plans는 `Diagnostic / Therapeutic(약물·수술·시술·식이요법·재활) / Patient Education`으로 구분되므로, 산소 투여와 저염식 공급은 각각 **Therapeutic plan**에 해당합니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -12654,7 +12654,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 5번 Mycobacterium tuberculosis\n• 결핵(Mycobacterium tuberculosis)은 공기주의(airborne precautions) 대상 질환으로, 음압격리실(AIIR)에 입실하기 전에 N95 호흡보호구를 착용하고 **격리병실 밖으로 나온 후**에 N95 마스크를 탈의해야 합니다(병실 내부 공기 중 비말핵 흡입 방지).\n• 반면 접촉주의(norovirus, C. difficile)나 비말주의(influenza, N. meningitidis)에서 사용하는 가운·장갑 등은 병실에서 나오기 전에 병실 내부(또는 전실)에서 탈의하는 것이 원칙입니다.",
+    "explanation": "[강의록 반영] 정답: 5번 Mycobacterium tuberculosis\n• 근거 강의록: `6. 임상실습 감염 주의사항 (임재형).pdf` (p.21–22, p.26, p.27–29)\n• **공기주의(p.27–29)**: 홍역, 수두, **폐결핵(`Mycobacterium tuberculosis`)** 환자는 공기감염격리실(AIIR)에 입실하며, 병실 공기 중 비말핵 흡입을 막기 위해 **입실 전 N95 호흡보호구를 착용하고 퇴실 후 병실 밖에서 탈의**해야 합니다.\n• **접촉주의(p.21–22)**: `norovirus`, `Clostridioides difficile`(VRE 포함) — 가운과 장갑은 입실 전 착용하고 **퇴실 전 병실 내부에서 탈의**합니다.\n• **비말주의(p.26)**: `influenza virus`, `Neisseria meningitidis` — 입실 전 수술용 마스크를 착용하고 **퇴실 전 병실 내부에서 탈의**합니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -12701,7 +12701,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 3번\n• 수술 중 시행하는 **동결절편 검사(Frozen section diagnosis)**는 포르말린에 고정하지 않은 **신선 조직(fresh tissue)**을 그대로 받아 육안 검사 후 OCT compound에 포매하여 급속 동결·박절한 뒤, 95% 에탄올에 고정하여 H&E 염색으로 신속 판독하는 과정입니다.\n• 10% 포르말린 용액 고정은 통상적인 영구 파라핀 절편(FFPE) 제작 과정이며, 동결절편 검사용 신선 조직을 포르말린에 고정하면 안 됩니다.",
+    "explanation": "[강의록 반영] 정답: 3번\n• 근거 강의록: `3. 조직병리(외과병리) 진단의 이해 (최석진).pdf` (p.24, p.42–43)\n• 강의록 **p.24 & p.42**: 동결절편 검사용 검체는 **포르말린이나 알코올에 담그지 않고 신선조직 상태** 그대로 병리과에 의뢰해야 합니다.\n• **동결절편 과정 7단계(p.42)**: ① 신선조직 접수(고정액 X) → ② 육안검사 및 진단적 부위 절취 → ③ OCT 포매제에 포매 후 급속동결(약 -20℃) → ④ Cryostat으로 동결절편 박절 → ⑤ **95% 알코올 고정** → ⑥ H&E 염색 → ⑦ 현미경 판독.\n• 강의록 **p.43**에서도 동결절편은 **포르말린 고정, 조직처리, 파라핀 포매를 거치지 않는다**고 명시하므로 보기 3(`10% 포르말린용액에 고정`)이 가장 거리가 멉니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -12748,7 +12748,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 2번 (2021-09, 2022-05, 2023-05 동일 기출)\n• 구두 보고 시에는 환자의 주호소와 직접 관련된 감별진단을 배제하거나 확증하는 **pertinent negative / positive** 정보를 보고해야 합니다.\n• 보기 1(토혈-NSAID 약물력), 3(만성 설사-전해질), 4(발열-요로감염 감별 소변검사), 5(실신-심인성 원인 감별 심전도)는 모두 핵심 정보입니다.\n• 반면 **의식 저하** 환자에서 신우신염/요로결석을 시사하는 **늑골척추각 압통(CVAT)** 유무는 구두 보고 시 우선순위가 가장 떨어집니다.",
+    "explanation": "[강의록 반영] 정답: 2번 (2021-09, 2022-05, 2023-05 동일 기출)\n• 근거 강의록: `2. 환자상태 보고하기 (김아름).pdf` (p.4, p.6, p.24)\n• 구두 보고 원칙(**p.4, p.6**): 환자의 **주된 증상과 진단과 관련이 깊은 중요한 양성 결과 및 음성 결과(pertinent positive / negative)**만을 선택하여 보고합니다.\n• 강의록 **p.24**: 진단과 별로 관련이 없는 중요성이 떨어지는 정보는 구두 보고에서 생략할 수 있습니다.\n• 보기 1(토혈-NSAID/약물력), 보기 3(만성 설사-전해질 이상), 보기 4(원인 모를 발열-요로감염 배제), 보기 5(실신-심인성 원인 배제)는 모두 핵심 감별에 직결되는 중요 음성 정보인 반면, 보기 2(**의식 저하 환자에서 신우신염/요로결석 시사 소견인 늑골척추각 압통 없음**)는 직접적 관련성이 가장 떨어집니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -12795,7 +12795,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 4번 (2021-10, 2022-06, 2023-06 동일 기출)\n• 보기 4의 응급실 도착 당시 측정한 생체징후(혈압, 맥박, 호흡수, 체온)는 **현병력(HPI)**이 아니라 **신체진찰(Physical Examination, P/Ex)** 항목에 포함되어야 합니다.\n• 보기 1, 2, 3, 5는 증상의 시작 시점, 경과, 동반/음성 증상(OPQRST)으로 현병력에 해당합니다.",
+    "explanation": "[강의록 반영] 정답: 4번 (2021-10, 2022-06, 2023-06 동일 기출)\n• 근거 강의록: `2. 환자상태 보고하기 (김아름).pdf` (p.7, p.17–19)\n• 환자 구두 보고 순서(**p.7**): 1) 환자 소개 → 2) 병력(HPI/과거력/사회력/가족력) → **3) 신체 검사(P/Ex)**.\n• 보기 1, 2, 3, 5는 강의록 **p.17–18 (`HPI 구두 보고 예시`)**에 해당하는 현병력 내용입니다.\n• 반면 보기 4(`응급실 도착 당시의 생체징후는 혈압 85/55 mmHg, 맥박 분당 120회, 호흡수 분당 22회, 체온 36℃ 였습니다.`)는 강의록 **p.19 (`3) 신체 검사 (P/Ex)`)**에 수록된 원문 예시 그대로이므로 HPI가 아닌 신체 검사 단계에서 보고해야 합니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -12811,7 +12811,7 @@ window.ICM_QUESTIONS = [
     "id": "2025-10",
     "year": 2025,
     "number": 10,
-    "professor": "장신아",
+    "professor": "조진현",
     "question": "24세 여성이 5시간 전 신원을 알 수 없는 남성(Stranger)에게 성폭행을 당하여 응급실에 내원하였다.\n환자는 과거 B형 간염 예방접종을 받은 적이 없으며, 응급실 혈액 검사 결과 HBsAg(-), Anti-HBs(-)로 확인되었다. 이 환자의 관리 계획으로 가장 적절한 것은?",
     "questionImages": [],
     "choices": [
@@ -12837,20 +12837,20 @@ window.ICM_QUESTIONS = [
       }
     ],
     "answers": [
-      0
+      4
     ],
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 1번\n• 성폭력 피해자 진료 강의록(장신아 교수님) 기준: 가해자의 HBsAg 보유 여부를 모르고(Unknown) 피해자가 B형 간염 미접종 상태이며 HBsAg(-)/Anti-HBs(-)인 경우, **HBIG(B형 간염 면역글로불린) 1회 투여와 B형 간염 백신 접종을 동시에 시작**합니다.\n• 보기 2: 매독은 혈청검사 결과 확인 후 치료(성폭력 초기 경험적 항생제에 루틴 근육주사 X).\n• 보기 3: Ulipristal acetate(엘라원)는 성관계 후 **120시간(5일)** 이내 복용 가능합니다(72시간은 레보노르게스트렐).\n• 보기 4: HIV 노출 후 예방요법(PEP)은 노출 후 **72시간 이내**에 지체 없이 시작해야 합니다.\n• 보기 5: 성폭력 경험적 STI 예방은 Ceftriaxone 500mg IM + Doxycycline 100mg BID 7일 + **Metronidazole 2g 단회(또는 500mg BID 7일)**이며, 강의록 및 표준 지침과 보기의 용법·판단 기준을 비교할 때 1번이 가장 정확합니다.",
+    "explanation": "[강의록 반영] 정답: 5번\n• 근거 강의록: `7. 성적병력청취 (장신아).pdf` (p.32, p.33, p.34, p.35, p.36, p.37, p.50)\n• **보기 5 (맞음, p.32·p.37·p.50)**: CDC STI Treatment Guidelines 2021 및 강의록 `감염 ② 경험적 예방치료`(p.32), `Part 2 정리`(p.37), `자가점검문항① 정답 ③`(p.50)에 수록된 표준 요법과 정확히 일치합니다 — 임균 **`Ceftriaxone 500 mg IM 1회`** + 클라미디아 **`Doxycycline 100 mg 경구 1일 2회 × 7일`** + 트리코모나스·BV **`Metronidazole 500 mg 경구 1일 2회 × 7일`**. (이전 AI 추정 해설이 구 지침인 Metronidazole 2g 단회로 오인해 5번을 배제했던 오류 정정)\n• **보기 1 (주의 — 지침 차이, p.33)**: 강의록 p.33 하단 주석에 **'참고: 미국 CDC(2021)는 가해자 상태를 모르면 HBIG 없이 백신만 권고'**라고 명시되어 있어, 본 기출(신원불명 가해자 `Stranger`)에서는 CDC 2021 기준 오답 선지로 출제된 것으로 판단됩니다. 다만 같은 슬라이드 **질병관리청 표**에는 `가해자 HBsAg 모름 + 피해자 미접종 → HBIG 1회 + 백신 3회`로 병기되어 있으므로 두 지침 차이를 함께 확인하세요.\n• **보기 2 (틀림, p.35)**: 매독은 예방적 페니실린 근주가 아니라 4~6주 및 3개월 혈청검사 추적관찰 후 양성 시 치료합니다.\n• **보기 3 (틀림, p.36)**: 응급피임에서 **울리프리스탈(UPA, 엘라원)은 120시간(5일) 이내**, 레보노르게스트렐(LNG)이 72시간(3일) 이내입니다.\n• **보기 4 (틀림, p.34)**: HIV 노출 후 예방요법(nPEP)은 노출 **72시간 이내**(이상적으로 24시간 이내) 시작하며, **검사 결과를 기다리지 말고 첫 용량을 진료 중 즉시 투여**해야 합니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
       "AI 추정"
     ],
     "sourceRef": "2025 임상의학입문 문제 복원.docx (#10)",
-    "topicId": 7,
-    "examProfessor": "장신아",
+    "topicId": 4,
+    "examProfessor": "조진현",
     "examProfessorInferred": false,
     "clusterId": null
   },
@@ -12889,7 +12889,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 4번\n• 생선 비린내(fishy odor)와 현미경상 Clue cell은 전형적인 **세균성 질염(Bacterial vaginosis, BV)** 소견입니다.\n• 보기 4 (맞음): 질 분비물에 10% KOH를 떨어뜨렸을 때 비린내가 심해지는 **Whiff test 양성**을 보입니다.\n• 보기 1: Strawberry cervix는 트리코모나스 질염(Trichomoniasis)의 특징입니다.\n• 보기 2: BV는 질 내 정상 유산균(Lactobacilli) 감소로 인한 불균형 상태이며 STD가 아니므로 남성 파트너 치료가 불필요합니다.\n• 보기 3, 5: Candida albicans 및 Fluconazole 150mg 단회 투여는 칸디다 질염(외음질 칸디다증)에 해당하며, BV의 치료는 Metronidazole입니다.",
+    "explanation": "[강의록 반영] 정답: 4번\n• 근거 강의록: `7. 성적병력청취 (장신아).pdf` (p.42–43 `질염 감별` & `현미경과 진찰소견`)\n• 생선 비린내와 현미경상 `Clue cell`은 **세균질증(Bacterial vaginosis, BV)**의 전형적 소견입니다(정상 `Lactobacilli` 소실 및 혐기균·`Gardnerella vaginalis` 과증식).\n• **보기 4 (맞음, p.42–43)**: 회색 균질 분비물, `pH > 4.5`, `clue cell(+)`, 그리고 10% KOH 첨가 시 비린내가 심해지는 **`Whiff test (+)`**가 진단 특징입니다.\n• 보기 1 (틀림, p.42): 딸기자궁경부(Strawberry cervix)는 **트리코모나스 질염**의 소견입니다.\n• 보기 2 (틀림, p.42): BV는 **파트너 치료를 시행하지 않으며**, 치료는 `Metronidazole 500 mg BID × 7일`입니다.\n• 보기 3, 5 (틀림, p.42): `Candida albicans`와 `Fluconazole 150 mg 1회` 경구 치료는 **칸디다 질염**에 해당합니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -12905,7 +12905,7 @@ window.ICM_QUESTIONS = [
     "id": "2025-12",
     "year": 2025,
     "number": 12,
-    "professor": "장신아",
+    "professor": "조진현",
     "question": "자궁경부 펴바름 검사를 받기 위해 내원한 환자의 문진 내용 중, 검사를 연기하거나 결과 해석에 주의가 필요한 상황은 무엇입니까?",
     "questionImages": [],
     "choices": [
@@ -12932,15 +12932,15 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 4번\n• 자궁경부 세포진 검사(Pap smear / 자궁경부 펴바름 검사) 전 24~48시간 이내에 **질 세척(douching)**, 성관계, 질정/탐폰 사용을 하면 자궁경부 탈락 세포와 검체가 씻겨 나가 위음성이나 부적절한 검체 판정이 나올 수 있으므로 검사 전 피해야 합니다.\n• 보기 1(성경험 있음), 2(LMP 14일 전 = 월경기가 아닌 배란기 전후로 검사 적기), 3(비임신 상태)은 검사 연기가 필요한 상황이 아닙니다.",
+    "explanation": "[강의록 반영] 정답: 4번\n• 근거 강의록: `7. 성적병력청취 (장신아).pdf` (p.27) 및 `7·8강` 산부인과 실습(자궁경부 펴바름 검사)\n• 강의록 p.27에서 부인과·성병력 청취 시 **질세척(douching)** 여부를 확인하도록 강조하며, 자궁경부 펴바름 검사(Pap smear) 전 24~48시간 이내에 **질 세척**, 성관계, 질정·탐폰 사용을 하면 자궁경부 탈락 세포와 분비물이 씻겨 나가 위음성 또는 검체 불충분 판정 위험이 커지므로 검사를 연기하거나 해석에 주의해야 합니다.\n• 보기 1(성경험 있음), 보기 2(LMP 14일 전 = 비월경기 배란기 전후로 검사 적기), 보기 3(비임신 상태)은 검사 연기가 필요하지 않습니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
       "AI 추정"
     ],
     "sourceRef": "2025 임상의학입문 문제 복원.docx (#12)",
-    "topicId": 7,
-    "examProfessor": "장신아",
+    "topicId": 4,
+    "examProfessor": "조진현",
     "examProfessorInferred": false,
     "clusterId": null
   },
@@ -13076,7 +13076,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": true,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 1, 5번 (복수정답)\n• 수술 및 시술 동의서는 원칙적으로 환자 본인이 직접 작성해야 하나, 미성년자·의사결정능력 상실(의식저하 등) 시 법정대리인/직계 보호자가 대리 서명할 수 있습니다.\n• 1번 (맞음): 10세 미성년자이며 부모가 없는 경우 직계존속인 조모(할머니)가 법적 보호자(후견인)로서 동의서 작성이 가능합니다.\n• 2번 (틀림): 사실혼 관계의 남편은 법적 가족(배우자)에 해당하지 않으므로 대리 서명이 불가합니다(2021·2022·2024 동일 출제 포인트).\n• 3번 (틀림): 60세 탈장 환자는 의식과 판단력이 온전하여 본인이 직접 동의서를 작성해야 합니다.\n• 4번 (틀림): 기존 기출(2021~2024)에서는 직계비속인 '딸'이 출제되어 정답이었으나, 본 문항에서는 인척인 '며느리'로 변형되어 법적 대리권이 인정되지 않습니다(고령·심신영향 단서도 미기재).\n• 5번 (맞음): 15세 미성년자이며 뇌출혈 상태이므로 친권자인 아버지가 대리 서명할 수 있습니다.",
+    "explanation": "[강의록 반영] 정답: 1, 5번 (복수정답)\n• 근거 강의록: `5. 수술 및 시술 동의서 작성하기 (최윤미).pdf` (p.9–10)\n• 원칙(p.9): 동의서는 **환자 본인의 자발적 서명**이 원칙입니다.\n• **보호자 서명 가능 4가지 사유(p.10)**: ① 미성년자로서 약정 내용 이해 못함, ② 신체·정신적 장애로 이해 못함, ③ 설명이 환자 심신에 중대한 나쁜 영향, ④ 환자 본인이 승낙 권한을 특정인에게 허용.\n• 보기 1 (맞음): 10세 **미성년자**이며 부모가 없으므로 직계존속(후견인)인 할머니가 대리 서명할 수 있습니다.\n• 보기 2 (틀림): 사실혼 관계 남편은 법적 가족(배우자)에 해당하지 않아 대리 서명이 불가합니다(2021·2022·2024 동일 포인트).\n• 보기 3 (틀림): 60세 탈장 환자는 의식·이해능력 장애 사유가 없으므로 본인이 직접 서명해야 합니다.\n• 보기 4 (틀림): 기존 기출(2021~2024)의 직계비속 '딸'과 달리 인척인 '며느리'로 변형되었고 신체·정신적 장애나 심신 영향 단서도 제시되지 않았습니다.\n• 보기 5 (맞음): 15세 **미성년자**이자 뇌출혈 상태이므로 친권자인 아버지가 대리 서명할 수 있습니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13220,7 +13220,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 5번 이란성 쌍둥이\n• 각 보기의 실제 가계도 기호 의미:\n  - 1번 (빈 원 ○): 정상 여성 (여자 환자는 색칠된 원 ●)\n  - 2번 (색칠된 사각형 ■): 남자 환자 (남자 정상인은 빈 사각형 □)\n  - 3번 (화살표 ↗가 가리키는 ■): 발단자(Proband) (사망은 기호에 빗금 `/` 표시)\n  - 4번 (이중 가로선 □═○): 근친결혼(Consanguineous marriage) (일반 결혼은 단일 가로선 □─○)\n  - 5번 (한 점에서 양쪽으로 갈라진 선에 연결된 □, ○ — 가운데 가로 연결선 없음): **이란성 쌍둥이(Dizygotic twins)**로 정확히 일치합니다.",
+    "explanation": "[강의록 반영] 정답: 5번 이란성 쌍둥이\n• 근거 강의록: `9. 소아 환자의 접근과 실습 (김효빈).pdf` (p.8, p.11 `가계도 Family Tree`)\n• 강의록 **p.11 가계도 기호표** 기준:\n  - 보기 1 (`○` 빈 원): **여자 정상인** (여자 환자는 색칠된 원 `●`)\n  - 보기 2 (`■` 색칠된 사각형): **남자 환자** (남자 정상인은 빈 사각형 `□`)\n  - 보기 3 (`↗■` 화살표 가리킴): **발단자(Proband)** (사망은 기호에 빗금 `/` 표시)\n  - 보기 4 (`□═○` 이중선): **근친결혼/별거 구분 주의** (일반 결혼은 단일 가로선 `□─○`, 이혼은 빗금 1개, 별거는 빗금 2개)\n  - 보기 5 (한 점에서 양쪽으로 갈라진 선에 연결된 `□`, `○`, 두 기호 사이 가로연결선 없음): 강의록 p.11의 **이란성 쌍둥이** 기호와 정확히 일치합니다(일란성 쌍둥이는 두 기호 사이에 가로 연결선이 추가됨).",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13267,7 +13267,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 4번 홍역/유행성이하선염/풍진(MMR) 백신\n• 가와사키병으로 **고용량 면역글로불린(IVIG, 보통 2g/kg)**을 투여받은 환아는 체내에 남아 있는 수동 항체가 생백신 바이러스의 증식을 중화시켜 백신 효과를 떨어뜨리므로, **생백신(MMR, 수두 백신)**은 투여 후 **11개월 동안 연기**해야 합니다(10개월에 투여받았으므로 12개월 시점에는 아직 2개월밖에 지나지 않아 연기 필요).\n• 불활성화 백신(A형간염, 폐렴구균, 일본뇌염 불활성화, Hib 등)은 IVIG의 영향을 받지 않으므로 정상 접종합니다.",
+    "explanation": "[강의록 반영] 정답: 4번 홍역/유행성이하선염/풍진(MMR) 백신\n• 근거 강의록: `9. 소아 환자의 접근과 실습 (김효빈).pdf` (p.23–24 `예방접종`)\n• 강의록 p.23–24에서는 소아 필수 예방접종을 **생백신(MMR, 수두 등)**과 **불활성화 백신**으로 구분하여 다룹니다.\n• 가와사키병으로 고용량 **면역글로불린(IVIG, 2 g/kg)** 정맥주사를 투여받은 환아는 체내 잔존 수동 항체가 생백신 바이러스 증식을 중화하므로, **생백신인 MMR(및 수두) 백신 접종을 투여 후 11개월 동안 연기**해야 합니다(10개월에 투여받았으므로 12개월 시점은 2개월 경과로 연기 필요).\n• 보기 1(A형간염), 2(폐렴구균), 3(일본뇌염 불활성화), 5(Hib)는 모두 **불활성화 백신**으로 정상 스케줄대로 접종 가능합니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13314,7 +13314,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 5번\n• 보기 5: 울거나 복압이 오를 때 서혜부(고샅부위)에 종괴가 돌출되고 안정 시 들어가는 소견은 **소아 서혜부 탈장(Inguinal hernia)**입니다. 소아는 감돈(incarceration)과 장 교액 위험이 매우 높으므로 경과관찰하지 않고 진단 후 **빠른 수술적 교정(조기 탈장교정술)**이 필요합니다.\n• 보기 1(12개월 붙잡고 서기), 3(구개 엡스타인 진주), 4(3개월 영아의 모로 반사)는 정상 소견이며, 2(새가슴)는 증상이 없으면 경과관찰합니다.",
+    "explanation": "[강의록 반영] 정답: 5번\n• 근거 강의록: `9. 소아 환자의 접근과 실습 (김효빈).pdf` (p.14, p.16, p.22, p.41, p.44, p.56, p.61)\n• **보기 5 (빠른 치료 필요, p.56 `Genitalia`)**: 울거나 복압이 오를 때 고샅부위(서혜부)에 종괴가 튀어나왔다 들어가는 **소아 서혜부 탈장(Inguinal hernia)**입니다. 소아는 감돈(incarceration)과 장 교액 위험이 크므로 경과관찰하지 않고 조기 수술적 교정이 필요합니다.\n• 보기 1 (정상, p.14): 12개월 영아는 혼자 서거나 붙잡고 설 수 있는 정상 발달 단계입니다.\n• 보기 2 (경과관찰, p.44 `흉부`): 흉골 돌출(**새가슴, pigeon chest**)은 심폐 증상이 없으면 대개 경과관찰합니다.\n• 보기 3 (정상, p.41·p.61): 입천장 중앙의 하얀 좁쌀 모양 낭종(**Epstein pearl**)은 신생아·어린 영아에게 흔한 양성 소견으로 수주 내 자연 소실됩니다.\n• 보기 4 (정상, p.16·p.22): 갑작스러운 소리에 양팔을 벌렸다 모으는 **모로 반사(Moro reflex)**는 출생 시 나타나 4~6개월경 소실되므로 3개월 남아에서는 정상입니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13361,7 +13361,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 4번 사용된 surgical gauze (2021-50, 2022-33 유사 기출)\n• **의료폐기물(Regulated medical waste)**은 환자의 혈액·체액·분비물 등에 오염되어 감염 위험이 있거나 별도 처리가 필요한 폐기물입니다. **사용된 surgical gauze(수술용 거즈)**는 혈액/체액에 오염된 의료폐기물에 해당합니다.\n• 반면 포장재(box, 주사기 껍질), 미사용 수액팩, 학술지(medical journal) 등은 일반 폐기물(비의료폐기물)입니다.",
+    "explanation": "[강의록 반영] 정답: 4번 사용된 surgical gauze (2021-50, 2022-33 유사 기출)\n• 근거 강의록: `18. 임상의사예절 (임현경).pdf` (p.11, p.19–20, p.47)\n• 강의록 **p.11 (`Definition of Hospital Waste`)**: 병원 폐기물은 일반(비의료)폐기물(Non-Regulated Waste, 약 80%)과 **의료폐기물(Regulated Medical Waste, 20% 미만 — 감염성·날카로운 폐기물·약제·방사성 등)**으로 분류됩니다.\n• 환자의 혈액·체액 등에 오염된 **사용된 surgical gauze(4번)**는 감염 위험이 있는 **의료폐기물**에 해당합니다.\n• 반면 수술기구 플라스틱/종이 박스, 주사기 포장재, 의학 저널은 환자의 혈액·체액에 닿지 않은 일반(비의료)폐기물입니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13408,7 +13408,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 2번 (2022-34 동일 기출)\n• 보기 2 (맞음): 고압증기멸균(autoclaving) 등 적절한 멸균·재활용 처리를 거친 일부 의료폐기물은 자원으로 재활용할 수 있습니다.\n• 보기 1: 병원 폐기물의 대부분(약 80~85%)은 일반 비의료폐기물입니다.\n• 보기 3: 혈액이 묻지 않은 단순 수액팩/포장재는 비의료폐기물로 분리 배출해야 합니다.\n• 보기 4, 5: 의료폐기물과 비의료폐기물은 반드시 분리하여 지정된 수거함에 버려야 합니다.",
+    "explanation": "[강의록 반영] 정답: 2번 (2022-34 동일 기출)\n• 근거 강의록: `18. 임상의사예절 (임현경).pdf` (p.11, p.13, p.19–20, p.32, p.42, p.47)\n• **보기 2 (맞음, p.13·p.42)**: 강의록에서 **고압 멸균 파쇄(Autoclaving and Shredding)** 등 고압 멸균 처리를 거친 의료폐기물의 자원 활용·처리 규제 완화를 다룹니다.\n• 보기 1 (틀림, p.11): 병원 폐기물의 **약 80%는 비의료폐기물(Non-Regulated)**이며, 의료폐기물은 **20% 미만**입니다.\n• 보기 3 (틀림, p.19–20, p.32): 혈액이나 유해물질에 오염되지 않은 단순 수액팩은 수액을 비운 뒤 **비의료폐기물/재활용 자원**으로 분리 배출해야 합니다.\n• 보기 4, 5 (틀림, p.47): 의료폐기물과 비의료폐기물은 엄격히 구분하여 지정 수거함에 분리 배출해야 합니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13639,7 +13639,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 5번 적신호 사건 (2024-25 동일 기출)\n• **적신호 사건(Sentinel event)**: 환자의 기저 질환과 무관하게 예기치 못한 사망 또는 심각한 신체적·정신적 영구적 손실이 발생한 사건입니다.\n• **위해사건(Adverse event)**: 의도치 않은 실수/오류가 환자에게 도달하여 해가 발생한 것.\n• **근접오류(Near miss)**: 오류가 발생했으나 환자에게 도달하기 전에 발견·차단된 경우.",
+    "explanation": "[강의록 반영] 정답: 5번 적신호 사건 (2024-25 동일 기출)\n• 근거 강의록: `12. 환자안전 (박미화).pdf` (p.10, p.16 `환자안전사건 분류`)\n• 강의록 **p.16**의 원문 정의와 글자 그대로 일치합니다:\n  - **적신호사건(Sentinel event)**: \"환자의 질환과 무관하게 예기치 못한 사망 또는 신체의 영구적 손실\"\n  - **위해사건(Adverse event)**: 보건의료인의 행위로 인해 환자에게 불필요한 위해가 발생한 사건\n  - **근접오류(Near miss)**: 오류가 발생했으나 환자에게 도달하기 전에 발견·차단되어 위해가 발생하지 않은 사건",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13686,7 +13686,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 3번 2점 (2024-26 동일 기출)\n• mMRC (modified Medical Research Council) 호흡곤란 척도:\n  - 0점: 격렬한 운동 시에만 숨이 참\n  - 1점: 평지를 급히 걷거나 완만한 오르막을 걸을 때 숨이 참\n  - **2점: 숨이 차서 동년배보다 천천히 걷거나, 자신의 속도로 평지를 걸어도 숨이 차서 쉬어야 함** (문제 설명과 정확히 일치)\n  - 3점: 평지를 약 100m 또는 수 분 걸으면 숨이 차서 쉬어야 함\n  - 4점: 숨이 차서 외출이 불가능하거나 옷을 갈아입을 때도 숨이 참",
+    "explanation": "[강의록 반영] 정답: 3번 2점 (2024-26 동일 기출)\n• 근거 강의록: `13. 호흡기계 질환의 접근과 실습 - 폐진찰 (박미화).pdf` (p.20 `mMRC 호흡곤란 점수`)\n• 강의록 **p.20 mMRC 척도 원문**:\n  - 0점: 격렬한 운동 시에만 숨이 참\n  - 1점: 평지를 급히 걷거나 완만한 오르막을 걸을 때 숨이 참\n  - **2점: \"평지를 걸을 때 숨이 차서 동년배보다 천천히 걷거나, 자신의 속도로 걸어도 숨이 차서 멈추어 쉬어야 한다.\"** (문제 지문과 정확히 일치)\n  - 3점: 평지를 100 m 걷거나 몇 분간 걸으면 숨이 차서 멈춰 쉬어야 함\n  - 4점: 숨이 차서 외출할 수 없거나 옷을 갈아입을 때도 숨이 참",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13735,7 +13735,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 2번 Crackle (2021-22, 2022-29 동일 기출)\n• 흉부 CT에서 양측 폐 변연부와 기저부에 망상음영(reticulation), 견인성 기관지확장증 및 벌집 모양(honeycombing) 소견이 관찰되는 **특발성 폐섬유증(IPF)**입니다.\n• 폐섬유증에서는 흡기 말에 미세한 수포음(**Fine crackle**, Velcro crackle)이 특징적으로 청진됩니다.",
+    "explanation": "[강의록 반영] 정답: 2번 Crackle (2021-22, 2022-29 동일 기출)\n• 근거 강의록: `13. 호흡기계 질환의 접근과 실습 - 폐진찰 (박미화).pdf` (p.43–44)\n• 흉부 CT에서 양측 폐 변연부·기저부에 망상음영(reticulation), 견인성 기관지확장증 및 벌집 모양(honeycombing) 변화가 관찰되는 **특발성 폐섬유증(IPF)** 증례입니다.\n• 강의록 **p.43 (`Fine Crackle = Rale, IPF`)** 및 **p.44 (`Late Inspiratory Crackle: Interstitial Fibrosis, Pneumonia, Pulmonary Edema, Asbestosis`)**에 명시된 대로 **Crackle(수포음, 2번)**이 특징적으로 청진됩니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13784,7 +13784,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 2번 기관지동맥 색전술\n• 하루 100mL~600mL 이상(종이컵 1컵 이상 ≈ 180~200mL)의 선홍색 혈액이 나오는 **대량 객혈(massive hemoptysis)** 상태이며 빈맥(116회/분)을 동반한 응급 상황입니다.\n• 흉부 CT상 좌상엽 공동 내 종괴(진균구/결핵 공동 등)가 보이며, 대량 객혈의 주된 출혈원은 고압의 체순환계인 기관지동맥이므로 1차 치료로 **기관지동맥 색전술(Bronchial artery embolization, BAE)**을 시행합니다.",
+    "explanation": "[강의록 반영] 정답: 2번 기관지동맥 색전술\n• 근거 강의록: `13. 호흡기계 질환의 접근과 실습 - 폐진찰 (박미화).pdf` (p.26–29)\n• 객혈량 판정(**p.26–27**): `Massive hemoptysis` 기준은 24시간 `> 100~600 mL`이며, 강의록 **p.27**에서 **종이컵 1컵 = 약 150~195 cc**로 제시하므로 종이컵 1개 이상 객혈 + 빈맥(116회/분)을 보이는 본 환자는 **대량 객혈(Massive hemoptysis)**입니다.\n• 영상 소견(**p.28**): 흉부 CT에서 좌상엽 결핵 공동 내 **진균구(`Mycetoma \"fungus ball\"`)**가 관찰됩니다.\n• 치료 알고리즘(**p.29 `Evaluation of hemoptysis`**): `Massive → Secure airway → Bleeding continues → Embolization or resection` 순으로 진행하며, 주된 출혈원인 고압 체순환계(기관지동맥)를 차단하는 **기관지동맥 색전술(BAE, 2번)**이 가장 적절한 1차 치료입니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -14119,7 +14119,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 1번 20/20\n• 6m(또는 20ft) 거리에서 시야각 1분(1 arcminute)에 해당하는 시표를 구분하는 것은 **정상 표준 시력(1.0)**에 해당합니다.\n• 이를 스넬렌 분수(Snellen fraction)로 표시하면 미터법으로는 `6/6`, 미국식 피트(feet) 표기법으로는 **`20/20`**으로 나타냅니다.",
+    "explanation": "[강의록 반영] 정답: 1번 20/20\n• 근거 강의록: `20. 안과 질환의 접근과 실습 - 안저검사, 시력검사 (이강훈).pptx` (슬라이드 10, 13)\n• 강의록 **슬라이드 10 원문**: **`20/20`** = **\"20ft(약 6m) 거리에서 약 1분에 해당하는 시표를 구분 가능\"**.\n• **슬라이드 13(`분수 표기: 측정거리/시표크기`)** 기준 미국식 피트(feet) 스넬렌 분수 표기법은 **`20/20`**이며(미터법 `6/6`, 소수 시력 `1.0`에 해당), 보기 2~5는 분자·분모가 잘못 표기되었습니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -14161,12 +14161,12 @@ window.ICM_QUESTIONS = [
       }
     ],
     "answers": [
-      3
+      4
     ],
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 4번 3세\n• 일반적으로 만 **3세** 전후부터 그림 시표(Allen figures 등), E 시표(tumbling E) 또는 숫자 시표를 이해하고 지시에 협조하여 성인과 유사한 방식으로 신뢰성 있는 시력 측정이 가능해집니다(교과서 기준 만 3세경부터 시력 검사 시작 권고).",
+    "explanation": "[강의록 반영] 정답: 5번 4세\n• 근거 강의록: `20. 안과 질환의 접근과 실습 - 안저검사, 시력검사 (이강훈).pptx` (**슬라이드 22 `아기 시력 측정`**)\n• 강의록 **슬라이드 22 원문**: **\"약 4세 이상이 되어야 성인과 같은 시력 측정이 가능; 인식 시력\"**.\n• 연령별 시력 발달(슬라이드 22): 만 2~4세는 기능적 발달과 지능에 따라 다양하고 대부분 0.5 미만인 반면, **만 4~5세**부터 성인과 같은 방식으로 측정 가능해 대부분 0.5~0.8(만 6세 이상 0.8~1.0)을 보입니다.\n• (참고: 이전 `[AI 추정]`에서는 일반 교과서 기준 '3세'로 추정했으나, 이강훈 교수님 강의록 명시 기준에 따라 **5번(4세)**으로 정정했습니다.)",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -14213,7 +14213,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 3번 PPV\n• LASIK, LASEK, PRK(굴절교정각막절제술), ICL implantation(안내렌즈삽입술)은 모두 근시·난시 등의 굴절이상을 교정하는 시력교정수술입니다.\n• 반면 **PPV (Pars plana vitrectomy, 평면부 유리체절제술)**는 망막박리, 유리체출혈, 황반원공 등 망막·유리체 질환을 치료하는 수술로 근시 교정술이 아닙니다.",
+    "explanation": "[강의록 반영] 정답: 3번 PPV\n• 근거 강의록: `20. 안과 질환의 접근과 실습 - 안저검사, 시력검사 (이강훈).pptx` (**슬라이드 35 `근시의 교정`**, **슬라이드 71–73**)\n• **슬라이드 35(`근시의 교정`)**에 제시된 교정 방법에는 드림렌즈, **LASIK / LASEK(PRK 포함 각막굴절교정수술)**, **ICL implantation(안내렌즈삽입술)**이 포함됩니다.\n• 반면 **PPV (`Pars plana vitrectomy`, 평면부 유리체절제술)**는 **슬라이드 71–73**에서 다루는 망막박리·망막원공·망막전막 등 **망막·유리체 질환 수술**이므로 근시의 굴절교정수술이 아닙니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -14260,7 +14260,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 5번\n• 광각안저촬영(wide-field fundus photography)은 넓은 영역을 촬영할 수 있으나, 최주변부 망막 병변이나 입체시·역동적 관찰에는 한계가 있어 필요 시 도상검안경 등 추가적인 검안경 검사가 필요합니다(따라서 \"추가적인 검안경 검사는 필요 없다\"는 틀린 설명).\n• 보기 1~4는 모두 안저검사 및 OCTA에 대한 옳은 설명입니다.",
+    "explanation": "[강의록 반영] 정답: 5번\n• 근거 강의록: `20. 안과 질환의 접근과 실습 - 안저검사, 시력검사 (이강훈).pptx` (**슬라이드 54, 57–62**)\n• **보기 5 (틀림 = 정답, 슬라이드 54)**: 일반 안저촬영은 약 `45°`를 촬영하며, **광각안저촬영(`Wide fundus photo`)**도 최대 `200°` 즉 **망막의 약 82%까지만** 관찰 가능합니다. 따라서 망막 전영역(100%)을 관찰할 수는 없으며, 최주변부 병변 확인을 위해 필요 시 검안경 검사를 추가로 시행해야 합니다.\n• 보기 1 (맞음, 슬라이드 61): 도상검안경은 확대율이 작은 대신 관찰 범위가 넓고 **입체시**가 가능합니다.\n• 보기 2 (맞음, 슬라이드 60): 직상검안경은 약 15배 확대된 정립상으로 자세한 관찰이 가능합니다.\n• 보기 3 (맞음, 슬라이드 62): 안저혈관조영술 생체염료는 **Fluorescein**과 **Indocyanine green(ICG)**을 사용합니다.\n• 보기 4 (맞음, 슬라이드 57–59): **광간섭단층촬영(OCT / OCTA)** 기법으로 망막 혈관의 조영(비침습적 혈관촬영)도 가능합니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -14495,7 +14495,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 4번 식물인간상태 (2024-03 동일 기출)\n• 의식 수준(Level of consciousness)을 구분하는 5단계 용어는 **각성(Alert) - 기면/가면(Drowsy/Lethargy) - 혼미(Stupor) - 반혼수(Semicoma) - 혼수(Coma)** (또는 각성-가면-혼돈-혼수)입니다.\n• **식물인간상태(Vegetative state)**는 각성-수면 주기는 회복되었으나 인지 기능과 환경 반응이 소실된 임상 상태를 지칭하며, 급성기 의식 수준 구분 용어가 아닙니다.",
+    "explanation": "[강의록 반영] 정답: 4번 식물인간상태 (2024-03 동일 기출)\n• 근거 강의록: `10. 중추신경계 질환의 접근과 실습 - 신경학적 검사, 두통, 근력 감각 이상, 손떨림증 (박희권).pdf` (**p.3 `1) 의식(consciousness)`**)\n• 강의록 **p.3**에 명시된 의식수준 구분 용어는 **`각성(alert) - 가면(drowsy) - 혼돈(stupor) - 혼수(coma) / Semicoma`**입니다.\n• **식물인간상태(`Vegetative state`)**는 급성기 의식수준 단계가 아니라 각성-수면 주기는 유지되나 인지 기능과 환경 반응이 소실된 임상 상태를 지칭하므로 해당하지 않습니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -14542,7 +14542,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 1번 (2022-45, 2023-45, 2024-04 유사 기출)\n• 보기 1 (틀림): 뇌종양 등으로 인한 **뇌압 상승(IICP)이 의심되는 경우**, 요추천자를 시행하면 급격한 뇌탈출(brain herniation)로 사망에 이를 수 있으므로 절대 금기(또는 뇌영상으로 먼저 배제)입니다.\n• 보기 2~5는 모두 옳은 설명입니다(강의록 기준 화학적 검사 후 cell count 검체 채취, 영아의 위험성 주의, 혈액응고장애·천자부위 감염 시 금기).",
+    "explanation": "[강의록 반영] 정답: 1번 (2022-45, 2023-45, 2024-04 유사 기출)\n• 근거 강의록: `10. 중추신경계 질환의 접근과 실습 (박희권).pdf` (**p.35–36 `뇌척수액검사`**)\n• **보기 1 (틀림 = 정답, p.35 `Contraindication`)**: 요추천자 금기 사항에 **`IICP (Brain imaging before puncture)`**와 **`Puncture-site infection`**, 혈소판감소증/혈액응고장애가 명시되어 있습니다. 뇌종양에 의한 뇌압 상승(IICP) 의심 시 뇌영상 확인 없이 요추천자를 즉시 시행하면 급격한 **뇌탈출(brain herniation)** 위험이 있어 금기입니다.\n• 보기 2 (맞음, p.36 `Sampling`): **Chemical → Cell** 순서로 검체를 채취합니다.\n• 보기 3 (맞음, p.36): 소아/영아는 척수(Spinal cord)가 `L4-5`까지 내려와 있어 요추천자가 위험할 수 있습니다.\n• 보기 4, 5 (맞음, p.35–36): `Iliac crest line` 기준 **`L3-4`, `L4-5`** 부위를 천자하며, 천자 부위 감염·응고장애 시 시행하지 않습니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -14591,7 +14591,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 4번 우측 12번 뇌신경, 6달 전 발생 (2023-46, 2024-05 동일 기출)\n• 혀를 내밀었을 때 혀끝이 **우측(오른쪽)**으로 치우쳐 있고, 우측 혀 반쪽에 **위축(atrophy) 및 주름진 변형**이 관찰됩니다.\n• 12번 뇌신경(설하신경, CN XII)이 손상되면 **마비된 병변 측(우측)**으로 혀가 편위되며, 혀 근육의 위축은 급성기가 아닌 **만성 병변(6달 전 발생)**임을 시사합니다.",
+    "explanation": "[강의록 반영] 정답: 4번 우측 12번 뇌신경, 6달전 발생 (2023-46, 2024-05 동일 기출)\n• 근거 강의록: `10. 중추신경계 질환의 접근과 실습 (박희권).pdf` (**p.23 `12) 설하신경 CN XII`**)\n• 강의록 **p.23**: 설하신경(CN XII) 진찰 시 혀를 쑥 내밀어 보게 하며, 한쪽 신경 마비 시 **마비된 쪽(병변 측)으로 혀가 치우치게** 됩니다.\n• 제시 사진에서 혀끝이 **우측**으로 편위되어 있고 우측 혀 반쪽에 **근육 위축(atrophy) 및 주름진 변형**이 뚜렷하므로, 급성기(하루 전)가 아닌 만성 병변인 **우측 12번 뇌신경, 6달 전 발생(4번)**이 가장 적절합니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -14638,7 +14638,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 5번 주의력 (Attention)\n• 숫자를 순서대로 따라 말하게 하거나(Digit span forward), **거꾸로 말하게 하는 검사(Digit span backward)**는 대표적인 **주의력(Attention) 및 작업기억(Working memory)** 평가 문항입니다.",
+    "explanation": "[강의록 반영] 정답: 5번 주의력\n• 근거 강의록: `10. 중추신경계 질환의 접근과 실습 (박희권).pdf` (**p.4–5**)\n• 강의록 **p.4 (`3) 주의력(attention)`)**에 **`Digit span`**과 **`Reverse Digital Span`**이 주의력 평가의 대표 검사로 명시되어 있습니다(p.5에서는 Reverse Digital Span이 Working Memory 평가와도 연계됨).\n• 참고(p.5): 판단력은 '길에서 지갑을 주웠을 때 어떻게 할 것인가'와 같은 질문으로 평가합니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -14685,7 +14685,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 3번 치골결합 위\n• 자궁경부가 완전 개대되고 태아 하강도(station)가 **+1~+2**로 태아 선진부(아두)가 골반 내로 깊숙이 진입·하강한 분만 2기 상태에서는, 태아의 어깨/등이 모체의 **치골결합 바로 위 정중앙 하복부**까지 내려오므로 이 부위에서 태아 심박동이 가장 잘 청진됩니다.",
+    "explanation": "[강의록 반영] 정답: 3번 치골결합 위\n• 근거 강의록: `11. 임신부 복부 진찰과 태아 심박동 청취, 분만 진행 단계 진찰 (최수란).hwp` (**`1) 태아 심박동 도플러 청취`**)\n• 강의록 기준: 두위(cephalic presentation)에서는 배꼽 아래쪽에서 태아의 등을 통해 심박동을 청취하며, 태아의 위치와 하강 정도에 따라 탐촉자 위치가 이동합니다.\n• 분만 진통 중 자궁경부가 완전 개대되고 태아 하강도가 **`+1~+2`**로 아두가 골반 깊숙이 진입·하강한 분만 2기 상태에서는 태아의 등·어깨 부위가 모체의 **치골결합 바로 위(정중앙 하복부)**까지 내려오므로 **치골결합 위(3번)**에서 가장 잘 청진됩니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -14732,7 +14732,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 4번 (2021-65, 2024-15 유사 기출)\n• 레오폴드 복부진찰 해석:\n  - 제1방법(자궁저부): 울퉁불퉁함 → 둔부가 위쪽이므로 **두위(Cephalic presentation)** (1번 X)\n  - 제2방법(복부 측면): 좌측에서 단단하고 저항감 → **태아의 등이 모체 좌측**, 팔다리는 우측 (2번, 5번 X)\n  - 제3방법(치골결합 위): 단단하고 **뜬 느낌(ballottement)** → 아두가 아직 골반 내로 **진입하지 않음(미진입)** (3번 X)\n  - 따라서 두위이면서 태아의 등이 좌측에 있으므로 태아 심박동은 **좌측 하복부**에서 가장 잘 청진됩니다 (4번 O).",
+    "explanation": "[강의록 반영] 정답: 4번 (2021-65, 2024-15 유사 기출)\n• 근거 강의록: `11. 임신부 복부 진찰과 태아 심박동 청취, 분만 진행 단계 진찰 (최수란).hwp` (**`3) 복부 촉진(Leopold maneuver)` & `1) 태아 심박동 청취`**)\n• 제1방법(자궁저부): 울퉁불퉁한 부분 → 둔부가 자궁저부에 위치하므로 **두위(두정위)**입니다(보기 1 틀림).\n• 제2방법(복부 측면): 좌측에서 단단하고 저항감 → **태아의 등이 임신부의 좌측**, 팔다리가 우측에 위치합니다(보기 2, 5 틀림).\n• 제3방법(치골결합 위): 단단하고 뜬 느낌(**`ballottment`**) → 아두가 아직 골반 내로 **진입하지 않은(미진입)** 상태입니다(보기 3 틀림).\n• 따라서 두위이면서 태아의 등이 좌측에 있으므로 태아 심박동은 배꼽 아래쪽 태아 등 부위인 **복부의 좌측 하부(4번)**에서 가장 잘 청진됩니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -14779,7 +14779,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 5번\n• 분만 진행단계 내진 시에는 감염 예방을 위해 회음부를 **깨끗한 곳에서 오염된 곳으로(안쪽→바깥쪽, 위→아래 방향)** 소독하고 **멸균 장갑**을 착용해야 합니다.\n• 내진 시에는 자궁경부 개대뿐만 아니라 소실(effacement), 선진부·태향, 하강도(station), 양막 파열 여부 등을 종합 평가하며, 자궁저부를 인위적으로 누르지 않습니다.",
+    "explanation": "[강의록 반영] 정답: 5번\n• 근거 강의록: `11. 임신부 복부 진찰과 태아 심박동 청취, 분만 진행 단계 진찰 (최수란).hwp` (**`2. 분만 진행 단계 진찰`**)\n• 보기 1, 2 (틀림): 감염 예방을 위해 **소독된 장갑**을 반드시 착용해야 하며, **소독된 거즈볼로 대음순(labia)과 질 입구를 소독**한 뒤 내진해야 합니다.\n• 보기 3 (틀림): 내진 시 자궁경부 개대뿐만 아니라 **소실(effacement), 부드러운 정도, 위치, 선진부, 봉합선과 천문(태향), 좌골극(ischial spine) 기준 하강도(station)**를 종합적으로 확인합니다.\n• 보기 4 (틀림): 하강도는 내진 시 좌골극(ischial spine)과의 상대적 위치로 평가하며 자궁저부를 인위적으로 아래로 밀지 않습니다.\n• **보기 5 (맞음)**: 회음부 소독은 감염 방지를 위해 **안쪽에서 바깥쪽으로, 위에서 아래 방향으로** 닦아냅니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [

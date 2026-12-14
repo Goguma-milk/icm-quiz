@@ -392,6 +392,11 @@ body {
   border-color: var(--danger-border);
   color: var(--danger);
 }
+.quick-btn-guessed.has-guessed {
+  background: var(--warn-bg);
+  border-color: var(--warn-border);
+  color: var(--warn);
+}
 
 .home-controls {
   display: flex;
@@ -814,6 +819,15 @@ body {
   font-size: 9px;
   color: #f59e0b;
 }
+.q-grid-item.is-guessed::before {
+  content: "?";
+  position: absolute;
+  top: -4px;
+  left: 2px;
+  font-size: 9px;
+  font-weight: 800;
+  color: var(--warn);
+}
 
 /* Main Area */
 .main {
@@ -890,6 +904,23 @@ body {
 
 .bookmark-btn { font-size: 20px; color: var(--text-muted); }
 .bookmark-btn.active { color: #f59e0b; }
+
+.guessed-btn {
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text-muted);
+  font-weight: 600;
+}
+.guessed-btn:hover {
+  border-color: var(--warn-border);
+  color: var(--warn);
+}
+.guessed-btn.active {
+  background: var(--warn-bg);
+  border-color: var(--warn-border);
+  color: var(--warn);
+  font-weight: 700;
+}
 
 .card-submeta {
   display: flex;
@@ -1687,6 +1718,7 @@ kbd {
   body.view-quiz #btnOpenBackup { display: none; }
   body.view-quiz .toggle-chip { padding: 4px 6px; gap: 4px; font-size: 11px; }
   body.view-quiz #btnOrderToggle { padding: 4px 7px; font-size: 11.5px; }
+  .guessed-btn { padding: 4px 8px; font-size: 12px; }
 
   .home-tabs {
     width: 100%;

@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "v1.11";
+  const APP_VERSION = "v1.12";
   const BASE_QUESTIONS = window.ICM_QUESTIONS || [];
   const TOPICS = window.ICM_TOPICS || [];
   const CLUSTERS = window.ICM_CLUSTERS || [];
@@ -19,8 +19,10 @@
   let userState = loadJson(STORAGE_KEYS.STATE, {
     progress: {}, // qid -> { attempts, wrongCount, inWrongNote, lastSelected: [], lastCorrect: bool|null, revealed: bool }
     bookmarks: {}, // qid -> true
+    guessed: {}, // qid -> true (찍맞 표기, 오답노트 자동 포함)
     memos: {}, // qid -> string
   });
+  if (!userState.guessed) userState.guessed = {};
   let userEdits = loadJson(STORAGE_KEYS.EDITS, {}); // qid -> partial overrides
   let prefs = loadJson(STORAGE_KEYS.PREFS, {
     theme: "light",
@@ -32,7 +34,7 @@
   // Active filters & session state
   let filters = {
     search: "",
-    status: "all", // all | unsolved | wrong | weak | bookmarked | frequent
+    status: "all", // all | unsolved | wrong | weak | guessed | bookmarked | frequent
     year: "all", // all | 2021..2025
     topicId: "all",
     professor: "all",
@@ -113,6 +115,10 @@
     const cur = getProg(qid);
     userState.progress[qid] = { ...cur, ...patch };
     saveState();
+  }
+
+  function isInWrongNote(qid) {
+    return Boolean(getProg(qid).inWrongNote || userState.guessed[qid]);
   }
 
   function arraysEqualAsSet(a, b) {
@@ -210,12 +216,14 @@
     let solved = 0;
     let correct = 0;
     let wrongNote = 0;
+    let guessed = 0;
     let bookmarked = 0;
     let frequent = 0;
 
     for (const q of questionsSubset) {
       const p = getProg(q.id);
-      if (p.inWrongNote) wrongNote++;
+      if (isInWrongNote(q.id)) wrongNote++;
+      if (userState.guessed[q.id]) guessed++;
       if (userState.bookmarks[q.id]) bookmarked++;
       if (q.clusterId) frequent++;
       if (!q.noAnswer) {
@@ -229,7 +237,7 @@
 
     const pctSolved = gradable > 0 ? Math.round((solved / gradable) * 100) : 0;
     const accuracy = solved > 0 ? Math.round((correct / solved) * 100) : null;
-    return { total, gradable, solved, correct, wrongNote, bookmarked, frequent, pctSolved, accuracy };
+    return { total, gradable, solved, correct, wrongNote, guessed, bookmarked, frequent, pctSolved, accuracy };
   }
 
   function resetQuizColumnScroll() {
@@ -341,6 +349,7 @@
       unsolved: "미풀이",
       wrong: "오답노트",
       weak: "취약 문항",
+      guessed: "찍맞 🎲",
       bookmarked: "북마크 ★",
       frequent: "고빈도 기출(2회+)",
     };
@@ -451,12 +460,15 @@
     $("hqAllCnt").textContent = String(overall.total);
     $("hqUnsolvedCnt").textContent = String(unsolvedCount);
     $("hqWrongCnt").textContent = String(overall.wrongNote);
+    $("hqGuessedCnt").textContent = String(overall.guessed);
     $("hqBookmarkedCnt").textContent = String(overall.bookmarked);
     $("hqFrequentCnt").textContent = String(overall.frequent);
 
     $("homeQuickUnsolved").disabled = unsolvedCount === 0;
     $("homeQuickWrong").disabled = overall.wrongNote === 0;
     $("homeQuickWrong").classList.toggle("has-wrong", overall.wrongNote > 0);
+    $("homeQuickGuessed").disabled = overall.guessed === 0;
+    $("homeQuickGuessed").classList.toggle("has-guessed", overall.guessed > 0);
     $("homeQuickBookmarked").disabled = overall.bookmarked === 0;
     $("homeQuickFrequent").disabled = overall.frequent === 0;
 
@@ -800,7 +812,7 @@
     let wrongNoteCnt = 0;
     for (const q of allQs) {
       const p = getProg(q.id);
-      if (p.inWrongNote) wrongNoteCnt++;
+      if (isInWrongNote(q.id)) wrongNoteCnt++;
       if (!q.noAnswer && p.attempts > 0) {
         solvedCnt++;
         if (p.lastCorrect) correctCnt++;
@@ -818,6 +830,7 @@
       unsolved: 0,
       wrong: 0,
       weak: 0,
+      guessed: 0,
       bookmarked: 0,
       frequent: 0,
     };
@@ -825,8 +838,9 @@
     for (const q of baseMatches) {
       const p = getProg(q.id);
       if (p.attempts === 0 && !p.revealed) counts.unsolved++;
-      if (p.inWrongNote) counts.wrong++;
+      if (isInWrongNote(q.id)) counts.wrong++;
       if (p.wrongCount > 0) counts.weak++;
+      if (userState.guessed[q.id]) counts.guessed++;
       if (userState.bookmarks[q.id]) counts.bookmarked++;
       if (q.clusterId) counts.frequent++;
     }
@@ -843,9 +857,11 @@
         case "unsolved":
           return p.attempts === 0 && !p.revealed;
         case "wrong":
-          return p.inWrongNote;
+          return isInWrongNote(q.id);
         case "weak":
           return p.wrongCount > 0;
+        case "guessed":
+          return Boolean(userState.guessed[q.id]);
         case "bookmarked":
           return Boolean(userState.bookmarks[q.id]);
         case "frequent":
@@ -899,6 +915,7 @@
       if (idx === currentIdx) btn.classList.add("is-current");
       if (p.lastCorrect === true) btn.classList.add("is-correct");
       else if (p.lastCorrect === false) btn.classList.add("is-wrong");
+      if (userState.guessed[qid]) btn.classList.add("is-guessed");
       if (userState.bookmarks[qid]) btn.classList.add("is-bookmarked");
 
       const parts = qid.split("-");
@@ -946,7 +963,11 @@
     if (q._isEdited) badges.push(`<span class="badge badge-edited">✏️ 수정됨</span>`);
     $("cardBadges").innerHTML = badges.join("");
 
-    // Bookmark
+    // Guessed & Bookmark
+    const gs = Boolean(userState.guessed[qid]);
+    $("btnGuessed").classList.toggle("active", gs);
+    $("btnGuessed").textContent = gs ? "🎲 찍맞 ✓" : "🎲 찍맞";
+
     const bm = Boolean(userState.bookmarks[qid]);
     $("btnBookmark").textContent = bm ? "★" : "☆";
     $("btnBookmark").classList.toggle("active", bm);
@@ -1096,7 +1117,7 @@
     $("btnPrev").disabled = currentIdx <= 0;
     $("btnNext").disabled = currentIdx >= filteredIds.length - 1;
     $("btnRetryCurrent").classList.toggle("hidden", !(isAnswered || isNoAnsRevealed));
-    $("btnClearWrong").classList.toggle("hidden", !prog.inWrongNote);
+    $("btnClearWrong").classList.toggle("hidden", !isInWrongNote(qid));
     $("sourceRefText").textContent = q.sourceRef || "";
     updateMemoCollapseUI(qid);
   }
@@ -1133,6 +1154,9 @@
       if (cq.noAnswer) statusTxt = "정답없음";
       else if (cp.lastCorrect === true) statusTxt = "정답 ✓";
       else if (cp.lastCorrect === false) statusTxt = "오답 ✕";
+      if (userState.guessed[qid]) {
+        statusTxt = statusTxt === "미풀이" ? "찍맞 🎲" : `${statusTxt} · 🎲`;
+      }
 
       btn.innerHTML = `
         <span class="cluster-item-id">${cq.year} #${cq.number}</span>
@@ -1229,7 +1253,7 @@
     let wrongNoteCnt = 0;
     for (const q of allQs) {
       const p = getProg(q.id);
-      if (p.inWrongNote) wrongNoteCnt++;
+      if (isInWrongNote(q.id)) wrongNoteCnt++;
       if (!q.noAnswer && p.attempts > 0) {
         solvedCnt++;
         if (p.lastCorrect) correctCnt++;
@@ -1239,6 +1263,31 @@
     $("statSolved").textContent = `풀이 ${solvedCnt}/${gradableTotal}`;
     $("statAccuracy").textContent = solvedCnt > 0 ? `정답률 ${Math.round((correctCnt / solvedCnt) * 100)}%` : "정답률 -%";
     $("statWrongCount").textContent = `오답 ${wrongNoteCnt}`;
+
+    const baseMatches = allQs.filter(matchesBaseFilters);
+    const counts = {
+      all: baseMatches.length,
+      unsolved: 0,
+      wrong: 0,
+      weak: 0,
+      guessed: 0,
+      bookmarked: 0,
+      frequent: 0,
+    };
+    for (const q of baseMatches) {
+      const p = getProg(q.id);
+      if (p.attempts === 0 && !p.revealed) counts.unsolved++;
+      if (isInWrongNote(q.id)) counts.wrong++;
+      if (p.wrongCount > 0) counts.weak++;
+      if (userState.guessed[q.id]) counts.guessed++;
+      if (userState.bookmarks[q.id]) counts.bookmarked++;
+      if (q.clusterId) counts.frequent++;
+    }
+    document.querySelectorAll("#statusTabs .cnt").forEach((el) => {
+      const key = el.getAttribute("data-cnt");
+      el.textContent = counts[key] ?? 0;
+    });
+
     if (currentView === "home") {
       renderHomeView();
     }
@@ -1382,13 +1431,15 @@
   // Backup / Restore Modal
   function openBackupModal() {
     const progKeys = Object.keys(userState.progress);
-    const wrongCnt = progKeys.filter((k) => userState.progress[k].inWrongNote).length;
+    const wrongCnt = getMergedQuestions().filter((q) => isInWrongNote(q.id)).length;
+    const guessedCnt = Object.keys(userState.guessed).length;
     const bmCnt = Object.keys(userState.bookmarks).length;
     const memoCnt = Object.values(userState.memos).filter((v) => v && v.trim()).length;
     const editCnt = Object.keys(userEdits).length;
     $("backupSummary").innerHTML = `
       <div>풀이 기록 문항: <strong>${progKeys.length}</strong></div>
       <div>현재 오답노트: <strong>${wrongCnt}</strong></div>
+      <div>찍맞 문항: <strong>${guessedCnt}</strong></div>
       <div>북마크 문항: <strong>${bmCnt}</strong></div>
       <div>작성한 메모: <strong>${memoCnt}</strong></div>
       <div>편집된 문항: <strong>${editCnt}</strong></div>
@@ -1424,7 +1475,9 @@
           alert("올바른 ICM 퀴즈 백업 JSON 파일이 아닙니다.");
           return;
         }
-        if (parsed.userState) userState = parsed.userState;
+        if (parsed.userState) {
+          userState = { progress: {}, bookmarks: {}, guessed: {}, memos: {}, ...parsed.userState };
+        }
         if (parsed.userEdits) userEdits = parsed.userEdits;
         if (parsed.prefs) prefs = { ...prefs, ...parsed.prefs };
         saveState();
@@ -1493,6 +1546,7 @@
     $("homeQuickAll").addEventListener("click", () => enterQuizWithFilter({ status: "all" }));
     $("homeQuickUnsolved").addEventListener("click", () => enterQuizWithFilter({ status: "unsolved" }));
     $("homeQuickWrong").addEventListener("click", () => enterQuizWithFilter({ status: "wrong" }));
+    $("homeQuickGuessed").addEventListener("click", () => enterQuizWithFilter({ status: "guessed" }));
     $("homeQuickBookmarked").addEventListener("click", () => enterQuizWithFilter({ status: "bookmarked" }));
     $("homeQuickFrequent").addEventListener("click", () => enterQuizWithFilter({ status: "frequent" }));
 
@@ -1623,6 +1677,17 @@
     $("btnEmptyReset").addEventListener("click", resetAllFilters);
 
     // Card actions
+    $("btnGuessed").addEventListener("click", () => {
+      if (!filteredIds.length) return;
+      const qid = filteredIds[currentIdx];
+      if (userState.guessed[qid]) delete userState.guessed[qid];
+      else userState.guessed[qid] = true;
+      saveState();
+      renderQuestionGrid();
+      updateCountersOnly();
+      renderCurrentQuestion();
+    });
+
     $("btnBookmark").addEventListener("click", () => {
       if (!filteredIds.length) return;
       const qid = filteredIds[currentIdx];
@@ -1630,6 +1695,7 @@
       else userState.bookmarks[qid] = true;
       saveState();
       renderQuestionGrid();
+      updateCountersOnly();
       renderCurrentQuestion();
     });
 
@@ -1675,6 +1741,11 @@
     $("btnClearWrong").addEventListener("click", () => {
       const qid = filteredIds[currentIdx];
       setProg(qid, { inWrongNote: false });
+      if (userState.guessed[qid]) {
+        delete userState.guessed[qid];
+        saveState();
+      }
+      renderQuestionGrid();
       updateCountersOnly();
       renderCurrentQuestion();
     });
@@ -1750,9 +1821,10 @@
       }
     });
     $("btnResetProgressOnly").addEventListener("click", () => {
-      if (confirm("풀이 기록, 오답노트, 북마크를 모두 초기화할까요? (개인 메모와 문항 편집은 유지됩니다)")) {
+      if (confirm("풀이 기록, 오답노트, 찍맞, 북마크를 모두 초기화할까요? (개인 메모와 문항 편집은 유지됩니다)")) {
         userState.progress = {};
         userState.bookmarks = {};
+        userState.guessed = {};
         saveState();
         resetQuizSession();
         $("backupModal").classList.add("hidden");
@@ -1761,8 +1833,8 @@
       }
     });
     $("btnResetAllUserData").addEventListener("click", () => {
-      if (confirm("풀이 기록, 오답노트, 북마크, 개인 메모, 문항 편집을 전부 삭제하고 초기화할까요?")) {
-        userState = { progress: {}, bookmarks: {}, memos: {} };
+      if (confirm("풀이 기록, 오답노트, 찍맞, 북마크, 개인 메모, 문항 편집을 전부 삭제하고 초기화할까요?")) {
+        userState = { progress: {}, bookmarks: {}, guessed: {}, memos: {} };
         userEdits = {};
         saveState();
         saveEdits();
@@ -1911,6 +1983,9 @@
       } else if (e.key.toLowerCase() === "b") {
         e.preventDefault();
         $("btnBookmark").click();
+      } else if (e.key.toLowerCase() === "g") {
+        e.preventDefault();
+        $("btnGuessed").click();
       } else if (e.key.toLowerCase() === "m") {
         e.preventDefault();
         memoMobileExpanded = true;

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>임상의학입문 족보 마스터 (2021–2025)</title>
-  <link rel="stylesheet" href="styles.css?v=1.11" />
+  <link rel="stylesheet" href="styles.css?v=1.12" />
 </head>
 <body>
   <!-- Top App Bar -->
@@ -23,7 +23,7 @@
         <div>
           <div class="brand-title-row">
             <h1 class="brand-title">임상의학입문 족보 퀴즈</h1>
-            <span id="appVersionBadge" class="version-badge" title="현재 프로그램 버전">v1.11</span>
+            <span id="appVersionBadge" class="version-badge" title="현재 프로그램 버전">v1.12</span>
           </div>
           <span class="brand-sub">2021–2025 기출 · 2026 시간표 기준</span>
         </div>
@@ -76,6 +76,10 @@
         <button id="homeQuickWrong" class="quick-btn quick-btn-wrong" type="button">
           <span>오답노트</span>
           <span class="cnt" id="hqWrongCnt">0</span>
+        </button>
+        <button id="homeQuickGuessed" class="quick-btn quick-btn-guessed" type="button">
+          <span>찍맞 🎲</span>
+          <span class="cnt" id="hqGuessedCnt">0</span>
         </button>
         <button id="homeQuickBookmarked" class="quick-btn" type="button">
           <span>북마크 ★</span>
@@ -141,6 +145,7 @@
             <button class="status-btn" data-status="unsolved">미풀이 <span class="cnt" data-cnt="unsolved">0</span></button>
             <button class="status-btn" data-status="wrong">오답노트 <span class="cnt" data-cnt="wrong">0</span></button>
             <button class="status-btn" data-status="weak">취약 문항 <span class="cnt" data-cnt="weak">0</span></button>
+            <button class="status-btn" data-status="guessed">찍맞 🎲 <span class="cnt" data-cnt="guessed">0</span></button>
             <button class="status-btn" data-status="bookmarked">북마크 ★ <span class="cnt" data-cnt="bookmarked">0</span></button>
             <button class="status-btn" data-status="frequent">고빈도(2회+) <span class="cnt" data-cnt="frequent">0</span></button>
           </div>
@@ -230,6 +235,7 @@
         <div class="card-header">
           <div class="card-badges" id="cardBadges"></div>
           <div class="card-header-actions">
+            <button id="btnGuessed" class="btn btn-sm guessed-btn" title="찍맞 표시 (G) · 오답노트 자동 포함" aria-label="찍맞">🎲 찍맞</button>
             <button id="btnBookmark" class="icon-btn bookmark-btn" title="북마크 (B)" aria-label="북마크">☆</button>
             <button id="btnEditQuestion" class="btn btn-sm btn-ghost" title="문항/정답/해설 편집">✏️ 편집</button>
           </div>
@@ -440,6 +446,7 @@
           <li><kbd>Enter</kbd> / <kbd>Space</kbd> <span>정답 확인 또는 다음 문제로 이동</span></li>
           <li><kbd>←</kbd> / <kbd>→</kbd> <span>이전 / 다음 문제 이동</span></li>
           <li><kbd>B</kbd> <span>현재 문항 북마크(★) 전환</span></li>
+          <li><kbd>G</kbd> <span>현재 문항 찍맞(🎲) 전환 (오답노트 자동 포함)</span></li>
           <li><kbd>M</kbd> <span>개인 메모 입력창 포커스</span></li>
           <li><kbd>H</kbd> <span>홈 화면으로 돌아가기</span></li>
           <li><kbd>Esc</kbd> <span>이미지 확대창 / 모달 닫기</span></li>
@@ -449,8 +456,8 @@
     </div>
   </div>
 
-  <script src="data/topics.js?v=1.11"></script>
-  <script src="data/questions.js?v=1.11"></script>
-  <script src="app.js?v=1.11"></script>
+  <script src="data/topics.js?v=1.12"></script>
+  <script src="data/questions.js?v=1.12"></script>
+  <script src="app.js?v=1.12"></script>
 </body>
 </html>

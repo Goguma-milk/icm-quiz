@@ -1142,6 +1142,21 @@ body {
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
 }
+.explanation-text strong {
+  font-weight: 700;
+  color: var(--text);
+}
+.explanation-text code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.explanation-text strong code {
+  font-weight: 700;
+}
 
 /* Memo */
 .memo-section {

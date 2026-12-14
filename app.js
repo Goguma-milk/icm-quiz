@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "v1.9";
+  const APP_VERSION = "v1.10";
   const BASE_QUESTIONS = window.ICM_QUESTIONS || [];
   const TOPICS = window.ICM_TOPICS || [];
   const CLUSTERS = window.ICM_CLUSTERS || [];
@@ -1061,9 +1061,14 @@
           resBanner.textContent = `✕ 오답입니다. (정답: ${dispCorrectNums}번)`;
         }
       }
-      $("expSourceBadge").textContent = q.isAiGenerated ? "AI 추정 해설 (2025)" : "원본 풀이/교수님 해설";
+      const isLectureVerified = q.isAiGenerated && (q.explanation || "").startsWith("[강의록 반영]");
+      $("expSourceBadge").textContent = q.isAiGenerated
+        ? (isLectureVerified ? "강의록 반영 해설 (2025)" : "AI 추정 해설 (2025)")
+        : "원본 풀이/교수님 해설";
       $("expSourceBadge").className = q.isAiGenerated ? "badge badge-ai" : "badge";
-      $("explanationText").textContent = q.explanation || "별도의 텍스트 해설이 없습니다. 아래 첨부 이미지를 참고하세요.";
+      $("explanationText").innerHTML = formatExplanationHtml(
+        q.explanation || "별도의 텍스트 해설이 없습니다. 아래 첨부 이미지를 참고하세요."
+      );
       renderImageGallery($("explanationImages"), q.explanationImages || [], `${q.id} 해설/강의록 이미지`);
     }
 
@@ -1891,6 +1896,13 @@
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
+  }
+
+  function formatExplanationHtml(str) {
+    let html = escapeHtml(str || "");
+    html = html.replace(/`([^`\n]+)`/g, "<code>$1</code>");
+    html = html.replace(/\*\*([^\n]+?)\*\*/g, "<strong>$1</strong>");
+    return html;
   }
 
   init();

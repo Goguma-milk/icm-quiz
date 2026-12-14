@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>임상의학입문 족보 마스터 (2021–2025)</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=1.7" />
 </head>
 <body>
   <!-- Top App Bar -->
@@ -23,7 +23,7 @@
         <div>
           <div class="brand-title-row">
             <h1 class="brand-title">임상의학입문 족보 퀴즈</h1>
-            <span id="appVersionBadge" class="version-badge" title="현재 프로그램 버전">v1.6</span>
+            <span id="appVersionBadge" class="version-badge" title="현재 프로그램 버전">v1.7</span>
           </div>
           <span class="brand-sub">2021–2025 기출 · 2026 시간표 기준</span>
         </div>
@@ -250,59 +250,65 @@
           <div id="clusterList" class="cluster-list"></div>
         </section>
 
-        <!-- Question Body -->
-        <section class="question-body">
-          <div class="q-progress-row">
-            <span id="qCounter" class="q-counter">1 / 1</span>
-            <span id="qHistoryMeta" class="q-history-meta"></span>
-          </div>
-          <div id="questionText" class="question-text"></div>
-          <div id="questionImages" class="image-gallery"></div>
-        </section>
+        <div class="quiz-split-grid">
+          <div id="quizColLeft" class="quiz-col-left">
+            <!-- Question Body -->
+            <section class="question-body">
+              <div class="q-progress-row">
+                <span id="qCounter" class="q-counter">1 / 1</span>
+                <span id="qHistoryMeta" class="q-history-meta"></span>
+              </div>
+              <div id="questionText" class="question-text"></div>
+              <div id="questionImages" class="image-gallery"></div>
+            </section>
 
-        <!-- No-Answer Notice Banner -->
-        <div id="noAnswerBanner" class="notice-banner hidden">
-          <span class="notice-icon">ℹ️</span>
-          <div>
-            <strong>정답 미확정 문항</strong>
-            <p id="noAnswerReasonText"></p>
-          </div>
-        </div>
-
-        <!-- Choices -->
-        <section id="choicesSection" class="choices-section">
-          <div id="choicesHint" class="choices-hint hidden"></div>
-          <div id="choicesList" class="choices-list"></div>
-          <div id="multiSubmitWrap" class="multi-submit-wrap hidden">
-            <button id="btnSubmitMulti" class="btn btn-primary">정답 확인 (Enter)</button>
-          </div>
-          <div id="revealNoAnsWrap" class="multi-submit-wrap hidden">
-            <button id="btnRevealNoAns" class="btn btn-primary">해설 / 강의록 슬라이드 보기 (Enter)</button>
-          </div>
-        </section>
-
-        <!-- Result & Explanation Panel -->
-        <section id="explanationSection" class="explanation-section hidden">
-          <div id="resultBanner" class="result-banner"></div>
-          <div class="exp-header">
-            <span class="exp-title">해설 및 참고자료</span>
-            <span id="expSourceBadge" class="badge"></span>
-          </div>
-          <div id="explanationText" class="explanation-text"></div>
-          <div id="explanationImages" class="image-gallery"></div>
-        </section>
-
-        <!-- Personal Memo -->
-        <section id="memoSection" class="memo-section is-collapsed-mobile">
-          <div class="memo-header">
-            <label for="memoTextarea" class="memo-title">📝 개인 메모 (M)</label>
-            <div class="memo-header-right">
-              <span id="memoStatus" class="memo-status"></span>
-              <button id="btnToggleMemo" class="btn btn-xs btn-ghost memo-toggle-btn" type="button">펼치기 ▾</button>
+            <!-- No-Answer Notice Banner -->
+            <div id="noAnswerBanner" class="notice-banner hidden">
+              <span class="notice-icon">ℹ️</span>
+              <div>
+                <strong>정답 미확정 문항</strong>
+                <p id="noAnswerReasonText"></p>
+              </div>
             </div>
           </div>
-          <textarea id="memoTextarea" class="memo-input" rows="2" placeholder="헷갈리는 포인트, 암기법, 교수님 강조 사항을 기록하세요..."></textarea>
-        </section>
+
+          <div id="quizColRight" class="quiz-col-right">
+            <!-- Choices -->
+            <section id="choicesSection" class="choices-section">
+              <div id="choicesHint" class="choices-hint hidden"></div>
+              <div id="choicesList" class="choices-list"></div>
+              <div id="multiSubmitWrap" class="multi-submit-wrap hidden">
+                <button id="btnSubmitMulti" class="btn btn-primary">정답 확인 (Enter)</button>
+              </div>
+              <div id="revealNoAnsWrap" class="multi-submit-wrap hidden">
+                <button id="btnRevealNoAns" class="btn btn-primary">해설 / 강의록 슬라이드 보기 (Enter)</button>
+              </div>
+            </section>
+
+            <!-- Result & Explanation Panel -->
+            <section id="explanationSection" class="explanation-section hidden">
+              <div id="resultBanner" class="result-banner"></div>
+              <div class="exp-header">
+                <span class="exp-title">해설 및 참고자료</span>
+                <span id="expSourceBadge" class="badge"></span>
+              </div>
+              <div id="explanationText" class="explanation-text"></div>
+              <div id="explanationImages" class="image-gallery"></div>
+            </section>
+
+            <!-- Personal Memo -->
+            <section id="memoSection" class="memo-section is-collapsed-mobile">
+              <div class="memo-header">
+                <label for="memoTextarea" class="memo-title">📝 개인 메모 (M)</label>
+                <div class="memo-header-right">
+                  <span id="memoStatus" class="memo-status"></span>
+                  <button id="btnToggleMemo" class="btn btn-xs btn-ghost memo-toggle-btn" type="button">펼치기 ▾</button>
+                </div>
+              </div>
+              <textarea id="memoTextarea" class="memo-input" rows="2" placeholder="헷갈리는 포인트, 암기법, 교수님 강조 사항을 기록하세요..."></textarea>
+            </section>
+          </div>
+        </div>
 
         <!-- Card Footer Navigation -->
         <footer class="card-footer">
@@ -443,8 +449,8 @@
     </div>
   </div>
 
-  <script src="data/topics.js"></script>
-  <script src="data/questions.js"></script>
-  <script src="app.js"></script>
+  <script src="data/topics.js?v=1.7"></script>
+  <script src="data/questions.js?v=1.7"></script>
+  <script src="app.js?v=1.7"></script>
 </body>
 </html>

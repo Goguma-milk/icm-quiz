@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "v1.6";
+  const APP_VERSION = "v1.7";
   const BASE_QUESTIONS = window.ICM_QUESTIONS || [];
   const TOPICS = window.ICM_TOPICS || [];
   const CLUSTERS = window.ICM_CLUSTERS || [];
@@ -231,6 +231,11 @@
     return { total, gradable, solved, correct, wrongNote, bookmarked, frequent, pctSolved, accuracy };
   }
 
+  function resetQuizColumnScroll() {
+    $("quizColLeft").scrollTop = 0;
+    $("quizColRight").scrollTop = 0;
+  }
+
   function showHomeView(opts = {}) {
     closeLightbox();
     document.querySelectorAll(".modal").forEach((m) => m.classList.add("hidden"));
@@ -245,6 +250,8 @@
     }
 
     currentView = "home";
+    document.body.classList.add("view-home");
+    document.body.classList.remove("view-quiz");
     closeMobileSidebar();
     $("homeView").classList.remove("hidden");
     $("quizLayout").classList.add("hidden");
@@ -258,6 +265,8 @@
   function showQuizView(opts = {}) {
     const wasHome = currentView !== "quiz";
     currentView = "quiz";
+    document.body.classList.add("view-quiz");
+    document.body.classList.remove("view-home");
     $("homeView").classList.add("hidden");
     $("quizLayout").classList.remove("hidden");
     $("btnToggleSidebar").classList.remove("hidden");
@@ -301,6 +310,7 @@
     memoMobileExpanded = false;
     showQuizView();
     rebuildFilteredList(true);
+    resetQuizColumnScroll();
   }
 
   function updateQuizContextBar() {
@@ -888,6 +898,7 @@
         memoMobileExpanded = false;
         renderQuestionGrid();
         renderCurrentQuestion();
+        resetQuizColumnScroll();
         closeMobileSidebar();
       });
       grid.appendChild(btn);
@@ -1124,6 +1135,7 @@
       memoMobileExpanded = false;
       renderQuestionGrid();
       renderCurrentQuestion();
+      resetQuizColumnScroll();
     }
   }
 
@@ -1642,6 +1654,7 @@
         memoMobileExpanded = false;
         renderQuestionGrid();
         renderCurrentQuestion();
+        resetQuizColumnScroll();
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
     });
@@ -1653,6 +1666,7 @@
         memoMobileExpanded = false;
         renderQuestionGrid();
         renderCurrentQuestion();
+        resetQuizColumnScroll();
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
     });

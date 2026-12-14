@@ -23,7 +23,7 @@
         <div>
           <div class="brand-title-row">
             <h1 class="brand-title">임상의학입문 족보 퀴즈</h1>
-            <span id="appVersionBadge" class="version-badge" title="현재 프로그램 버전">v1.5</span>
+            <span id="appVersionBadge" class="version-badge" title="현재 프로그램 버전">v1.6</span>
           </div>
           <span class="brand-sub">2021–2025 기출 · 2026 시간표 기준</span>
         </div>
@@ -293,10 +293,13 @@
         </section>
 
         <!-- Personal Memo -->
-        <section class="memo-section">
+        <section id="memoSection" class="memo-section is-collapsed-mobile">
           <div class="memo-header">
             <label for="memoTextarea" class="memo-title">📝 개인 메모 (M)</label>
-            <span id="memoStatus" class="memo-status"></span>
+            <div class="memo-header-right">
+              <span id="memoStatus" class="memo-status"></span>
+              <button id="btnToggleMemo" class="btn btn-xs btn-ghost memo-toggle-btn" type="button">펼치기 ▾</button>
+            </div>
           </div>
           <textarea id="memoTextarea" class="memo-input" rows="2" placeholder="헷갈리는 포인트, 암기법, 교수님 강조 사항을 기록하세요..."></textarea>
         </section>

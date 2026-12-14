@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "v1.5";
+  const APP_VERSION = "v1.6";
   const BASE_QUESTIONS = window.ICM_QUESTIONS || [];
   const TOPICS = window.ICM_TOPICS || [];
   const CLUSTERS = window.ICM_CLUSTERS || [];
@@ -48,6 +48,7 @@
   let currentView = "home"; // "home" | "quiz"
   let homeTab = "topics"; // "topics" | "professors" | "years"
   let homeSearch = "";
+  let memoMobileExpanded = false;
 
   // Lightbox state
   let lbImages = []; // [{ src, caption }]
@@ -139,13 +140,17 @@
     return choicePerms[q.id];
   }
 
+  function isCompactViewport() {
+    return window.matchMedia("(max-width: 1024px), (hover: none) and (pointer: coarse)").matches;
+  }
+
   // Initialization
   function init() {
     $("appVersionBadge").textContent = APP_VERSION;
     applyTheme(prefs.theme);
     $("chkShuffleChoices").checked = prefs.shuffleChoices;
     updateOrderBtnUI();
-    if (!prefs.sidebarOpen && window.innerWidth > 960) {
+    if (!prefs.sidebarOpen && !isCompactViewport()) {
       $("sidebar").classList.add("collapsed");
     }
 
@@ -293,6 +298,7 @@
 
     syncFilterControlsFromState();
     clusterOpen = false;
+    memoMobileExpanded = false;
     showQuizView();
     rebuildFilteredList(true);
   }
@@ -879,6 +885,7 @@
       btn.addEventListener("click", () => {
         currentIdx = idx;
         clusterOpen = false;
+        memoMobileExpanded = false;
         renderQuestionGrid();
         renderCurrentQuestion();
         closeMobileSidebar();
@@ -1059,6 +1066,17 @@
     $("btnRetryCurrent").classList.toggle("hidden", !(isAnswered || isNoAnsRevealed));
     $("btnClearWrong").classList.toggle("hidden", !prog.inWrongNote);
     $("sourceRefText").textContent = q.sourceRef || "";
+    updateMemoCollapseUI(qid);
+  }
+
+  function updateMemoCollapseUI(qid) {
+    const hasMemo = Boolean((userState.memos[qid] || "").trim());
+    $("memoSection").classList.toggle("is-collapsed-mobile", !memoMobileExpanded);
+    $("btnToggleMemo").textContent = memoMobileExpanded
+      ? "접기 ▴"
+      : hasMemo
+      ? "작성됨 · 펼치기 ▾"
+      : "펼치기 ▾";
   }
 
   function renderClusterPanel(cluster, currentQid) {
@@ -1103,6 +1121,7 @@
     }
     if (idx >= 0) {
       currentIdx = idx;
+      memoMobileExpanded = false;
       renderQuestionGrid();
       renderCurrentQuestion();
     }
@@ -1474,7 +1493,7 @@
 
     // Sidebar toggle
     $("btnToggleSidebar").addEventListener("click", () => {
-      if (window.innerWidth <= 960) {
+      if (isCompactViewport()) {
         const opening = !$("sidebar").classList.contains("mobile-open");
         $("sidebar").classList.toggle("mobile-open", opening);
         $("sidebarBackdrop").classList.toggle("hidden", !opening);
@@ -1620,6 +1639,7 @@
       if (currentIdx > 0) {
         currentIdx--;
         clusterOpen = false;
+        memoMobileExpanded = false;
         renderQuestionGrid();
         renderCurrentQuestion();
         window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1630,9 +1650,19 @@
       if (currentIdx < filteredIds.length - 1) {
         currentIdx++;
         clusterOpen = false;
+        memoMobileExpanded = false;
         renderQuestionGrid();
         renderCurrentQuestion();
         window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    });
+
+    $("btnToggleMemo").addEventListener("click", () => {
+      if (!filteredIds.length) return;
+      memoMobileExpanded = !memoMobileExpanded;
+      updateMemoCollapseUI(filteredIds[currentIdx]);
+      if (memoMobileExpanded) {
+        $("memoTextarea").focus();
       }
     });
 
@@ -1834,6 +1864,8 @@
         $("btnBookmark").click();
       } else if (e.key.toLowerCase() === "m") {
         e.preventDefault();
+        memoMobileExpanded = true;
+        updateMemoCollapseUI(q.id);
         $("memoTextarea").focus();
       }
     });

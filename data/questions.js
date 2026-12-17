@@ -45,7 +45,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-001"
   },
   {
     "id": "2021-02",
@@ -96,7 +96,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": "cluster-001"
+    "clusterId": "cluster-002"
   },
   {
     "id": "2021-03",
@@ -143,7 +143,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": "cluster-002"
+    "clusterId": "cluster-003"
   },
   {
     "id": "2021-04",
@@ -190,7 +190,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-004"
   },
   {
     "id": "2021-05",
@@ -238,7 +238,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": "cluster-003"
+    "clusterId": "cluster-005"
   },
   {
     "id": "2021-06",
@@ -285,7 +285,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-006"
   },
   {
     "id": "2021-07",
@@ -333,7 +333,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": "cluster-004"
+    "clusterId": "cluster-007"
   },
   {
     "id": "2021-08",
@@ -381,7 +381,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": "cluster-005"
+    "clusterId": "cluster-008"
   },
   {
     "id": "2021-09",
@@ -428,7 +428,7 @@ window.ICM_QUESTIONS = [
     "topicId": 2,
     "examProfessor": "김아름",
     "examProfessorInferred": false,
-    "clusterId": "cluster-006"
+    "clusterId": "cluster-009"
   },
   {
     "id": "2021-10",
@@ -476,7 +476,7 @@ window.ICM_QUESTIONS = [
     "topicId": 2,
     "examProfessor": "김아름",
     "examProfessorInferred": false,
-    "clusterId": "cluster-007"
+    "clusterId": "cluster-010"
   },
   {
     "id": "2021-11",
@@ -674,7 +674,7 @@ window.ICM_QUESTIONS = [
     "topicId": 15,
     "examProfessor": "전윤상",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-011"
   },
   {
     "id": "2021-15",
@@ -723,7 +723,7 @@ window.ICM_QUESTIONS = [
     "topicId": 22,
     "examProfessor": "최성환",
     "examProfessorInferred": false,
-    "clusterId": "cluster-008"
+    "clusterId": "cluster-012"
   },
   {
     "id": "2021-16",
@@ -772,7 +772,7 @@ window.ICM_QUESTIONS = [
     "topicId": 22,
     "examProfessor": "최성환",
     "examProfessorInferred": false,
-    "clusterId": "cluster-009"
+    "clusterId": "cluster-013"
   },
   {
     "id": "2021-17",
@@ -820,7 +820,7 @@ window.ICM_QUESTIONS = [
     "topicId": 24,
     "examProfessor": "권순욱",
     "examProfessorInferred": false,
-    "clusterId": "cluster-010"
+    "clusterId": "cluster-014"
   },
   {
     "id": "2021-18",
@@ -869,7 +869,7 @@ window.ICM_QUESTIONS = [
     "topicId": 24,
     "examProfessor": "권순욱",
     "examProfessorInferred": false,
-    "clusterId": "cluster-011"
+    "clusterId": "cluster-015"
   },
   {
     "id": "2021-19",
@@ -916,7 +916,7 @@ window.ICM_QUESTIONS = [
     "topicId": 13,
     "examProfessor": "김정수",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-016"
   },
   {
     "id": "2021-20",
@@ -965,7 +965,7 @@ window.ICM_QUESTIONS = [
     "topicId": 13,
     "examProfessor": "김정수",
     "examProfessorInferred": false,
-    "clusterId": "cluster-012"
+    "clusterId": "cluster-017"
   },
   {
     "id": "2021-21",
@@ -1013,7 +1013,7 @@ window.ICM_QUESTIONS = [
     "topicId": 13,
     "examProfessor": "김정수",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-018"
   },
   {
     "id": "2021-22",
@@ -1062,7 +1062,7 @@ window.ICM_QUESTIONS = [
     "topicId": 13,
     "examProfessor": "김정수",
     "examProfessorInferred": false,
-    "clusterId": "cluster-013"
+    "clusterId": "cluster-019"
   },
   {
     "id": "2021-23",
@@ -1111,7 +1111,7 @@ window.ICM_QUESTIONS = [
     "topicId": 13,
     "examProfessor": "김정수",
     "examProfessorInferred": false,
-    "clusterId": "cluster-014"
+    "clusterId": "cluster-020"
   },
   {
     "id": "2021-24",
@@ -1208,7 +1208,7 @@ window.ICM_QUESTIONS = [
     "topicId": 14,
     "examProfessor": "김현지",
     "examProfessorInferred": false,
-    "clusterId": "cluster-015"
+    "clusterId": "cluster-021"
   },
   {
     "id": "2021-26",
@@ -1258,7 +1258,7 @@ window.ICM_QUESTIONS = [
     "topicId": 14,
     "examProfessor": "김현지",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-022"
   },
   {
     "id": "2021-27",
@@ -1305,7 +1305,7 @@ window.ICM_QUESTIONS = [
     "topicId": 31,
     "examProfessor": "박신영",
     "examProfessorInferred": false,
-    "clusterId": "cluster-016"
+    "clusterId": "cluster-023"
   },
   {
     "id": "2021-28",
@@ -1352,7 +1352,7 @@ window.ICM_QUESTIONS = [
     "topicId": 31,
     "examProfessor": "박신영",
     "examProfessorInferred": false,
-    "clusterId": "cluster-017"
+    "clusterId": "cluster-024"
   },
   {
     "id": "2021-29",
@@ -1399,7 +1399,7 @@ window.ICM_QUESTIONS = [
     "topicId": 10,
     "examProfessor": "박희권",
     "examProfessorInferred": false,
-    "clusterId": "cluster-018"
+    "clusterId": "cluster-025"
   },
   {
     "id": "2021-30",
@@ -1448,7 +1448,7 @@ window.ICM_QUESTIONS = [
     "topicId": 10,
     "examProfessor": "박희권",
     "examProfessorInferred": false,
-    "clusterId": "cluster-019"
+    "clusterId": "cluster-026"
   },
   {
     "id": "2021-31",
@@ -1497,7 +1497,7 @@ window.ICM_QUESTIONS = [
     "topicId": 10,
     "examProfessor": "박희권",
     "examProfessorInferred": false,
-    "clusterId": "cluster-020"
+    "clusterId": "cluster-027"
   },
   {
     "id": "2021-32",
@@ -1645,7 +1645,7 @@ window.ICM_QUESTIONS = [
     "topicId": 16,
     "examProfessor": "신종범",
     "examProfessorInferred": false,
-    "clusterId": "cluster-021"
+    "clusterId": "cluster-028"
   },
   {
     "id": "2021-35",
@@ -1692,7 +1692,7 @@ window.ICM_QUESTIONS = [
     "topicId": 16,
     "examProfessor": "신종범",
     "examProfessorInferred": false,
-    "clusterId": "cluster-022"
+    "clusterId": "cluster-029"
   },
   {
     "id": "2021-36",
@@ -1739,7 +1739,7 @@ window.ICM_QUESTIONS = [
     "topicId": 16,
     "examProfessor": "신종범",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-030"
   },
   {
     "id": "2021-37",
@@ -1786,7 +1786,7 @@ window.ICM_QUESTIONS = [
     "topicId": 26,
     "examProfessor": "신헬렌키",
     "examProfessorInferred": false,
-    "clusterId": "cluster-023"
+    "clusterId": "cluster-031"
   },
   {
     "id": "2021-38",
@@ -1834,7 +1834,7 @@ window.ICM_QUESTIONS = [
     "topicId": 26,
     "examProfessor": "신헬렌키",
     "examProfessorInferred": false,
-    "clusterId": "cluster-024"
+    "clusterId": "cluster-032"
   },
   {
     "id": "2021-39",
@@ -1881,7 +1881,7 @@ window.ICM_QUESTIONS = [
     "topicId": 25,
     "examProfessor": "이유진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-025"
+    "clusterId": "cluster-033"
   },
   {
     "id": "2021-40",
@@ -1932,7 +1932,7 @@ window.ICM_QUESTIONS = [
     "topicId": 25,
     "examProfessor": "이유진",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-034"
   },
   {
     "id": "2021-41",
@@ -1981,7 +1981,7 @@ window.ICM_QUESTIONS = [
     "topicId": 25,
     "examProfessor": "이유진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-026"
+    "clusterId": "cluster-035"
   },
   {
     "id": "2021-42",
@@ -2314,7 +2314,7 @@ window.ICM_QUESTIONS = [
     "topicId": 27,
     "examProfessor": "임주한",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-036"
   },
   {
     "id": "2021-49",
@@ -2412,7 +2412,7 @@ window.ICM_QUESTIONS = [
     "topicId": 18,
     "examProfessor": "임현경",
     "examProfessorInferred": false,
-    "clusterId": "cluster-027"
+    "clusterId": "cluster-037"
   },
   {
     "id": "2021-51",
@@ -2460,7 +2460,7 @@ window.ICM_QUESTIONS = [
     "topicId": 18,
     "examProfessor": "임현경",
     "examProfessorInferred": false,
-    "clusterId": "cluster-028"
+    "clusterId": "cluster-038"
   },
   {
     "id": "2021-52",
@@ -2507,7 +2507,7 @@ window.ICM_QUESTIONS = [
     "topicId": 23,
     "examProfessor": "임현경",
     "examProfessorInferred": false,
-    "clusterId": "cluster-029"
+    "clusterId": "cluster-039"
   },
   {
     "id": "2021-53",
@@ -2601,7 +2601,7 @@ window.ICM_QUESTIONS = [
     "topicId": 23,
     "examProfessor": "임현경",
     "examProfessorInferred": false,
-    "clusterId": "cluster-030"
+    "clusterId": "cluster-040"
   },
   {
     "id": "2021-55",
@@ -2648,7 +2648,7 @@ window.ICM_QUESTIONS = [
     "topicId": 23,
     "examProfessor": "임현경",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-041"
   },
   {
     "id": "2021-56",
@@ -2697,7 +2697,7 @@ window.ICM_QUESTIONS = [
     "topicId": 17,
     "examProfessor": "정성택",
     "examProfessorInferred": false,
-    "clusterId": "cluster-031"
+    "clusterId": "cluster-042"
   },
   {
     "id": "2021-57",
@@ -2745,7 +2745,7 @@ window.ICM_QUESTIONS = [
     "topicId": 17,
     "examProfessor": "정성택",
     "examProfessorInferred": false,
-    "clusterId": "cluster-032"
+    "clusterId": "cluster-043"
   },
   {
     "id": "2021-58",
@@ -2895,7 +2895,7 @@ window.ICM_QUESTIONS = [
     "topicId": 4,
     "examProfessor": "조진현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-033"
+    "clusterId": "cluster-044"
   },
   {
     "id": "2021-61",
@@ -2943,7 +2943,7 @@ window.ICM_QUESTIONS = [
     "topicId": 4,
     "examProfessor": "조진현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-033"
+    "clusterId": "cluster-044"
   },
   {
     "id": "2021-62",
@@ -3038,7 +3038,7 @@ window.ICM_QUESTIONS = [
     "topicId": 4,
     "examProfessor": "조진현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-034"
+    "clusterId": "cluster-045"
   },
   {
     "id": "2021-64",
@@ -3085,7 +3085,7 @@ window.ICM_QUESTIONS = [
     "topicId": 3,
     "examProfessor": "최석진",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-046"
   },
   {
     "id": "2021-65",
@@ -3185,7 +3185,7 @@ window.ICM_QUESTIONS = [
     "topicId": 11,
     "examProfessor": "최수란",
     "examProfessorInferred": false,
-    "clusterId": "cluster-035"
+    "clusterId": "cluster-047"
   },
   {
     "id": "2021-67",
@@ -3232,7 +3232,7 @@ window.ICM_QUESTIONS = [
     "topicId": 11,
     "examProfessor": "최수란",
     "examProfessorInferred": false,
-    "clusterId": "cluster-036"
+    "clusterId": "cluster-048"
   },
   {
     "id": "2021-68",
@@ -3284,7 +3284,7 @@ window.ICM_QUESTIONS = [
     "topicId": 5,
     "examProfessor": "최윤미",
     "examProfessorInferred": false,
-    "clusterId": "cluster-037"
+    "clusterId": "cluster-049"
   },
   {
     "id": "2021-69",
@@ -3331,7 +3331,7 @@ window.ICM_QUESTIONS = [
     "topicId": 21,
     "examProfessor": "최윤미",
     "examProfessorInferred": false,
-    "clusterId": "cluster-038"
+    "clusterId": "cluster-050"
   },
   {
     "id": "2021-70",
@@ -3427,7 +3427,7 @@ window.ICM_QUESTIONS = [
     "topicId": 21,
     "examProfessor": "최윤미",
     "examProfessorInferred": false,
-    "clusterId": "cluster-039"
+    "clusterId": "cluster-051"
   },
   {
     "id": "2021-72",
@@ -3480,7 +3480,7 @@ window.ICM_QUESTIONS = [
     "topicId": 21,
     "examProfessor": "최윤미",
     "examProfessorInferred": false,
-    "clusterId": "cluster-040"
+    "clusterId": "cluster-052"
   },
   {
     "id": "2021-73",
@@ -3574,7 +3574,7 @@ window.ICM_QUESTIONS = [
     "topicId": 19,
     "examProfessor": "류지간",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-053"
   },
   {
     "id": "2021-75",
@@ -3766,7 +3766,7 @@ window.ICM_QUESTIONS = [
     "topicId": 7,
     "examProfessor": "황성욱",
     "examProfessorInferred": false,
-    "clusterId": "cluster-041"
+    "clusterId": "cluster-054"
   },
   {
     "id": "2021-79",
@@ -3955,7 +3955,7 @@ window.ICM_QUESTIONS = [
     "topicId": 4,
     "examProfessor": "조진현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-033"
+    "clusterId": "cluster-044"
   },
   {
     "id": "2022-02",
@@ -4000,7 +4000,7 @@ window.ICM_QUESTIONS = [
     "topicId": 4,
     "examProfessor": "조진현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-034"
+    "clusterId": "cluster-045"
   },
   {
     "id": "2022-03",
@@ -4045,7 +4045,7 @@ window.ICM_QUESTIONS = [
     "topicId": 3,
     "examProfessor": "최석진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-042"
+    "clusterId": "cluster-046"
   },
   {
     "id": "2022-04",
@@ -4135,7 +4135,7 @@ window.ICM_QUESTIONS = [
     "topicId": 2,
     "examProfessor": "김아름",
     "examProfessorInferred": false,
-    "clusterId": "cluster-006"
+    "clusterId": "cluster-009"
   },
   {
     "id": "2022-06",
@@ -4180,7 +4180,7 @@ window.ICM_QUESTIONS = [
     "topicId": 2,
     "examProfessor": "김아름",
     "examProfessorInferred": false,
-    "clusterId": "cluster-007"
+    "clusterId": "cluster-010"
   },
   {
     "id": "2022-07",
@@ -4227,7 +4227,7 @@ window.ICM_QUESTIONS = [
     "topicId": 16,
     "examProfessor": "신종범",
     "examProfessorInferred": false,
-    "clusterId": "cluster-021"
+    "clusterId": "cluster-028"
   },
   {
     "id": "2022-08",
@@ -4274,7 +4274,7 @@ window.ICM_QUESTIONS = [
     "topicId": 16,
     "examProfessor": "신종범",
     "examProfessorInferred": false,
-    "clusterId": "cluster-043"
+    "clusterId": "cluster-030"
   },
   {
     "id": "2022-09",
@@ -4366,7 +4366,7 @@ window.ICM_QUESTIONS = [
     "topicId": 16,
     "examProfessor": "신종범",
     "examProfessorInferred": false,
-    "clusterId": "cluster-022"
+    "clusterId": "cluster-029"
   },
   {
     "id": "2022-11",
@@ -4413,7 +4413,7 @@ window.ICM_QUESTIONS = [
     "topicId": 17,
     "examProfessor": "최문석",
     "examProfessorInferred": false,
-    "clusterId": "cluster-031"
+    "clusterId": "cluster-042"
   },
   {
     "id": "2022-12",
@@ -4458,7 +4458,7 @@ window.ICM_QUESTIONS = [
     "topicId": 17,
     "examProfessor": "최문석",
     "examProfessorInferred": false,
-    "clusterId": "cluster-032"
+    "clusterId": "cluster-043"
   },
   {
     "id": "2022-13",
@@ -4593,7 +4593,7 @@ window.ICM_QUESTIONS = [
     "topicId": 7,
     "examProfessor": "황성욱",
     "examProfessorInferred": false,
-    "clusterId": "cluster-041"
+    "clusterId": "cluster-054"
   },
   {
     "id": "2022-16",
@@ -4640,7 +4640,7 @@ window.ICM_QUESTIONS = [
     "topicId": 7,
     "examProfessor": "황성욱",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-055"
   },
   {
     "id": "2022-17",
@@ -4687,7 +4687,7 @@ window.ICM_QUESTIONS = [
     "topicId": 22,
     "examProfessor": "최성환",
     "examProfessorInferred": false,
-    "clusterId": "cluster-008"
+    "clusterId": "cluster-012"
   },
   {
     "id": "2022-18",
@@ -4736,7 +4736,7 @@ window.ICM_QUESTIONS = [
     "topicId": 22,
     "examProfessor": "최성환",
     "examProfessorInferred": false,
-    "clusterId": "cluster-009"
+    "clusterId": "cluster-013"
   },
   {
     "id": "2022-19",
@@ -4781,7 +4781,7 @@ window.ICM_QUESTIONS = [
     "topicId": 9,
     "examProfessor": "김동현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-044"
+    "clusterId": "cluster-056"
   },
   {
     "id": "2022-20",
@@ -4826,7 +4826,7 @@ window.ICM_QUESTIONS = [
     "topicId": 9,
     "examProfessor": "김동현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-045"
+    "clusterId": "cluster-057"
   },
   {
     "id": "2022-21",
@@ -4871,7 +4871,7 @@ window.ICM_QUESTIONS = [
     "topicId": 9,
     "examProfessor": "김동현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-046"
+    "clusterId": "cluster-058"
   },
   {
     "id": "2022-22",
@@ -4961,7 +4961,7 @@ window.ICM_QUESTIONS = [
     "topicId": 9,
     "examProfessor": "김동현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-047"
+    "clusterId": "cluster-059"
   },
   {
     "id": "2022-24",
@@ -5054,7 +5054,7 @@ window.ICM_QUESTIONS = [
     "topicId": 5,
     "examProfessor": "최윤미",
     "examProfessorInferred": false,
-    "clusterId": "cluster-037"
+    "clusterId": "cluster-049"
   },
   {
     "id": "2022-26",
@@ -5101,7 +5101,7 @@ window.ICM_QUESTIONS = [
     "topicId": 13,
     "examProfessor": "김정수",
     "examProfessorInferred": false,
-    "clusterId": "cluster-012"
+    "clusterId": "cluster-017"
   },
   {
     "id": "2022-27",
@@ -5146,7 +5146,7 @@ window.ICM_QUESTIONS = [
     "topicId": 13,
     "examProfessor": "김정수",
     "examProfessorInferred": false,
-    "clusterId": "cluster-048"
+    "clusterId": "cluster-018"
   },
   {
     "id": "2022-28",
@@ -5193,7 +5193,7 @@ window.ICM_QUESTIONS = [
     "topicId": 13,
     "examProfessor": "김정수",
     "examProfessorInferred": false,
-    "clusterId": "cluster-013"
+    "clusterId": "cluster-019"
   },
   {
     "id": "2022-29",
@@ -5240,7 +5240,7 @@ window.ICM_QUESTIONS = [
     "topicId": 13,
     "examProfessor": "김정수",
     "examProfessorInferred": false,
-    "clusterId": "cluster-014"
+    "clusterId": "cluster-020"
   },
   {
     "id": "2022-30",
@@ -5377,7 +5377,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": "cluster-003"
+    "clusterId": "cluster-005"
   },
   {
     "id": "2022-33",
@@ -5422,7 +5422,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": "cluster-005"
+    "clusterId": "cluster-008"
   },
   {
     "id": "2022-34",
@@ -5467,7 +5467,7 @@ window.ICM_QUESTIONS = [
     "topicId": 18,
     "examProfessor": "임현경",
     "examProfessorInferred": false,
-    "clusterId": "cluster-027"
+    "clusterId": "cluster-037"
   },
   {
     "id": "2022-35",
@@ -5514,7 +5514,7 @@ window.ICM_QUESTIONS = [
     "topicId": 23,
     "examProfessor": "임현경",
     "examProfessorInferred": false,
-    "clusterId": "cluster-030"
+    "clusterId": "cluster-040"
   },
   {
     "id": "2022-36",
@@ -5561,7 +5561,7 @@ window.ICM_QUESTIONS = [
     "topicId": 23,
     "examProfessor": "임현경",
     "examProfessorInferred": false,
-    "clusterId": "cluster-029"
+    "clusterId": "cluster-039"
   },
   {
     "id": "2022-37",
@@ -5608,7 +5608,7 @@ window.ICM_QUESTIONS = [
     "topicId": 20,
     "examProfessor": "이동현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-049"
+    "clusterId": "cluster-060"
   },
   {
     "id": "2022-38",
@@ -5655,7 +5655,7 @@ window.ICM_QUESTIONS = [
     "topicId": 20,
     "examProfessor": "이동현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-050"
+    "clusterId": "cluster-061"
   },
   {
     "id": "2022-39",
@@ -5700,7 +5700,7 @@ window.ICM_QUESTIONS = [
     "topicId": 20,
     "examProfessor": "이동현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-051"
+    "clusterId": "cluster-062"
   },
   {
     "id": "2022-40",
@@ -5747,7 +5747,7 @@ window.ICM_QUESTIONS = [
     "topicId": 20,
     "examProfessor": "이동현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-052"
+    "clusterId": "cluster-063"
   },
   {
     "id": "2022-41",
@@ -5792,7 +5792,7 @@ window.ICM_QUESTIONS = [
     "topicId": 26,
     "examProfessor": "신헬렌키",
     "examProfessorInferred": false,
-    "clusterId": "cluster-023"
+    "clusterId": "cluster-031"
   },
   {
     "id": "2022-42",
@@ -5837,7 +5837,7 @@ window.ICM_QUESTIONS = [
     "topicId": 26,
     "examProfessor": "신헬렌키",
     "examProfessorInferred": false,
-    "clusterId": "cluster-024"
+    "clusterId": "cluster-032"
   },
   {
     "id": "2022-43",
@@ -5882,7 +5882,7 @@ window.ICM_QUESTIONS = [
     "topicId": 26,
     "examProfessor": "신헬렌키",
     "examProfessorInferred": false,
-    "clusterId": "cluster-053"
+    "clusterId": "cluster-064"
   },
   {
     "id": "2022-44",
@@ -5972,7 +5972,7 @@ window.ICM_QUESTIONS = [
     "topicId": 10,
     "examProfessor": "박희권",
     "examProfessorInferred": false,
-    "clusterId": "cluster-019"
+    "clusterId": "cluster-026"
   },
   {
     "id": "2022-46",
@@ -6201,7 +6201,7 @@ window.ICM_QUESTIONS = [
     "topicId": 11,
     "examProfessor": "장신아",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-048"
   },
   {
     "id": "2022-51",
@@ -6291,7 +6291,7 @@ window.ICM_QUESTIONS = [
     "topicId": 15,
     "examProfessor": "류동진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-054"
+    "clusterId": "cluster-011"
   },
   {
     "id": "2022-53",
@@ -6338,7 +6338,7 @@ window.ICM_QUESTIONS = [
     "topicId": 15,
     "examProfessor": "류동진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-055"
+    "clusterId": "cluster-065"
   },
   {
     "id": "2022-54",
@@ -6385,7 +6385,7 @@ window.ICM_QUESTIONS = [
     "topicId": 15,
     "examProfessor": "류동진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-056"
+    "clusterId": "cluster-066"
   },
   {
     "id": "2022-55",
@@ -6430,7 +6430,7 @@ window.ICM_QUESTIONS = [
     "topicId": 15,
     "examProfessor": "류동진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-057"
+    "clusterId": "cluster-067"
   },
   {
     "id": "2022-56",
@@ -6477,7 +6477,7 @@ window.ICM_QUESTIONS = [
     "topicId": 14,
     "examProfessor": "김현지",
     "examProfessorInferred": false,
-    "clusterId": "cluster-015"
+    "clusterId": "cluster-021"
   },
   {
     "id": "2022-57",
@@ -6524,7 +6524,7 @@ window.ICM_QUESTIONS = [
     "topicId": 14,
     "examProfessor": "김현지",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-022"
   },
   {
     "id": "2022-58",
@@ -6569,7 +6569,7 @@ window.ICM_QUESTIONS = [
     "topicId": 24,
     "examProfessor": "권순욱",
     "examProfessorInferred": false,
-    "clusterId": "cluster-010"
+    "clusterId": "cluster-014"
   },
   {
     "id": "2022-59",
@@ -6614,7 +6614,7 @@ window.ICM_QUESTIONS = [
     "topicId": 24,
     "examProfessor": "권순욱",
     "examProfessorInferred": false,
-    "clusterId": "cluster-011"
+    "clusterId": "cluster-015"
   },
   {
     "id": "2022-60",
@@ -6659,7 +6659,7 @@ window.ICM_QUESTIONS = [
     "topicId": 24,
     "examProfessor": "권순욱",
     "examProfessorInferred": false,
-    "clusterId": "cluster-058"
+    "clusterId": "cluster-068"
   },
   {
     "id": "2022-61",
@@ -6704,7 +6704,7 @@ window.ICM_QUESTIONS = [
     "topicId": 24,
     "examProfessor": "권순욱",
     "examProfessorInferred": false,
-    "clusterId": "cluster-059"
+    "clusterId": "cluster-069"
   },
   {
     "id": "2022-62",
@@ -6835,7 +6835,7 @@ window.ICM_QUESTIONS = [
     "topicId": 31,
     "examProfessor": "박신영",
     "examProfessorInferred": false,
-    "clusterId": "cluster-016"
+    "clusterId": "cluster-023"
   },
   {
     "id": "2022-65",
@@ -6880,7 +6880,7 @@ window.ICM_QUESTIONS = [
     "topicId": 31,
     "examProfessor": "박신영",
     "examProfessorInferred": false,
-    "clusterId": "cluster-017"
+    "clusterId": "cluster-024"
   },
   {
     "id": "2022-66",
@@ -6927,7 +6927,7 @@ window.ICM_QUESTIONS = [
     "topicId": 25,
     "examProfessor": "김지혜",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-070"
   },
   {
     "id": "2022-67",
@@ -6972,7 +6972,7 @@ window.ICM_QUESTIONS = [
     "topicId": 25,
     "examProfessor": "김지혜",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-033"
   },
   {
     "id": "2022-68",
@@ -7062,7 +7062,7 @@ window.ICM_QUESTIONS = [
     "topicId": 21,
     "examProfessor": "최윤미",
     "examProfessorInferred": false,
-    "clusterId": "cluster-038"
+    "clusterId": "cluster-050"
   },
   {
     "id": "2023-01",
@@ -7107,7 +7107,7 @@ window.ICM_QUESTIONS = [
     "topicId": 4,
     "examProfessor": "조진현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-033"
+    "clusterId": "cluster-044"
   },
   {
     "id": "2023-02",
@@ -7152,7 +7152,7 @@ window.ICM_QUESTIONS = [
     "topicId": 4,
     "examProfessor": "조진현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-034"
+    "clusterId": "cluster-045"
   },
   {
     "id": "2023-03",
@@ -7242,7 +7242,7 @@ window.ICM_QUESTIONS = [
     "topicId": 3,
     "examProfessor": "최석진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-042"
+    "clusterId": "cluster-046"
   },
   {
     "id": "2023-05",
@@ -7287,7 +7287,7 @@ window.ICM_QUESTIONS = [
     "topicId": 2,
     "examProfessor": "김아름",
     "examProfessorInferred": false,
-    "clusterId": "cluster-007"
+    "clusterId": "cluster-010"
   },
   {
     "id": "2023-06",
@@ -7334,7 +7334,7 @@ window.ICM_QUESTIONS = [
     "topicId": 16,
     "examProfessor": "신종범",
     "examProfessorInferred": false,
-    "clusterId": "cluster-021"
+    "clusterId": "cluster-028"
   },
   {
     "id": "2023-07",
@@ -7379,7 +7379,7 @@ window.ICM_QUESTIONS = [
     "topicId": 16,
     "examProfessor": "신종범",
     "examProfessorInferred": false,
-    "clusterId": "cluster-022"
+    "clusterId": "cluster-029"
   },
   {
     "id": "2023-08",
@@ -7426,7 +7426,7 @@ window.ICM_QUESTIONS = [
     "topicId": 16,
     "examProfessor": "신종범",
     "examProfessorInferred": false,
-    "clusterId": "cluster-043"
+    "clusterId": "cluster-030"
   },
   {
     "id": "2023-09",
@@ -7516,7 +7516,7 @@ window.ICM_QUESTIONS = [
     "topicId": 17,
     "examProfessor": "최문석",
     "examProfessorInferred": false,
-    "clusterId": "cluster-060"
+    "clusterId": "cluster-042"
   },
   {
     "id": "2023-11",
@@ -7563,7 +7563,7 @@ window.ICM_QUESTIONS = [
     "topicId": 17,
     "examProfessor": "최문석",
     "examProfessorInferred": false,
-    "clusterId": "cluster-061"
+    "clusterId": "cluster-071"
   },
   {
     "id": "2023-12",
@@ -7702,7 +7702,7 @@ window.ICM_QUESTIONS = [
     "topicId": 7,
     "examProfessor": "장신아",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-055"
   },
   {
     "id": "2023-15",
@@ -7751,7 +7751,7 @@ window.ICM_QUESTIONS = [
     "topicId": 22,
     "examProfessor": "최성환",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-012"
   },
   {
     "id": "2023-16",
@@ -7801,7 +7801,7 @@ window.ICM_QUESTIONS = [
     "topicId": 22,
     "examProfessor": "최성환",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-013"
   },
   {
     "id": "2023-17",
@@ -7846,7 +7846,7 @@ window.ICM_QUESTIONS = [
     "topicId": 15,
     "examProfessor": "류동진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-054"
+    "clusterId": "cluster-011"
   },
   {
     "id": "2023-18",
@@ -7893,7 +7893,7 @@ window.ICM_QUESTIONS = [
     "topicId": 15,
     "examProfessor": "류동진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-055"
+    "clusterId": "cluster-065"
   },
   {
     "id": "2023-19",
@@ -7940,7 +7940,7 @@ window.ICM_QUESTIONS = [
     "topicId": 15,
     "examProfessor": "류동진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-056"
+    "clusterId": "cluster-066"
   },
   {
     "id": "2023-20",
@@ -7989,7 +7989,7 @@ window.ICM_QUESTIONS = [
     "topicId": 5,
     "examProfessor": "최윤미",
     "examProfessorInferred": false,
-    "clusterId": "cluster-037"
+    "clusterId": "cluster-049"
   },
   {
     "id": "2023-21",
@@ -8034,7 +8034,7 @@ window.ICM_QUESTIONS = [
     "topicId": 9,
     "examProfessor": "김동현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-044"
+    "clusterId": "cluster-056"
   },
   {
     "id": "2023-22",
@@ -8079,7 +8079,7 @@ window.ICM_QUESTIONS = [
     "topicId": 9,
     "examProfessor": "김동현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-045"
+    "clusterId": "cluster-057"
   },
   {
     "id": "2023-23",
@@ -8124,7 +8124,7 @@ window.ICM_QUESTIONS = [
     "topicId": 9,
     "examProfessor": "김동현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-046"
+    "clusterId": "cluster-058"
   },
   {
     "id": "2023-24",
@@ -8171,7 +8171,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-001"
   },
   {
     "id": "2023-25",
@@ -8216,7 +8216,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": "cluster-001"
+    "clusterId": "cluster-002"
   },
   {
     "id": "2023-26",
@@ -8261,7 +8261,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": "cluster-002"
+    "clusterId": "cluster-003"
   },
   {
     "id": "2023-27",
@@ -8306,7 +8306,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-004"
   },
   {
     "id": "2023-28",
@@ -8351,7 +8351,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": "cluster-003"
+    "clusterId": "cluster-005"
   },
   {
     "id": "2023-29",
@@ -8396,7 +8396,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": "cluster-062"
+    "clusterId": "cluster-006"
   },
   {
     "id": "2023-30",
@@ -8441,7 +8441,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": "cluster-004"
+    "clusterId": "cluster-007"
   },
   {
     "id": "2023-31",
@@ -8486,7 +8486,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": "cluster-005"
+    "clusterId": "cluster-008"
   },
   {
     "id": "2023-32",
@@ -8531,7 +8531,7 @@ window.ICM_QUESTIONS = [
     "topicId": 18,
     "examProfessor": "임현경",
     "examProfessorInferred": false,
-    "clusterId": "cluster-027"
+    "clusterId": "cluster-037"
   },
   {
     "id": "2023-33",
@@ -8576,7 +8576,7 @@ window.ICM_QUESTIONS = [
     "topicId": 18,
     "examProfessor": "임현경",
     "examProfessorInferred": false,
-    "clusterId": "cluster-028"
+    "clusterId": "cluster-038"
   },
   {
     "id": "2023-34",
@@ -8621,7 +8621,7 @@ window.ICM_QUESTIONS = [
     "topicId": 23,
     "examProfessor": "강수",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-040"
   },
   {
     "id": "2023-35",
@@ -8666,7 +8666,7 @@ window.ICM_QUESTIONS = [
     "topicId": 23,
     "examProfessor": "강수",
     "examProfessorInferred": false,
-    "clusterId": "cluster-063"
+    "clusterId": "cluster-072"
   },
   {
     "id": "2023-36",
@@ -8713,7 +8713,7 @@ window.ICM_QUESTIONS = [
     "topicId": 20,
     "examProfessor": "이동현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-049"
+    "clusterId": "cluster-060"
   },
   {
     "id": "2023-37",
@@ -8760,7 +8760,7 @@ window.ICM_QUESTIONS = [
     "topicId": 20,
     "examProfessor": "이동현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-050"
+    "clusterId": "cluster-061"
   },
   {
     "id": "2023-38",
@@ -8805,7 +8805,7 @@ window.ICM_QUESTIONS = [
     "topicId": 20,
     "examProfessor": "이동현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-051"
+    "clusterId": "cluster-062"
   },
   {
     "id": "2023-39",
@@ -8853,7 +8853,7 @@ window.ICM_QUESTIONS = [
     "topicId": 20,
     "examProfessor": "이동현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-052"
+    "clusterId": "cluster-063"
   },
   {
     "id": "2023-40",
@@ -8898,7 +8898,7 @@ window.ICM_QUESTIONS = [
     "topicId": 26,
     "examProfessor": "신헬렌키",
     "examProfessorInferred": false,
-    "clusterId": "cluster-023"
+    "clusterId": "cluster-031"
   },
   {
     "id": "2023-41",
@@ -8943,7 +8943,7 @@ window.ICM_QUESTIONS = [
     "topicId": 26,
     "examProfessor": "신헬렌키",
     "examProfessorInferred": false,
-    "clusterId": "cluster-024"
+    "clusterId": "cluster-032"
   },
   {
     "id": "2023-42",
@@ -8988,7 +8988,7 @@ window.ICM_QUESTIONS = [
     "topicId": 26,
     "examProfessor": "신헬렌키",
     "examProfessorInferred": false,
-    "clusterId": "cluster-053"
+    "clusterId": "cluster-064"
   },
   {
     "id": "2023-43",
@@ -9078,7 +9078,7 @@ window.ICM_QUESTIONS = [
     "topicId": 10,
     "examProfessor": "박희권",
     "examProfessorInferred": false,
-    "clusterId": "cluster-018"
+    "clusterId": "cluster-025"
   },
   {
     "id": "2023-45",
@@ -9123,7 +9123,7 @@ window.ICM_QUESTIONS = [
     "topicId": 10,
     "examProfessor": "박희권",
     "examProfessorInferred": false,
-    "clusterId": "cluster-019"
+    "clusterId": "cluster-026"
   },
   {
     "id": "2023-46",
@@ -9170,7 +9170,7 @@ window.ICM_QUESTIONS = [
     "topicId": 10,
     "examProfessor": "박희권",
     "examProfessorInferred": false,
-    "clusterId": "cluster-020"
+    "clusterId": "cluster-027"
   },
   {
     "id": "2023-47",
@@ -9262,7 +9262,7 @@ window.ICM_QUESTIONS = [
     "topicId": 11,
     "examProfessor": "최수란",
     "examProfessorInferred": false,
-    "clusterId": "cluster-036"
+    "clusterId": "cluster-048"
   },
   {
     "id": "2023-49",
@@ -9307,7 +9307,7 @@ window.ICM_QUESTIONS = [
     "topicId": 11,
     "examProfessor": "최수란",
     "examProfessorInferred": false,
-    "clusterId": "cluster-035"
+    "clusterId": "cluster-047"
   },
   {
     "id": "2023-50",
@@ -9446,7 +9446,7 @@ window.ICM_QUESTIONS = [
     "topicId": 14,
     "examProfessor": "김현지",
     "examProfessorInferred": false,
-    "clusterId": "cluster-064"
+    "clusterId": "cluster-021"
   },
   {
     "id": "2023-53",
@@ -9493,7 +9493,7 @@ window.ICM_QUESTIONS = [
     "topicId": 14,
     "examProfessor": "김현지",
     "examProfessorInferred": false,
-    "clusterId": "cluster-065"
+    "clusterId": "cluster-022"
   },
   {
     "id": "2023-54",
@@ -9538,7 +9538,7 @@ window.ICM_QUESTIONS = [
     "topicId": 24,
     "examProfessor": "권순욱",
     "examProfessorInferred": false,
-    "clusterId": "cluster-010"
+    "clusterId": "cluster-014"
   },
   {
     "id": "2023-55",
@@ -9583,7 +9583,7 @@ window.ICM_QUESTIONS = [
     "topicId": 24,
     "examProfessor": "권순욱",
     "examProfessorInferred": false,
-    "clusterId": "cluster-011"
+    "clusterId": "cluster-015"
   },
   {
     "id": "2023-56",
@@ -9628,7 +9628,7 @@ window.ICM_QUESTIONS = [
     "topicId": 24,
     "examProfessor": "권순욱",
     "examProfessorInferred": false,
-    "clusterId": "cluster-059"
+    "clusterId": "cluster-069"
   },
   {
     "id": "2023-57",
@@ -9673,7 +9673,7 @@ window.ICM_QUESTIONS = [
     "topicId": 24,
     "examProfessor": "권순욱",
     "examProfessorInferred": false,
-    "clusterId": "cluster-058"
+    "clusterId": "cluster-068"
   },
   {
     "id": "2023-58",
@@ -9720,7 +9720,7 @@ window.ICM_QUESTIONS = [
     "topicId": 13,
     "examProfessor": "박미화",
     "examProfessorInferred": false,
-    "clusterId": "cluster-012"
+    "clusterId": "cluster-017"
   },
   {
     "id": "2023-59",
@@ -9765,7 +9765,7 @@ window.ICM_QUESTIONS = [
     "topicId": 13,
     "examProfessor": "박미화",
     "examProfessorInferred": false,
-    "clusterId": "cluster-048"
+    "clusterId": "cluster-018"
   },
   {
     "id": "2023-60",
@@ -9812,7 +9812,7 @@ window.ICM_QUESTIONS = [
     "topicId": 13,
     "examProfessor": "박미화",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-016"
   },
   {
     "id": "2023-61",
@@ -9859,7 +9859,7 @@ window.ICM_QUESTIONS = [
     "topicId": 13,
     "examProfessor": "박미화",
     "examProfessorInferred": false,
-    "clusterId": "cluster-014"
+    "clusterId": "cluster-020"
   },
   {
     "id": "2023-62",
@@ -9904,7 +9904,7 @@ window.ICM_QUESTIONS = [
     "topicId": 30,
     "examProfessor": "이세주",
     "examProfessorInferred": false,
-    "clusterId": "cluster-066"
+    "clusterId": "cluster-073"
   },
   {
     "id": "2023-63",
@@ -9949,7 +9949,7 @@ window.ICM_QUESTIONS = [
     "topicId": 30,
     "examProfessor": "이세주",
     "examProfessorInferred": false,
-    "clusterId": "cluster-067"
+    "clusterId": "cluster-074"
   },
   {
     "id": "2023-64",
@@ -9994,7 +9994,7 @@ window.ICM_QUESTIONS = [
     "topicId": 27,
     "examProfessor": "임주한",
     "examProfessorInferred": false,
-    "clusterId": "cluster-068"
+    "clusterId": "cluster-036"
   },
   {
     "id": "2023-65",
@@ -10039,7 +10039,7 @@ window.ICM_QUESTIONS = [
     "topicId": 28,
     "examProfessor": "김아름",
     "examProfessorInferred": false,
-    "clusterId": "cluster-069"
+    "clusterId": "cluster-075"
   },
   {
     "id": "2023-66",
@@ -10084,7 +10084,7 @@ window.ICM_QUESTIONS = [
     "topicId": 31,
     "examProfessor": "박신영",
     "examProfessorInferred": false,
-    "clusterId": "cluster-016"
+    "clusterId": "cluster-023"
   },
   {
     "id": "2023-67",
@@ -10129,7 +10129,7 @@ window.ICM_QUESTIONS = [
     "topicId": 31,
     "examProfessor": "박신영",
     "examProfessorInferred": false,
-    "clusterId": "cluster-017"
+    "clusterId": "cluster-024"
   },
   {
     "id": "2023-68",
@@ -10266,7 +10266,7 @@ window.ICM_QUESTIONS = [
     "topicId": 25,
     "examProfessor": "이유진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-025"
+    "clusterId": "cluster-033"
   },
   {
     "id": "2023-71",
@@ -10316,7 +10316,7 @@ window.ICM_QUESTIONS = [
     "topicId": 25,
     "examProfessor": "이유진",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-034"
   },
   {
     "id": "2023-72",
@@ -10363,7 +10363,7 @@ window.ICM_QUESTIONS = [
     "topicId": 25,
     "examProfessor": "이유진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-026"
+    "clusterId": "cluster-035"
   },
   {
     "id": "2023-73",
@@ -10408,7 +10408,7 @@ window.ICM_QUESTIONS = [
     "topicId": 25,
     "examProfessor": "이유진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-070"
+    "clusterId": "cluster-076"
   },
   {
     "id": "2023-74",
@@ -10453,7 +10453,7 @@ window.ICM_QUESTIONS = [
     "topicId": 21,
     "examProfessor": "최윤미",
     "examProfessorInferred": false,
-    "clusterId": "cluster-038"
+    "clusterId": "cluster-050"
   },
   {
     "id": "2023-75",
@@ -10498,7 +10498,7 @@ window.ICM_QUESTIONS = [
     "topicId": 21,
     "examProfessor": "최윤미",
     "examProfessorInferred": false,
-    "clusterId": "cluster-071"
+    "clusterId": "cluster-077"
   },
   {
     "id": "2023-76",
@@ -10543,7 +10543,7 @@ window.ICM_QUESTIONS = [
     "topicId": 21,
     "examProfessor": "최윤미",
     "examProfessorInferred": false,
-    "clusterId": "cluster-039"
+    "clusterId": "cluster-051"
   },
   {
     "id": "2023-77",
@@ -10588,7 +10588,7 @@ window.ICM_QUESTIONS = [
     "topicId": 21,
     "examProfessor": "최윤미",
     "examProfessorInferred": false,
-    "clusterId": "cluster-040"
+    "clusterId": "cluster-052"
   },
   {
     "id": "2023-78",
@@ -10633,7 +10633,7 @@ window.ICM_QUESTIONS = [
     "topicId": 19,
     "examProfessor": "김종원",
     "examProfessorInferred": false,
-    "clusterId": "cluster-072"
+    "clusterId": "cluster-078"
   },
   {
     "id": "2023-79",
@@ -10680,7 +10680,7 @@ window.ICM_QUESTIONS = [
     "topicId": 19,
     "examProfessor": "김종원",
     "examProfessorInferred": false,
-    "clusterId": "cluster-073"
+    "clusterId": "cluster-053"
   },
   {
     "id": "2024-01",
@@ -10778,7 +10778,7 @@ window.ICM_QUESTIONS = [
     "topicId": 17,
     "examProfessor": "최문석",
     "examProfessorInferred": false,
-    "clusterId": "cluster-061"
+    "clusterId": "cluster-071"
   },
   {
     "id": "2024-03",
@@ -10825,7 +10825,7 @@ window.ICM_QUESTIONS = [
     "topicId": 10,
     "examProfessor": "박희권",
     "examProfessorInferred": false,
-    "clusterId": "cluster-074"
+    "clusterId": "cluster-079"
   },
   {
     "id": "2024-04",
@@ -10873,7 +10873,7 @@ window.ICM_QUESTIONS = [
     "topicId": 10,
     "examProfessor": "박희권",
     "examProfessorInferred": false,
-    "clusterId": "cluster-019"
+    "clusterId": "cluster-026"
   },
   {
     "id": "2024-05",
@@ -10922,7 +10922,7 @@ window.ICM_QUESTIONS = [
     "topicId": 10,
     "examProfessor": "박희권",
     "examProfessorInferred": false,
-    "clusterId": "cluster-020"
+    "clusterId": "cluster-027"
   },
   {
     "id": "2024-06",
@@ -10969,7 +10969,7 @@ window.ICM_QUESTIONS = [
     "topicId": 10,
     "examProfessor": "박희권",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-080"
   },
   {
     "id": "2024-07",
@@ -11068,7 +11068,7 @@ window.ICM_QUESTIONS = [
     "topicId": 7,
     "examProfessor": "장신아",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-054"
   },
   {
     "id": "2024-09",
@@ -11164,7 +11164,7 @@ window.ICM_QUESTIONS = [
     "topicId": 15,
     "examProfessor": "류동진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-075"
+    "clusterId": "cluster-065"
   },
   {
     "id": "2024-11",
@@ -11213,7 +11213,7 @@ window.ICM_QUESTIONS = [
     "topicId": 15,
     "examProfessor": "류동진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-076"
+    "clusterId": "cluster-081"
   },
   {
     "id": "2024-12",
@@ -11262,7 +11262,7 @@ window.ICM_QUESTIONS = [
     "topicId": 16,
     "examProfessor": "신종범",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-028"
   },
   {
     "id": "2024-13",
@@ -11363,7 +11363,7 @@ window.ICM_QUESTIONS = [
     "topicId": 16,
     "examProfessor": "신종범",
     "examProfessorInferred": false,
-    "clusterId": "cluster-022"
+    "clusterId": "cluster-029"
   },
   {
     "id": "2024-15",
@@ -11410,7 +11410,7 @@ window.ICM_QUESTIONS = [
     "topicId": 11,
     "examProfessor": "최수란",
     "examProfessorInferred": false,
-    "clusterId": "cluster-035"
+    "clusterId": "cluster-047"
   },
   {
     "id": "2024-16",
@@ -11460,7 +11460,7 @@ window.ICM_QUESTIONS = [
     "topicId": 11,
     "examProfessor": "최수란",
     "examProfessorInferred": false,
-    "clusterId": "cluster-036"
+    "clusterId": "cluster-048"
   },
   {
     "id": "2024-17",
@@ -11510,7 +11510,7 @@ window.ICM_QUESTIONS = [
     "topicId": 5,
     "examProfessor": "최윤미",
     "examProfessorInferred": false,
-    "clusterId": "cluster-037"
+    "clusterId": "cluster-049"
   },
   {
     "id": "2024-18",
@@ -11558,7 +11558,7 @@ window.ICM_QUESTIONS = [
     "topicId": 21,
     "examProfessor": "최윤미",
     "examProfessorInferred": false,
-    "clusterId": "cluster-038"
+    "clusterId": "cluster-050"
   },
   {
     "id": "2024-19",
@@ -11607,7 +11607,7 @@ window.ICM_QUESTIONS = [
     "topicId": 21,
     "examProfessor": "최윤미",
     "examProfessorInferred": false,
-    "clusterId": "cluster-071"
+    "clusterId": "cluster-077"
   },
   {
     "id": "2024-20",
@@ -11655,7 +11655,7 @@ window.ICM_QUESTIONS = [
     "topicId": 21,
     "examProfessor": "최윤미",
     "examProfessorInferred": false,
-    "clusterId": "cluster-039"
+    "clusterId": "cluster-051"
   },
   {
     "id": "2024-21",
@@ -11705,7 +11705,7 @@ window.ICM_QUESTIONS = [
     "topicId": 21,
     "examProfessor": "최윤미",
     "examProfessorInferred": false,
-    "clusterId": "cluster-040"
+    "clusterId": "cluster-052"
   },
   {
     "id": "2024-22",
@@ -11756,7 +11756,7 @@ window.ICM_QUESTIONS = [
     "topicId": 24,
     "examProfessor": "권순욱",
     "examProfessorInferred": false,
-    "clusterId": "cluster-010"
+    "clusterId": "cluster-014"
   },
   {
     "id": "2024-23",
@@ -11805,7 +11805,7 @@ window.ICM_QUESTIONS = [
     "topicId": 24,
     "examProfessor": "권순욱",
     "examProfessorInferred": false,
-    "clusterId": "cluster-011"
+    "clusterId": "cluster-015"
   },
   {
     "id": "2024-24",
@@ -11856,7 +11856,7 @@ window.ICM_QUESTIONS = [
     "topicId": 24,
     "examProfessor": "권순욱",
     "examProfessorInferred": false,
-    "clusterId": "cluster-059"
+    "clusterId": "cluster-069"
   },
   {
     "id": "2024-25",
@@ -11903,7 +11903,7 @@ window.ICM_QUESTIONS = [
     "topicId": 12,
     "examProfessor": "박미화",
     "examProfessorInferred": false,
-    "clusterId": "cluster-077"
+    "clusterId": "cluster-082"
   },
   {
     "id": "2024-26",
@@ -11950,7 +11950,7 @@ window.ICM_QUESTIONS = [
     "topicId": 13,
     "examProfessor": "박미화",
     "examProfessorInferred": false,
-    "clusterId": "cluster-078"
+    "clusterId": "cluster-016"
   },
   {
     "id": "2024-27",
@@ -12048,7 +12048,7 @@ window.ICM_QUESTIONS = [
     "topicId": 25,
     "examProfessor": "이유진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-070"
+    "clusterId": "cluster-076"
   },
   {
     "id": "2024-29",
@@ -12093,7 +12093,7 @@ window.ICM_QUESTIONS = [
     "topicId": 26,
     "examProfessor": "김현주",
     "examProfessorInferred": false,
-    "clusterId": "cluster-079"
+    "clusterId": "cluster-083"
   },
   {
     "id": "2024-30",
@@ -12188,7 +12188,7 @@ window.ICM_QUESTIONS = [
     "topicId": 20,
     "examProfessor": "정소연",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-060"
   },
   {
     "id": "2024-32",
@@ -12332,7 +12332,7 @@ window.ICM_QUESTIONS = [
     "topicId": 9,
     "examProfessor": "김동현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-047"
+    "clusterId": "cluster-059"
   },
   {
     "id": "2024-35",
@@ -12382,7 +12382,7 @@ window.ICM_QUESTIONS = [
     "topicId": 27,
     "examProfessor": "임주한",
     "examProfessorInferred": false,
-    "clusterId": "cluster-080"
+    "clusterId": "cluster-084"
   },
   {
     "id": "2025-01",
@@ -12429,7 +12429,7 @@ window.ICM_QUESTIONS = [
     "topicId": 24,
     "examProfessor": "권순욱",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-014"
   },
   {
     "id": "2025-02",
@@ -12476,7 +12476,7 @@ window.ICM_QUESTIONS = [
     "topicId": 24,
     "examProfessor": "권순욱",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-015"
   },
   {
     "id": "2025-03",
@@ -12523,7 +12523,7 @@ window.ICM_QUESTIONS = [
     "topicId": 24,
     "examProfessor": "권순욱",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-069"
   },
   {
     "id": "2025-04",
@@ -12570,7 +12570,7 @@ window.ICM_QUESTIONS = [
     "topicId": 4,
     "examProfessor": "조진현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-033"
+    "clusterId": "cluster-044"
   },
   {
     "id": "2025-05",
@@ -12617,7 +12617,7 @@ window.ICM_QUESTIONS = [
     "topicId": 4,
     "examProfessor": "조진현",
     "examProfessorInferred": false,
-    "clusterId": "cluster-034"
+    "clusterId": "cluster-045"
   },
   {
     "id": "2025-06",
@@ -12711,7 +12711,7 @@ window.ICM_QUESTIONS = [
     "topicId": 3,
     "examProfessor": "최석진",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-046"
   },
   {
     "id": "2025-08",
@@ -12758,7 +12758,7 @@ window.ICM_QUESTIONS = [
     "topicId": 2,
     "examProfessor": "김아름",
     "examProfessorInferred": false,
-    "clusterId": "cluster-006"
+    "clusterId": "cluster-009"
   },
   {
     "id": "2025-09",
@@ -12805,13 +12805,13 @@ window.ICM_QUESTIONS = [
     "topicId": 2,
     "examProfessor": "김아름",
     "examProfessorInferred": false,
-    "clusterId": "cluster-007"
+    "clusterId": "cluster-010"
   },
   {
     "id": "2025-10",
     "year": 2025,
     "number": 10,
-    "professor": "조진현",
+    "professor": "장신아",
     "question": "24세 여성이 5시간 전 신원을 알 수 없는 남성(Stranger)에게 성폭행을 당하여 응급실에 내원하였다.\n환자는 과거 B형 간염 예방접종을 받은 적이 없으며, 응급실 혈액 검사 결과 HBsAg(-), Anti-HBs(-)로 확인되었다. 이 환자의 관리 계획으로 가장 적절한 것은?",
     "questionImages": [],
     "choices": [
@@ -12849,8 +12849,8 @@ window.ICM_QUESTIONS = [
       "AI 추정"
     ],
     "sourceRef": "2025 임상의학입문 문제 복원.docx (#10)",
-    "topicId": 4,
-    "examProfessor": "조진현",
+    "topicId": 7,
+    "examProfessor": "장신아",
     "examProfessorInferred": false,
     "clusterId": null
   },
@@ -12899,13 +12899,13 @@ window.ICM_QUESTIONS = [
     "topicId": 7,
     "examProfessor": "장신아",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-054"
   },
   {
     "id": "2025-12",
     "year": 2025,
     "number": 12,
-    "professor": "조진현",
+    "professor": "장신아",
     "question": "자궁경부 펴바름 검사를 받기 위해 내원한 환자의 문진 내용 중, 검사를 연기하거나 결과 해석에 주의가 필요한 상황은 무엇입니까?",
     "questionImages": [],
     "choices": [
@@ -12939,8 +12939,8 @@ window.ICM_QUESTIONS = [
       "AI 추정"
     ],
     "sourceRef": "2025 임상의학입문 문제 복원.docx (#12)",
-    "topicId": 4,
-    "examProfessor": "조진현",
+    "topicId": 7,
+    "examProfessor": "장신아",
     "examProfessorInferred": false,
     "clusterId": null
   },
@@ -12991,7 +12991,7 @@ window.ICM_QUESTIONS = [
     "topicId": 16,
     "examProfessor": "신종범",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-028"
   },
   {
     "id": "2025-14",
@@ -13038,7 +13038,7 @@ window.ICM_QUESTIONS = [
     "topicId": 16,
     "examProfessor": "신종범",
     "examProfessorInferred": false,
-    "clusterId": "cluster-022"
+    "clusterId": "cluster-029"
   },
   {
     "id": "2025-15",
@@ -13087,7 +13087,7 @@ window.ICM_QUESTIONS = [
     "topicId": 5,
     "examProfessor": "최윤미",
     "examProfessorInferred": false,
-    "clusterId": "cluster-037"
+    "clusterId": "cluster-049"
   },
   {
     "id": "2025-16",
@@ -13134,7 +13134,7 @@ window.ICM_QUESTIONS = [
     "topicId": 17,
     "examProfessor": "최문석",
     "examProfessorInferred": false,
-    "clusterId": "cluster-060"
+    "clusterId": "cluster-042"
   },
   {
     "id": "2025-17",
@@ -13183,7 +13183,7 @@ window.ICM_QUESTIONS = [
     "topicId": 17,
     "examProfessor": "최문석",
     "examProfessorInferred": false,
-    "clusterId": "cluster-061"
+    "clusterId": "cluster-071"
   },
   {
     "id": "2025-18",
@@ -13230,7 +13230,7 @@ window.ICM_QUESTIONS = [
     "topicId": 9,
     "examProfessor": "김효빈",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-056"
   },
   {
     "id": "2025-19",
@@ -13371,7 +13371,7 @@ window.ICM_QUESTIONS = [
     "topicId": 18,
     "examProfessor": "임현경",
     "examProfessorInferred": false,
-    "clusterId": "cluster-028"
+    "clusterId": "cluster-038"
   },
   {
     "id": "2025-22",
@@ -13418,7 +13418,7 @@ window.ICM_QUESTIONS = [
     "topicId": 18,
     "examProfessor": "임현경",
     "examProfessorInferred": false,
-    "clusterId": "cluster-027"
+    "clusterId": "cluster-037"
   },
   {
     "id": "2025-23",
@@ -13508,7 +13508,7 @@ window.ICM_QUESTIONS = [
     "topicId": 23,
     "examProfessor": "강수",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-041"
   },
   {
     "id": "2025-25",
@@ -13555,7 +13555,7 @@ window.ICM_QUESTIONS = [
     "topicId": 23,
     "examProfessor": "강수",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-040"
   },
   {
     "id": "2025-26",
@@ -13602,7 +13602,7 @@ window.ICM_QUESTIONS = [
     "topicId": 23,
     "examProfessor": "강수",
     "examProfessorInferred": false,
-    "clusterId": "cluster-063"
+    "clusterId": "cluster-072"
   },
   {
     "id": "2025-27",
@@ -13649,7 +13649,7 @@ window.ICM_QUESTIONS = [
     "topicId": 12,
     "examProfessor": "박미화",
     "examProfessorInferred": false,
-    "clusterId": "cluster-077"
+    "clusterId": "cluster-082"
   },
   {
     "id": "2025-28",
@@ -13696,7 +13696,7 @@ window.ICM_QUESTIONS = [
     "topicId": 13,
     "examProfessor": "박미화",
     "examProfessorInferred": false,
-    "clusterId": "cluster-078"
+    "clusterId": "cluster-016"
   },
   {
     "id": "2025-29",
@@ -13745,7 +13745,7 @@ window.ICM_QUESTIONS = [
     "topicId": 13,
     "examProfessor": "박미화",
     "examProfessorInferred": false,
-    "clusterId": "cluster-014"
+    "clusterId": "cluster-020"
   },
   {
     "id": "2025-30",
@@ -13794,7 +13794,7 @@ window.ICM_QUESTIONS = [
     "topicId": 13,
     "examProfessor": "박미화",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-018"
   },
   {
     "id": "2025-31",
@@ -13841,7 +13841,7 @@ window.ICM_QUESTIONS = [
     "topicId": 22,
     "examProfessor": "최성환",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-012"
   },
   {
     "id": "2025-32",
@@ -13890,7 +13890,7 @@ window.ICM_QUESTIONS = [
     "topicId": 22,
     "examProfessor": "최성환",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-013"
   },
   {
     "id": "2025-33",
@@ -13939,7 +13939,7 @@ window.ICM_QUESTIONS = [
     "topicId": 15,
     "examProfessor": "류동진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-075"
+    "clusterId": "cluster-065"
   },
   {
     "id": "2025-34",
@@ -13986,7 +13986,7 @@ window.ICM_QUESTIONS = [
     "topicId": 15,
     "examProfessor": "류동진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-054"
+    "clusterId": "cluster-011"
   },
   {
     "id": "2025-35",
@@ -14033,7 +14033,7 @@ window.ICM_QUESTIONS = [
     "topicId": 15,
     "examProfessor": "류동진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-057"
+    "clusterId": "cluster-067"
   },
   {
     "id": "2025-36",
@@ -14082,7 +14082,7 @@ window.ICM_QUESTIONS = [
     "topicId": 15,
     "examProfessor": "류동진",
     "examProfessorInferred": false,
-    "clusterId": "cluster-076"
+    "clusterId": "cluster-081"
   },
   {
     "id": "2025-37",
@@ -14270,7 +14270,7 @@ window.ICM_QUESTIONS = [
     "topicId": 20,
     "examProfessor": "이강훈",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-060"
   },
   {
     "id": "2025-41",
@@ -14364,7 +14364,7 @@ window.ICM_QUESTIONS = [
     "topicId": 21,
     "examProfessor": "이수영",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-051"
   },
   {
     "id": "2025-43",
@@ -14505,7 +14505,7 @@ window.ICM_QUESTIONS = [
     "topicId": 10,
     "examProfessor": "박희권",
     "examProfessorInferred": false,
-    "clusterId": "cluster-074"
+    "clusterId": "cluster-079"
   },
   {
     "id": "2025-46",
@@ -14552,7 +14552,7 @@ window.ICM_QUESTIONS = [
     "topicId": 10,
     "examProfessor": "박희권",
     "examProfessorInferred": false,
-    "clusterId": "cluster-019"
+    "clusterId": "cluster-026"
   },
   {
     "id": "2025-47",
@@ -14601,7 +14601,7 @@ window.ICM_QUESTIONS = [
     "topicId": 10,
     "examProfessor": "박희권",
     "examProfessorInferred": false,
-    "clusterId": "cluster-020"
+    "clusterId": "cluster-027"
   },
   {
     "id": "2025-48",
@@ -14648,7 +14648,7 @@ window.ICM_QUESTIONS = [
     "topicId": 10,
     "examProfessor": "박희권",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-080"
   },
   {
     "id": "2025-49",
@@ -14695,7 +14695,7 @@ window.ICM_QUESTIONS = [
     "topicId": 11,
     "examProfessor": "최수란",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-047"
   },
   {
     "id": "2025-50",
@@ -14742,7 +14742,7 @@ window.ICM_QUESTIONS = [
     "topicId": 11,
     "examProfessor": "최수란",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-047"
   },
   {
     "id": "2025-51",
@@ -14836,7 +14836,7 @@ window.ICM_QUESTIONS = [
     "topicId": 30,
     "examProfessor": "이세주",
     "examProfessorInferred": false,
-    "clusterId": "cluster-066"
+    "clusterId": "cluster-073"
   },
   {
     "id": "2025-53",
@@ -14883,7 +14883,7 @@ window.ICM_QUESTIONS = [
     "topicId": 30,
     "examProfessor": "이세주",
     "examProfessorInferred": false,
-    "clusterId": "cluster-067"
+    "clusterId": "cluster-074"
   },
   {
     "id": "2025-54",
@@ -14977,7 +14977,7 @@ window.ICM_QUESTIONS = [
     "topicId": 31,
     "examProfessor": "박신영",
     "examProfessorInferred": false,
-    "clusterId": "cluster-016"
+    "clusterId": "cluster-023"
   },
   {
     "id": "2025-56",
@@ -15024,7 +15024,7 @@ window.ICM_QUESTIONS = [
     "topicId": 31,
     "examProfessor": "박신영",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-024"
   },
   {
     "id": "2025-57",
@@ -15069,7 +15069,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-002"
   },
   {
     "id": "2025-58",
@@ -15114,7 +15114,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-003"
   },
   {
     "id": "2025-59",
@@ -15159,7 +15159,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-004"
   },
   {
     "id": "2025-60",
@@ -15204,7 +15204,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": "cluster-003"
+    "clusterId": "cluster-005"
   },
   {
     "id": "2025-61",
@@ -15249,7 +15249,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": "cluster-062"
+    "clusterId": "cluster-006"
   },
   {
     "id": "2025-62",
@@ -15294,7 +15294,7 @@ window.ICM_QUESTIONS = [
     "topicId": 29,
     "examProfessor": "김원형",
     "examProfessorInferred": false,
-    "clusterId": "cluster-005"
+    "clusterId": "cluster-008"
   },
   {
     "id": "2025-63",
@@ -15341,7 +15341,7 @@ window.ICM_QUESTIONS = [
     "topicId": 19,
     "examProfessor": "김종원",
     "examProfessorInferred": false,
-    "clusterId": "cluster-072"
+    "clusterId": "cluster-078"
   },
   {
     "id": "2025-64",
@@ -15390,7 +15390,7 @@ window.ICM_QUESTIONS = [
     "topicId": 19,
     "examProfessor": "김종원",
     "examProfessorInferred": false,
-    "clusterId": "cluster-073"
+    "clusterId": "cluster-053"
   },
   {
     "id": "2025-65",
@@ -15437,7 +15437,7 @@ window.ICM_QUESTIONS = [
     "topicId": 26,
     "examProfessor": "김현주",
     "examProfessorInferred": false,
-    "clusterId": "cluster-079"
+    "clusterId": "cluster-083"
   },
   {
     "id": "2025-66",
@@ -15484,7 +15484,7 @@ window.ICM_QUESTIONS = [
     "topicId": 26,
     "examProfessor": "김현주",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-031"
   },
   {
     "id": "2025-67",
@@ -15531,7 +15531,7 @@ window.ICM_QUESTIONS = [
     "topicId": 25,
     "examProfessor": "이제섭",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-076"
   },
   {
     "id": "2025-68",
@@ -15578,7 +15578,7 @@ window.ICM_QUESTIONS = [
     "topicId": 25,
     "examProfessor": "이제섭",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-033"
   },
   {
     "id": "2025-69",
@@ -15627,7 +15627,7 @@ window.ICM_QUESTIONS = [
     "topicId": 25,
     "examProfessor": "이제섭",
     "examProfessorInferred": false,
-    "clusterId": null
+    "clusterId": "cluster-070"
   },
   {
     "id": "2025-70",
@@ -15674,7 +15674,7 @@ window.ICM_QUESTIONS = [
     "topicId": 27,
     "examProfessor": "임주한",
     "examProfessorInferred": false,
-    "clusterId": "cluster-080"
+    "clusterId": "cluster-084"
   },
   {
     "id": "2025-71",
@@ -15721,7 +15721,7 @@ window.ICM_QUESTIONS = [
     "topicId": 27,
     "examProfessor": "임주한",
     "examProfessorInferred": false,
-    "clusterId": "cluster-068"
+    "clusterId": "cluster-036"
   },
   {
     "id": "2025-72",
@@ -15768,7 +15768,7 @@ window.ICM_QUESTIONS = [
     "topicId": 28,
     "examProfessor": "김아름",
     "examProfessorInferred": false,
-    "clusterId": "cluster-069"
+    "clusterId": "cluster-075"
   },
   {
     "id": "2025-73",
@@ -15817,7 +15817,7 @@ window.ICM_QUESTIONS = [
     "topicId": 14,
     "examProfessor": "김현지",
     "examProfessorInferred": false,
-    "clusterId": "cluster-065"
+    "clusterId": "cluster-022"
   },
   {
     "id": "2025-74",
@@ -15866,13 +15866,37 @@ window.ICM_QUESTIONS = [
     "topicId": 14,
     "examProfessor": "김현지",
     "examProfessorInferred": false,
-    "clusterId": "cluster-064"
+    "clusterId": "cluster-021"
   }
 ];
 
 window.ICM_CLUSTERS = [
   {
-    "id": "cluster-019",
+    "id": "cluster-014",
+    "topicId": 24,
+    "label": "67세 남자 환자가 우측 편마비로 응급실에 내원하였다. 검진 소견에 대해서 옳은 것은?",
+    "questionIds": [
+      "2021-17",
+      "2022-58",
+      "2023-54",
+      "2024-22",
+      "2025-01"
+    ]
+  },
+  {
+    "id": "cluster-015",
+    "topicId": 24,
+    "label": "다음 중 근력 평가시 검사 부위와 localization이 옳게 된 것은?",
+    "questionIds": [
+      "2021-18",
+      "2022-59",
+      "2023-55",
+      "2024-23",
+      "2025-02"
+    ]
+  },
+  {
+    "id": "cluster-026",
     "topicId": 10,
     "label": "다음 중 척추 천자에 설명 중 틀린 것을 고르시오.",
     "questionIds": [
@@ -15884,7 +15908,19 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-022",
+    "id": "cluster-028",
+    "topicId": 16,
+    "label": "24세 남자 환자가 며칠 전 시작된 명치 불편감이 점차 악화되며 배꼽주위 통증으로 변화…",
+    "questionIds": [
+      "2021-34",
+      "2022-07",
+      "2023-06",
+      "2024-12",
+      "2025-13"
+    ]
+  },
+  {
+    "id": "cluster-029",
     "topicId": 16,
     "label": "복부 진찰을 위한 복부 근육을 이완시키고 복부 진단을 향상시키기 위한 조치로 가장 합당…",
     "questionIds": [
@@ -15896,7 +15932,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-033",
+    "id": "cluster-044",
     "topicId": 4,
     "label": "다음 중 병력 청취 및 신체 검사와 관련된 설명으로 가장 맞는 것은?",
     "questionIds": [
@@ -15908,7 +15944,19 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-037",
+    "id": "cluster-047",
+    "topicId": 11,
+    "label": "임신 39주 임신부의 레오폴드 복부진찰을 시행하였다. 결과를 바르게 설명한 것은? 제1…",
+    "questionIds": [
+      "2021-66",
+      "2023-49",
+      "2024-15",
+      "2025-49",
+      "2025-50"
+    ]
+  },
+  {
+    "id": "cluster-049",
     "topicId": 5,
     "label": "보호자가 환자 대신 동의서를 작성 할 수 있는 경우를 모두 고르시오.",
     "questionIds": [
@@ -15920,7 +15968,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-003",
+    "id": "cluster-005",
     "topicId": 29,
     "label": "[공통] 다음 동영상을 보고 아래 물음에 답하시오. 주의집중 및 계산의 점수는?",
     "questionIds": [
@@ -15931,7 +15979,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-005",
+    "id": "cluster-008",
     "topicId": 29,
     "label": "[공통] 다음 동영상을 보고 아래 물음에 답하시오. K-MMSE-2의 총 점수는?",
     "questionIds": [
@@ -15942,7 +15990,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-007",
+    "id": "cluster-010",
     "topicId": 2,
     "label": "다음 보기는 흑색변(melena)을 주된 증상으로 응급실에 온 환자에 대하여 구두 보고…",
     "questionIds": [
@@ -15953,29 +16001,62 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-010",
-    "topicId": 24,
-    "label": "62세 여자 환자가 갑자기 구음장애와 우측 팔다리에 위약이 발행하여 내원하였다. 검진 …",
-    "questionIds": [
-      "2021-17",
-      "2022-58",
-      "2023-54",
-      "2024-22"
-    ]
-  },
-  {
     "id": "cluster-011",
-    "topicId": 24,
-    "label": "다음 중 신경학적 검진과 연관된 병변이 잘 짝지어진 것은?",
+    "topicId": 15,
+    "label": "등산 모임에서 하산하던 중 동반자가 좌측 발목을 접질리면서 다쳤다. 육안 상 발목 부위…",
     "questionIds": [
-      "2021-18",
-      "2022-59",
-      "2023-55",
-      "2024-23"
+      "2021-14",
+      "2022-52",
+      "2023-17",
+      "2025-34"
     ]
   },
   {
-    "id": "cluster-014",
+    "id": "cluster-012",
+    "topicId": 22,
+    "label": "55세 여자가 4개월 전부터 숨이 차서 내원하였다. 노작성 호흡곤란이었다. 활력 징후는…",
+    "questionIds": [
+      "2021-15",
+      "2022-17",
+      "2023-15",
+      "2025-31"
+    ]
+  },
+  {
+    "id": "cluster-013",
+    "topicId": 22,
+    "label": "35세 남자 환자가 정형외과 수술을 위해 내원하였다. 입원 당시 심전도의 이상(그림 1…",
+    "questionIds": [
+      "2021-16",
+      "2022-18",
+      "2023-16",
+      "2025-32"
+    ]
+  },
+  {
+    "id": "cluster-016",
+    "topicId": 13,
+    "label": "78세 남자가 호흡 곤란을 주소 내원했다. 평소 동년배들과 걸을 때 뒤쳐진다고 하며, …",
+    "questionIds": [
+      "2021-19",
+      "2023-60",
+      "2024-26",
+      "2025-28"
+    ]
+  },
+  {
+    "id": "cluster-018",
+    "topicId": 13,
+    "label": "44세 여자가 3일 전부터 기침을 하면 가래에 피가 섞여 나와 응급실에 왔다. 응급실 …",
+    "questionIds": [
+      "2021-21",
+      "2022-27",
+      "2023-59",
+      "2025-30"
+    ]
+  },
+  {
+    "id": "cluster-020",
     "topicId": 13,
     "label": "78세 남자가 3년 전부터 숨이 차서 병원에 왔다. 담배를 피운 적 없으며 특별한 과거…",
     "questionIds": [
@@ -15986,7 +16067,29 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-016",
+    "id": "cluster-021",
+    "topicId": 14,
+    "label": "65세 남성이 수년전부터 가끔 귓물이 나오고 소리가 덜들리는 듯 하여 병원에 왔다. 귀…",
+    "questionIds": [
+      "2021-25",
+      "2022-56",
+      "2023-52",
+      "2025-74"
+    ]
+  },
+  {
+    "id": "cluster-022",
+    "topicId": 14,
+    "label": "3세 남아가 지난 주 감기를 앓은 후 TV를 가까이 보려고 하고 엄마가 부를 때 잘 못…",
+    "questionIds": [
+      "2021-26",
+      "2022-57",
+      "2023-53",
+      "2025-73"
+    ]
+  },
+  {
+    "id": "cluster-023",
     "topicId": 31,
     "label": "29세 여자가 3일 전부터 열이 나고 왼쪽 유방이 아프더니 어제부터 왼쪽 유두 근처에 …",
     "questionIds": [
@@ -15997,7 +16100,18 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-020",
+    "id": "cluster-024",
+    "topicId": 31,
+    "label": "54세 여자가 4개월 전부터 오른쪽 유방에 혹이 만져져서 내원하였다. 45세에 폐경이 …",
+    "questionIds": [
+      "2021-28",
+      "2022-65",
+      "2023-67",
+      "2025-56"
+    ]
+  },
+  {
+    "id": "cluster-027",
     "topicId": 10,
     "label": "환자가 구음 장애로 내원하였다. 혀를 내밀라고 했을 때 다음과 같은 이상 소견을 보였으…",
     "questionIds": [
@@ -16008,7 +16122,29 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-027",
+    "id": "cluster-031",
+    "topicId": 26,
+    "label": "다음 중 기도관리에 대해 올바른 설명은?",
+    "questionIds": [
+      "2021-37",
+      "2022-41",
+      "2023-40",
+      "2025-66"
+    ]
+  },
+  {
+    "id": "cluster-033",
+    "topicId": 25,
+    "label": "71세 남자가 길거리에서 쓰러져 의식이 없는 상태로 목격되어 119를 통해 병원으로 이…",
+    "questionIds": [
+      "2021-39",
+      "2022-67",
+      "2023-70",
+      "2025-68"
+    ]
+  },
+  {
+    "id": "cluster-037",
     "topicId": 18,
     "label": "병원폐기물(Hospital waste)에 대한 설명으로 맞는 것은?",
     "questionIds": [
@@ -16019,7 +16155,29 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-034",
+    "id": "cluster-040",
+    "topicId": 23,
+    "label": "다음 중 성인 심정지 환자에게 심폐소생술을 시행할 때 가장 적절한 방법은?",
+    "questionIds": [
+      "2021-54",
+      "2022-35",
+      "2023-34",
+      "2025-25"
+    ]
+  },
+  {
+    "id": "cluster-042",
+    "topicId": 17,
+    "label": "항문에 진찰을 위하여 환자가 내원하였다. 환자를 진찰 하기위하여 침대에 벽을 보고 눕도…",
+    "questionIds": [
+      "2021-56",
+      "2022-11",
+      "2023-10",
+      "2025-16"
+    ]
+  },
+  {
+    "id": "cluster-045",
     "topicId": 4,
     "label": "다음은 A 내과 전공의가 SOAP에 따라 정리한 환자의 의무기록이다. =========…",
     "questionIds": [
@@ -16030,7 +16188,29 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-038",
+    "id": "cluster-046",
+    "topicId": 3,
+    "label": "성인의 엄지 손가락 크기의 고환 종괴를 주소로 하는 35세 남자환자가 고환 적출술을 받…",
+    "questionIds": [
+      "2021-64",
+      "2022-03",
+      "2023-04",
+      "2025-07"
+    ]
+  },
+  {
+    "id": "cluster-048",
+    "topicId": 11,
+    "label": "임신 40+2주 초기 임부가 10분 간격 자궁 수축이 있다고 내원하였다. 복부 촉진 제…",
+    "questionIds": [
+      "2021-67",
+      "2022-50",
+      "2023-48",
+      "2024-16"
+    ]
+  },
+  {
+    "id": "cluster-050",
     "topicId": 21,
     "label": "다음 봉합사 중 비흡수성이면서 multifilament인 것은?",
     "questionIds": [
@@ -16041,7 +16221,102 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
+    "id": "cluster-051",
+    "topicId": 21,
+    "label": "육안으로 보기에 약간 광택이 있고, 부분적으로 회색빛이며, 압력을 가해도 하얗게 되지 …",
+    "questionIds": [
+      "2021-71",
+      "2023-76",
+      "2024-20",
+      "2025-42"
+    ]
+  },
+  {
+    "id": "cluster-054",
+    "topicId": 7,
+    "label": "28세 여성이 질 분비물 증가와 외음부 가려움을 주소로 내원하였다. 분비물에서는 생선 …",
+    "questionIds": [
+      "2021-78",
+      "2022-15",
+      "2024-08",
+      "2025-11"
+    ]
+  },
+  {
+    "id": "cluster-060",
+    "topicId": 20,
+    "label": "다음 중 안저 검사에 대한 기술로 잘못된 것은?",
+    "questionIds": [
+      "2022-37",
+      "2023-36",
+      "2024-31",
+      "2025-40"
+    ]
+  },
+  {
+    "id": "cluster-065",
+    "topicId": 15,
+    "label": "73세 여환으로 전일 내린 눈길에 미끄러져 넘어지면서 우측 손목을 짚은 후 발생한 통증…",
+    "questionIds": [
+      "2022-53",
+      "2023-18",
+      "2024-10",
+      "2025-33"
+    ]
+  },
+  {
+    "id": "cluster-069",
+    "topicId": 24,
+    "label": "신경학적 검진시 확인되는 소견에 대한 해석으로 옳은 것은?",
+    "questionIds": [
+      "2022-61",
+      "2023-56",
+      "2024-24",
+      "2025-03"
+    ]
+  },
+  {
+    "id": "cluster-002",
+    "topicId": 29,
+    "label": "[공통] 다음 동영상을 보고 아래 물음에 답하시오. 시간 지남력 점수는?",
+    "questionIds": [
+      "2021-02",
+      "2023-25",
+      "2025-57"
+    ]
+  },
+  {
+    "id": "cluster-003",
+    "topicId": 29,
+    "label": "[공통] 다음 동영상을 보고 아래 물음에 답하시오. 장소 지남력 점수는?",
+    "questionIds": [
+      "2021-03",
+      "2023-26",
+      "2025-58"
+    ]
+  },
+  {
+    "id": "cluster-004",
+    "topicId": 29,
+    "label": "[공통] 다음 동영상을 보고 아래 물음에 답하시오. 기억회상의 점수는?",
+    "questionIds": [
+      "2021-04",
+      "2023-27",
+      "2025-59"
+    ]
+  },
+  {
     "id": "cluster-006",
+    "topicId": 29,
+    "label": "[공통] 다음 동영상을 보고 아래 물음에 답하시오. 언어 및 시공간 구성에서 이름대기,…",
+    "questionIds": [
+      "2021-06",
+      "2023-29",
+      "2025-61"
+    ]
+  },
+  {
+    "id": "cluster-009",
     "topicId": 2,
     "label": "다음 중에서 구두로 환자 보고를 할 때 보고해야 할 중요도가 가장 떨어지는 문항은?",
     "questionIds": [
@@ -16051,7 +16326,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-012",
+    "id": "cluster-017",
     "topicId": 13,
     "label": "21세 남자가 2개월 동안 기침을 한다며 왔다. 최근 감기나 폐렴 등을 앓은 적은 없다…",
     "questionIds": [
@@ -16061,37 +16336,17 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-017",
-    "topicId": 31,
-    "label": "60세 여자가 5개월 전부터 오른쪽 유방에 혹이 만져져서 내원하였다. 50세에 폐 경이…",
-    "questionIds": [
-      "2021-28",
-      "2022-65",
-      "2023-67"
-    ]
-  },
-  {
-    "id": "cluster-021",
+    "id": "cluster-030",
     "topicId": 16,
-    "label": "다음 중 그래프 B에 해당하는 것을 고르시오.",
+    "label": "다음 중 아래 그림에서 보이는 소견을 부르는 명칭으로 알맞은 것을 고르시오.",
     "questionIds": [
-      "2021-34",
-      "2022-07",
-      "2023-06"
+      "2021-36",
+      "2022-08",
+      "2023-08"
     ]
   },
   {
-    "id": "cluster-023",
-    "topicId": 26,
-    "label": "기도관리에 대해 올바른 설명은?",
-    "questionIds": [
-      "2021-37",
-      "2022-41",
-      "2023-40"
-    ]
-  },
-  {
-    "id": "cluster-024",
+    "id": "cluster-032",
     "topicId": 26,
     "label": "기관내삽관에 대해 옳은 것은?",
     "questionIds": [
@@ -16101,7 +16356,17 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-028",
+    "id": "cluster-036",
+    "topicId": 27,
+    "label": "다음의 수혈 합병증 중 가장 흔하게 일어나는 것은?",
+    "questionIds": [
+      "2021-48",
+      "2023-64",
+      "2025-71"
+    ]
+  },
+  {
+    "id": "cluster-038",
     "topicId": 18,
     "label": "병원 폐기물은 의료폐기물(regulated medical waste)과 비의료폐기물(n…",
     "questionIds": [
@@ -16111,37 +16376,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-035",
-    "topicId": 11,
-    "label": "임신 37주 임신부의 복부촉진 레오폴드 제 1 방법에서 단단하고 자유롭게 움직이면서 뜬…",
-    "questionIds": [
-      "2021-66",
-      "2023-49",
-      "2024-15"
-    ]
-  },
-  {
-    "id": "cluster-036",
-    "topicId": 11,
-    "label": "임신 40+2주 초기 임부가 10분 간격 자궁 수축이 있다고 내원하였다. 복부 촉진 제…",
-    "questionIds": [
-      "2021-67",
-      "2023-48",
-      "2024-16"
-    ]
-  },
-  {
-    "id": "cluster-039",
-    "topicId": 21,
-    "label": "subcutaneous fat까지 손상입은 화상의 분류는?",
-    "questionIds": [
-      "2021-71",
-      "2023-76",
-      "2024-20"
-    ]
-  },
-  {
-    "id": "cluster-040",
+    "id": "cluster-052",
     "topicId": 21,
     "label": "국소 마취제에 관한 맞는 설명은?",
     "questionIds": [
@@ -16151,27 +16386,27 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-054",
-    "topicId": 15,
-    "label": "등산 모임에서 하산하던 중 동반자가 좌측 발목을 접질리면서 다쳤다. 육안 상 발목 부위…",
+    "id": "cluster-053",
+    "topicId": 19,
+    "label": "60세 남성이 배뇨가 반나절 이상 되지 않는다고 응급실로 왔다. 요폐를 해결하기 위해 …",
     "questionIds": [
-      "2022-52",
-      "2023-17",
-      "2025-34"
+      "2021-74",
+      "2023-79",
+      "2025-64"
     ]
   },
   {
-    "id": "cluster-059",
-    "topicId": 24,
-    "label": "신경학적 검사시 주의사항으로 옳은 것은?",
+    "id": "cluster-056",
+    "topicId": 9,
+    "label": "소아 환자의 병력 청취시 가계도를 확인하는 것은 중요하다. 다음 중 설명과 기호가 맞게…",
     "questionIds": [
-      "2022-61",
-      "2023-56",
-      "2024-24"
+      "2022-19",
+      "2023-21",
+      "2025-18"
     ]
   },
   {
-    "id": "cluster-061",
+    "id": "cluster-071",
     "topicId": 17,
     "label": "환자가 항문통증을 호소하고 있다. 위치는 손가락 첫 번째 마디가 들어가는 깊이에서 만져…",
     "questionIds": [
@@ -16181,25 +16416,26 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
+    "id": "cluster-076",
+    "topicId": 25,
+    "label": "맥박이 없는 환자의 심전도 결과가 다음과 같다. 다음 2분 동안 시행하게 될 처치가 다…",
+    "questionIds": [
+      "2023-73",
+      "2024-28",
+      "2025-67"
+    ]
+  },
+  {
     "id": "cluster-001",
     "topicId": 29,
-    "label": "시간지남력의 점수는?",
+    "label": "※ 다음 동영상을 보고 아래 물음에 답하시오. 기억등록의 점수는?",
     "questionIds": [
-      "2021-02",
-      "2023-25"
+      "2021-01",
+      "2023-24"
     ]
   },
   {
-    "id": "cluster-002",
-    "topicId": 29,
-    "label": "장소지남력의 점수는?",
-    "questionIds": [
-      "2021-03",
-      "2023-26"
-    ]
-  },
-  {
-    "id": "cluster-004",
+    "id": "cluster-007",
     "topicId": 29,
     "label": "언어 및 시공간 구성에서 읽기, 쓰기, 그리기 영역의 점수는?",
     "questionIds": [
@@ -16208,25 +16444,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-008",
-    "topicId": 22,
-    "label": "58세 여자가 4개월 전부터 발생한 호흡곤란을 주소로 내원하였다. 활동시 호흡 곤란은 …",
-    "questionIds": [
-      "2021-15",
-      "2022-17"
-    ]
-  },
-  {
-    "id": "cluster-009",
-    "topicId": 22,
-    "label": "35세 남자로 전혀 증상 없던 분이 인턴선생님이 시행한 심전도 이상(심전도1)으 로 의…",
-    "questionIds": [
-      "2021-16",
-      "2022-18"
-    ]
-  },
-  {
-    "id": "cluster-013",
+    "id": "cluster-019",
     "topicId": 13,
     "label": "34세 남자가 1주일 전부터 숨이 차고 협착음이 있어 왔다. 급성 호흡 부전으로 2 주…",
     "questionIds": [
@@ -16235,16 +16453,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-015",
-    "topicId": 14,
-    "label": "55세 남자가 2년 전부터 가끔 귀에서 귓물이 나오고 점차 소리가 들리지 않아 병 원에…",
-    "questionIds": [
-      "2021-25",
-      "2022-56"
-    ]
-  },
-  {
-    "id": "cluster-018",
+    "id": "cluster-025",
     "topicId": 10,
     "label": "환자가 인지 저하를 주소로 내원하였다. 환자에게 ‘발없는 말이 천리 간다’의 의미 를 …",
     "questionIds": [
@@ -16253,16 +16462,16 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-025",
+    "id": "cluster-034",
     "topicId": 25,
-    "label": "다음은 심정지 환자에서 제세동 및 심폐소생술을 하는 순서이다. 제세동 시행 다 음 단계…",
+    "label": "다음은 환자 중 제세동이 필요한 환자는?",
     "questionIds": [
-      "2021-39",
-      "2023-70"
+      "2021-40",
+      "2023-71"
     ]
   },
   {
-    "id": "cluster-026",
+    "id": "cluster-035",
     "topicId": 25,
     "label": "심폐소생술 중 다음과 같은 심전도가 확인되어 제세동을 시행하려고 한다. 에너지 충전 후…",
     "questionIds": [
@@ -16271,7 +16480,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-029",
+    "id": "cluster-039",
     "topicId": 23,
     "label": "의료인으로서 의식이 없는 성인 환자를 병원 밖에서 발견하였다. 다음 중 맞는 것 은?",
     "questionIds": [
@@ -16280,25 +16489,16 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-030",
+    "id": "cluster-041",
     "topicId": 23,
-    "label": "2020년도에 미국심장학회(American Heart Association)에서 개정한…",
+    "label": "병원 강당에서 쓰러져 있는 남자를 발견하였다. 확인하니 의식 및 반응이 없었다. 다음 …",
     "questionIds": [
-      "2021-54",
-      "2022-35"
+      "2021-55",
+      "2025-24"
     ]
   },
   {
-    "id": "cluster-031",
-    "topicId": 17,
-    "label": "항문검사상 환자가 취할 수 있는 여러 자세가 있다. 그림과 같은 자세의 명칭은 무엇인가…",
-    "questionIds": [
-      "2021-56",
-      "2022-11"
-    ]
-  },
-  {
-    "id": "cluster-032",
+    "id": "cluster-043",
     "topicId": 17,
     "label": "(항문실습 모형에서) 항문으로 손가락의 두 번째 마디 정도까지 들어갔을 때, 손 끝에서…",
     "questionIds": [
@@ -16307,43 +16507,16 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-041",
+    "id": "cluster-055",
     "topicId": 7,
-    "label": "Bacterial vaginosis 의 설명이다. 잘못된 것은?",
+    "label": "23세 여성이 외음부 통증을 주소로 내원하였다. 최근 몸살 감기 증상이 있었다고 한다.…",
     "questionIds": [
-      "2021-78",
-      "2022-15"
+      "2022-16",
+      "2023-14"
     ]
   },
   {
-    "id": "cluster-042",
-    "topicId": 3,
-    "label": "한 외과의사가 15세 남자환자의 손가락에 생긴 2년 전부터 천천히 자라는",
-    "questionIds": [
-      "2022-03",
-      "2023-04"
-    ]
-  },
-  {
-    "id": "cluster-043",
-    "topicId": 16,
-    "label": "다음 중 아래 그림에서 보이는 소견을 부르는 명칭으로 알맞은 것을 고르시오.",
-    "questionIds": [
-      "2022-08",
-      "2023-08"
-    ]
-  },
-  {
-    "id": "cluster-044",
-    "topicId": 9,
-    "label": "소아 환자의 병력 청취시 가계도(family tree, pedigree)를 확인하는 것…",
-    "questionIds": [
-      "2022-19",
-      "2023-21"
-    ]
-  },
-  {
-    "id": "cluster-045",
+    "id": "cluster-057",
     "topicId": 9,
     "label": "소아 환자의 진찰에 있어 손 위생 뿐만 아니라 진료 및 검사 기구의 위생도 매우 중요하…",
     "questionIds": [
@@ -16352,7 +16525,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-046",
+    "id": "cluster-058",
     "topicId": 9,
     "label": "3세 남아가 발열과 피부 발진이 있어 병원에 왔다. 수두를 의심할 수 있는 피부 소견은…",
     "questionIds": [
@@ -16361,7 +16534,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-047",
+    "id": "cluster-059",
     "topicId": 9,
     "label": "다음 출생 전후 문제없이 건강하게 성장 중인 영아의 정상적인 활력 징후라 볼 수 있는 …",
     "questionIds": [
@@ -16370,25 +16543,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-048",
-    "topicId": 13,
-    "label": "68 세 남자가 한번에 종이컵 한컵 정도의 객혈을 하여 응급실에 왔다. 20년전 폐 결…",
-    "questionIds": [
-      "2022-27",
-      "2023-59"
-    ]
-  },
-  {
-    "id": "cluster-049",
-    "topicId": 20,
-    "label": "도상검안경(indirect ophthalmoscope)보다 직상검안경(direct op…",
-    "questionIds": [
-      "2022-37",
-      "2023-36"
-    ]
-  },
-  {
-    "id": "cluster-050",
+    "id": "cluster-061",
     "topicId": 20,
     "label": "65세 남자가 내원 6시간 전부터 시작된 위쪽 절반이 안보이는 증상으로 응급실 에 내원…",
     "questionIds": [
@@ -16397,7 +16552,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-051",
+    "id": "cluster-062",
     "topicId": 20,
     "label": "시력 측정과 관련된 다음 설명 중 옳은 것을 고르시오.",
     "questionIds": [
@@ -16406,7 +16561,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-052",
+    "id": "cluster-063",
     "topicId": 20,
     "label": "46세 남자가 건강검진에서 촬영한 안저 사진에 문제가 있다고 병원에 내원하였 다. 혈압…",
     "questionIds": [
@@ -16415,7 +16570,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-053",
+    "id": "cluster-064",
     "topicId": 26,
     "label": "기관내삽관이 되었음을 나타내는 가장 객관적인 확인 지표는?",
     "questionIds": [
@@ -16424,16 +16579,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-055",
-    "topicId": 15,
-    "label": "78세 여자가 빙판길에 미끄러져 넘어지면서 오른손을 바닥에 짚은 후 발생한 우 측 손목…",
-    "questionIds": [
-      "2022-53",
-      "2023-18"
-    ]
-  },
-  {
-    "id": "cluster-056",
+    "id": "cluster-066",
     "topicId": 15,
     "label": "26세 남자가 축구하다가 넘어지면서 우측 발목이 꺾인 후 발생한 통증으로 응급 실에 왔…",
     "questionIds": [
@@ -16442,7 +16588,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-057",
+    "id": "cluster-067",
     "topicId": 15,
     "label": "부목 고정 전,후 관찰해야 될 사항 및 주의사항으로 적절한 것은?",
     "questionIds": [
@@ -16451,7 +16597,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-058",
+    "id": "cluster-068",
     "topicId": 24,
     "label": "다음은 환자의 근육 평가와 관련된 내용들이다. 옳은 것은?",
     "questionIds": [
@@ -16460,25 +16606,16 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-060",
-    "topicId": 17,
-    "label": "항문에 진찰을 위하여 환자가 내원하였다. 환자를 진찰 하기위하여 침대에 벽을 보고 눕도…",
+    "id": "cluster-070",
+    "topicId": 25,
+    "label": "64세 남자가 갑자기 의식을 잃고 쓰러져 응급실로 이송되었다. 도착 당시 무의식 상태이…",
     "questionIds": [
-      "2023-10",
-      "2025-16"
+      "2022-66",
+      "2025-69"
     ]
   },
   {
-    "id": "cluster-062",
-    "topicId": 29,
-    "label": "[공통] 다음 동영상을 보고 아래 물음에 답하시오. 언어 및 시공간 구성에서 이름대기,…",
-    "questionIds": [
-      "2023-29",
-      "2025-61"
-    ]
-  },
-  {
-    "id": "cluster-063",
+    "id": "cluster-072",
     "topicId": 23,
     "label": "다음 자동제세동기 사용 순서가 올바르게 나열된 것을 선택하시오.",
     "questionIds": [
@@ -16487,25 +16624,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-064",
-    "topicId": 14,
-    "label": "65세 남성이 수년전부터 가끔 귓물이 나오고 소리가 덜들리는 듯 하여 병원에 왔다. 귀…",
-    "questionIds": [
-      "2023-52",
-      "2025-74"
-    ]
-  },
-  {
-    "id": "cluster-065",
-    "topicId": 14,
-    "label": "3세 남아가 지난 주 감기를 앓은 후 TV를 가까이 보려고 하고 엄마가 부를 때 잘 못…",
-    "questionIds": [
-      "2023-53",
-      "2025-73"
-    ]
-  },
-  {
-    "id": "cluster-066",
+    "id": "cluster-073",
     "topicId": 30,
     "label": "64세 남자가 중환자실 입원 치료 중 새롭게 발열이 있어 혈액배양 검사를 진행하려 한다…",
     "questionIds": [
@@ -16514,7 +16633,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-067",
+    "id": "cluster-074",
     "topicId": 30,
     "label": "65세 남자가 발열로 응급실에 내원하였다. 내원시 혈압 70/40 mmHg, 맥박 15…",
     "questionIds": [
@@ -16523,16 +16642,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-068",
-    "topicId": 27,
-    "label": "다음의 수혈 합병증 중 가장 흔하게 일어나는 것은?",
-    "questionIds": [
-      "2023-64",
-      "2025-71"
-    ]
-  },
-  {
-    "id": "cluster-069",
+    "id": "cluster-075",
     "topicId": 28,
     "label": "다음 보기는 동맥혈 채혈시의 시술 과정에 대해 기술한 것이다. 다음 중 적절하지 못한 …",
     "questionIds": [
@@ -16541,16 +16651,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-070",
-    "topicId": 25,
-    "label": "맥박이 없는 환자의 심전도 감시장치 결과가 다음과 같을 때 치료 방법이 다른 것은?",
-    "questionIds": [
-      "2023-73",
-      "2024-28"
-    ]
-  },
-  {
-    "id": "cluster-071",
+    "id": "cluster-077",
     "topicId": 21,
     "label": "suture needle point 의 도식이다. 장문합에 사용하는 바늘은?",
     "questionIds": [
@@ -16559,7 +16660,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-072",
+    "id": "cluster-078",
     "topicId": 19,
     "label": "60세 남성이 배뇨가 반나절 이상 되지 않는다고 응급실로 왔다. 요폐를 해결하기 위해 …",
     "questionIds": [
@@ -16568,16 +16669,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-073",
-    "topicId": 19,
-    "label": "60세 남성이 배뇨가 반나절 이상 되지 않는다고 응급실로 왔다. 요폐를 해결하기 위해 …",
-    "questionIds": [
-      "2023-79",
-      "2025-64"
-    ]
-  },
-  {
-    "id": "cluster-074",
+    "id": "cluster-079",
     "topicId": 10,
     "label": "다음 중 의식수준을 구분하는 용어가 아닌 것은?",
     "questionIds": [
@@ -16586,16 +16678,16 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-075",
-    "topicId": 15,
-    "label": "73세 여환으로 전일 내린 눈길에 미끄러져 넘어지면서 우측 손목을 짚은 후 발생한 통증…",
+    "id": "cluster-080",
+    "topicId": 10,
+    "label": "다음의 질문은 어떤 인지 기능을 알아 보기 위한 질문인지 고르시오. a. 3,4,1,8…",
     "questionIds": [
-      "2024-10",
-      "2025-33"
+      "2024-06",
+      "2025-48"
     ]
   },
   {
-    "id": "cluster-076",
+    "id": "cluster-081",
     "topicId": 15,
     "label": "54세 남자 환자로 교통사고 후 발생한 우측 무릎 통증을 주소로 응급실로 내원하였다. …",
     "questionIds": [
@@ -16604,7 +16696,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-077",
+    "id": "cluster-082",
     "topicId": 12,
     "label": "환자의 질환과 무관하게 예기치 못한 사망 또는 신체의 영구적 손실 위의 설명은 어떤 개…",
     "questionIds": [
@@ -16613,16 +16705,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-078",
-    "topicId": 13,
-    "label": "78세 남자가 호흡 곤란을 주소 내원했다. 평소 동년배들과 걸을 때 뒤쳐진다고 하며, …",
-    "questionIds": [
-      "2024-26",
-      "2025-28"
-    ]
-  },
-  {
-    "id": "cluster-079",
+    "id": "cluster-083",
     "topicId": 26,
     "label": "다음 중 어려운 기도 관리의 어려움을 예상할 수 있는 경우가 아닌 것은?",
     "questionIds": [
@@ -16631,7 +16714,7 @@ window.ICM_CLUSTERS = [
     ]
   },
   {
-    "id": "cluster-080",
+    "id": "cluster-084",
     "topicId": 27,
     "label": "농축 적혈구 180-200ml 투여시 혈색소치가 어느 정도 증가하는가?",
     "questionIds": [

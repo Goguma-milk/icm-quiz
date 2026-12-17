@@ -93,7 +93,7 @@ def main():
         "2023-35": 23, "2025-24": 23, "2025-26": 23,
         "2021-39": 25, "2023-70": 25, "2025-67": 25,
         "2024-27": 14,
-        "2021-77": 7, "2021-78": 7, "2021-79": 7, "2024-08": 7, "2025-11": 7,
+        "2021-77": 7, "2021-78": 7, "2021-79": 7, "2024-08": 7, "2025-10": 7, "2025-11": 7, "2025-12": 7,
         "2021-12": 12, "2021-48": 27, "2022-62": 27, "2021-70": 21, "2023-32": 18,
     }
     for qid, exp_tid in expected_topic_fixes.items():
@@ -148,6 +148,33 @@ def main():
         assert len(c["questionIds"]) >= 2, f"Cluster <2 items: {c['id']}"
         for qid in c["questionIds"]:
             assert qid in q_map
+
+    # 5b. Verify 2025 topic blocks remain contiguous (no topic split across distant numbers)
+    qs25 = sorted((q for q in questions if q["year"] == 2025), key=lambda x: x["number"])
+    seen_2025_tids = set()
+    prev_tid = None
+    for q in qs25:
+        if q["topicId"] != prev_tid:
+            assert q["topicId"] not in seen_2025_tids, f"2025 non-contiguous topicId {q['topicId']} at {q['id']}"
+            seen_2025_tids.add(q["topicId"])
+            prev_tid = q["topicId"]
+
+    # 5c. Verify cluster_overrides.json integrity & key regression groups
+    co_path = APP_DIR / "scripts" / "cluster_overrides.json"
+    if co_path.exists():
+        co = json.loads(co_path.read_text(encoding="utf-8"))
+        for grp in co.get("forceMerge", []):
+            qids = grp["questionIds"]
+            cids = {q_map[qid]["clusterId"] for qid in qids}
+            assert len(cids) == 1 and None not in cids, f"forceMerge broken for {qids}: {cids}"
+            tids = {q_map[qid]["topicId"] for qid in qids}
+            assert tids == {grp["topicId"]}, f"forceMerge topic mismatch for {qids}: {tids}"
+        for pair in co.get("forceSplit", []):
+            if len(pair) == 2 and q_map[pair[0]]["clusterId"] is not None:
+                assert q_map[pair[0]]["clusterId"] != q_map[pair[1]]["clusterId"], f"forceSplit violated: {pair}"
+    assert q_map["2021-25"]["clusterId"] == q_map["2022-56"]["clusterId"] == q_map["2023-52"]["clusterId"] == q_map["2025-74"]["clusterId"]
+    assert q_map["2021-26"]["clusterId"] == q_map["2022-57"]["clusterId"] == q_map["2023-53"]["clusterId"] == q_map["2025-73"]["clusterId"]
+
     print(f"All topicIds (0..31, #7/#8 merged), dual professors (diff counts by year={dict(sorted(diff_prof_counts.items()))}), and {len(clusters)} clusters verified.")
 
     # 6. Verify all DOM element IDs referenced in app.js exist in index.html

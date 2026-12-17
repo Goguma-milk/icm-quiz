@@ -4,6 +4,11 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
+try:
+    import pymupdf
+except ImportError:  # pragma: no cover
+    pymupdf = None
+
 SCRIPTS_DIR = Path(__file__).resolve().parent
 OUT_DIR = SCRIPTS_DIR.parent
 DATA_DIR = OUT_DIR / "data"
@@ -155,7 +160,7 @@ EXACT_TOPIC_OVERRIDES = {
     # #14 이비인후과 질환의 접근과 실습
     "2024-27": 14,
     # #7·8 성적병력청취 및 산부인과 질환의 접근과 실습
-    "2021-77": 7, "2021-78": 7, "2021-79": 7, "2024-08": 7, "2025-11": 7,
+    "2021-77": 7, "2021-78": 7, "2021-79": 7, "2024-08": 7, "2025-10": 7, "2025-11": 7, "2025-12": 7,
     # #12 환자안전
     "2021-12": 12,
     # #27 정맥내관 삽입술, 안전수혈술기
@@ -212,11 +217,13 @@ def classify_question(q: dict):
     """Return (topic_id, prof_2026, exam_prof, exam_prof_inferred) for a question."""
     qid = q["id"]
     year = q["year"]
-    full_text = "\n".join([
+    parts = [
         q.get("question", ""),
         " ".join(c.get("text", "") for c in q.get("choices", [])),
-        q.get("explanation", ""),
-    ])
+    ]
+    if year != 2025:
+        parts.append(q.get("explanation", ""))
+    full_text = "\n".join(parts)
     full_compact = full_text.replace("\n", "")
     raw_prof = (q.get("professor") or "").strip()
 
@@ -275,10 +282,74 @@ def jaccard(a: set[str], b: set[str]) -> float:
     return len(a & b) / len(a | b)
 
 
+def compute_image_dhash(rel_path: str):
+    """Compute 64-bit difference hash (dHash) of an image under icm-quiz/ without PIL."""
+    if pymupdf is None:
+        return None
+    img_path = OUT_DIR / rel_path
+    if not img_path.exists():
+        return None
+    pix = pymupdf.Pixmap(str(img_path))
+    if pix.n >= 4:
+        pix = pymupdf.Pixmap(pymupdf.csRGB, pix)
+    w, h, n = pix.width, pix.height, pix.n
+    buf = pix.samples
+    grid = []
+    for r in range(8):
+        y0 = int(r * h / 8)
+        y1 = max(int((r + 1) * h / 8), y0 + 1)
+        row = []
+        for c in range(9):
+            x0 = int(c * w / 9)
+            x1 = max(int((c + 1) * w / 9), x0 + 1)
+            tot = 0
+            cnt = 0
+            step_y = max(1, (y1 - y0) // 8)
+            step_x = max(1, (x1 - x0) // 8)
+            for y in range(y0, y1, step_y):
+                base = y * w * n
+                for x in range(x0, x1, step_x):
+                    idx = base + x * n
+                    if n >= 3:
+                        tot += (buf[idx] * 299 + buf[idx + 1] * 587 + buf[idx + 2] * 114) // 1000
+                    else:
+                        tot += buf[idx]
+                    cnt += 1
+            row.append(tot / max(cnt, 1))
+        grid.append(row)
+    bits = 0
+    for r in range(8):
+        for c in range(8):
+            if grid[r][c] > grid[r][c + 1]:
+                bits |= 1 << (r * 8 + c)
+    return bits
+
+
+def hamming_dist(a: int, b: int) -> int:
+    return (a ^ b).bit_count()
+
+
+def load_cluster_overrides():
+    path = SCRIPTS_DIR / "cluster_overrides.json"
+    if not path.exists():
+        return [], set()
+    cfg = json.loads(path.read_text(encoding="utf-8"))
+    force_merge = cfg.get("forceMerge", [])
+    split_pairs = set()
+    for pair in cfg.get("forceSplit", []):
+        if len(pair) == 2:
+            split_pairs.add(tuple(sorted(pair)))
+    return force_merge, split_pairs
+
+
 def build_clusters(questions: list[dict]):
-    """Cluster duplicate/similar questions across years using union-find on trigram similarity."""
-    # Precompute trigram sets for stem + choice texts
+    """Cluster duplicate/similar questions across years using text trigrams, image dHash, and explicit overrides."""
+    force_merge, split_pairs = load_cluster_overrides()
+
+    # Precompute trigram sets for stem + choice texts, and dHashes for question images
     grams = []
+    stems_norm = []
+    q_img_hashes = []
     for q in questions:
         stem = q.get("question", "")
         # Strip shared generic prompt from 2021/2025 K-MMSE video items so they don't over-merge different sub-questions
@@ -286,9 +357,13 @@ def build_clusters(questions: list[dict]):
         ch_txt = " ".join(c.get("text", "") for c in q.get("choices", []))
         combined = (stem_clean + " " + ch_txt).strip()
         grams.append(char_trigrams(combined))
+        stems_norm.append(char_trigrams(stem_clean))
+        hashes = [h for p in q.get("questionImages", []) if (h := compute_image_dhash(p)) is not None]
+        q_img_hashes.append(hashes)
 
     n = len(questions)
     parent = list(range(n))
+    id_to_idx = {q["id"]: idx for idx, q in enumerate(questions)}
 
     def find(x):
         while parent[x] != x:
@@ -301,31 +376,62 @@ def build_clusters(questions: list[dict]):
         if ra != rb:
             parent[rb] = ra
 
+    mmse_keys = ["기억등록", "시간지남력", "장소지남력", "기억회상", "주의집중", "이름대기", "읽기", "총점"]
+
     for i in range(n):
-        if len(grams[i]) < 12:
-            continue
         for j in range(i + 1, n):
             if questions[i]["year"] == questions[j]["year"]:
                 continue
             if questions[i]["topicId"] != questions[j]["topicId"]:
                 continue
-            if len(grams[j]) < 12:
+            pair_key = tuple(sorted((questions[i]["id"], questions[j]["id"])))
+            if pair_key in split_pairs:
                 continue
-            # Guard MMSE sub-questions so different domains (시간 vs 장소, 등록 vs 회상) never merge
+
+            # Guard MMSE sub-questions by domain so distinct domains or combined-sum items never cross-merge
             if questions[i]["topicId"] == 29:
                 si = questions[i]["question"].replace(" ", "")
                 sj = questions[j]["question"].replace(" ", "")
-                keys = ["기억등록", "시간지남력", "장소지남력", "기억회상", "주의집중", "이름대기", "읽기", "총점"]
-                ki = next((k for k in keys if k in si), None)
-                kj = next((k for k in keys if k in sj), None)
-                if ki != kj:
+                if "합" in si or "합" in sj:
                     continue
+                ki = next((k for k in mmse_keys if k in si), None)
+                kj = next((k for k in mmse_keys if k in sj), None)
+                if ki is not None and ki == kj:
+                    union(i, j)
+                continue
+
+            # Signal 1: Near-identical question image (perceptual dHash <= 8)
+            if q_img_hashes[i] and q_img_hashes[j]:
+                best_d = min(hamming_dist(a, b) for a in q_img_hashes[i] for b in q_img_hashes[j])
+                if best_d <= 8:
+                    union(i, j)
+                    continue
+
+            # Signal 2: Text trigram Jaccard similarity
+            if len(grams[i]) < 12 or len(grams[j]) < 12:
+                continue
             sim = jaccard(grams[i], grams[j])
-            stem_i = char_trigrams(questions[i].get("question", "").replace("[공통] 다음 동영상을 보고 아래 물음에 답하시오.", ""))
-            stem_j = char_trigrams(questions[j].get("question", "").replace("[공통] 다음 동영상을 보고 아래 물음에 답하시오.", ""))
-            stem_sim = jaccard(stem_i, stem_j) if len(stem_i) >= 15 and len(stem_j) >= 15 else 0.0
+            stem_sim = (
+                jaccard(stems_norm[i], stems_norm[j])
+                if len(stems_norm[i]) >= 15 and len(stems_norm[j]) >= 15
+                else 0.0
+            )
             if sim >= 0.50 or stem_sim >= 0.65:
                 union(i, j)
+
+    # Apply explicit curated merge groups from cluster_overrides.json
+    for group in force_merge:
+        exp_tid = group["topicId"]
+        qids = group["questionIds"]
+        for qid in qids:
+            assert qid in id_to_idx, f"Unknown qid in cluster_overrides.json: {qid}"
+            actual_tid = questions[id_to_idx[qid]]["topicId"]
+            assert actual_tid == exp_tid, (
+                f"Topic mismatch in cluster_overrides.json for {qid}: expected {exp_tid}, got {actual_tid}"
+            )
+        base_idx = id_to_idx[qids[0]]
+        for qid in qids[1:]:
+            union(base_idx, id_to_idx[qid])
 
     groups = defaultdict(list)
     for i in range(n):

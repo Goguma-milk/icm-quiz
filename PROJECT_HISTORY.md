@@ -1,8 +1,8 @@
 # 임상의학입문 족보 퀴즈 (`icm-quiz`) 프로젝트 맥락 & 버전 히스토리
 
-> **현재 버전**: `v1.12` (최종 업데이트: 2026-12-14)
+> **현재 버전**: `v1.13` (최종 업데이트: 2026-12-16)
 > **대상 과목**: 인하대학교 의과대학 본과 2학년 2학기 *임상의학입문 (UMD2018)*
-> **문항 현황**: 2021–2025년 기출 **총 338문항** · 참조 이미지 **366개** · 유사 기출 클러스터 **80개** (2026 시간표 기준 31강, `7·8`강 통합 운영)
+> **문항 현황**: 2021–2025년 기출 **총 338문항** · 참조 이미지 **366개** · 유사 기출 클러스터 **84개** (총 **263문항** 포함, 2026 시간표 기준 31강, `7·8`강 통합 운영)
 
 이 문서는 향후 기능 추가, 데이터 보정, 연도별 족보 증보 시 **기존 설계 원칙과 데이터 정합성을 깨뜨리지 않기 위해** 전체 맥락, 파일 구조, 불변 규칙, 그리고 버전별 변경 이력을 정리한 기준 문서입니다.
 
@@ -42,12 +42,13 @@
 | `icm-quiz/app.js` | 상태 관리, 홈/퀴즈 화면 전환, 필터링, 채점, 클러스터 비교, 편집기, 히스토리(`popstate`), `APP_VERSION` | `window.ICM_TOPICS/QUESTIONS/CLUSTERS` 사용 |
 | `icm-quiz/start_server.bat` | 로컬 Python HTTP 서버 실행 스크립트 | 포트 8765 |
 | `icm-quiz/data/topics.js` | 2026 시간표 기준 강의 목록 (`ICM_TOPICS`) | `build_dataset.py`가 생성 |
-| `icm-quiz/data/questions.js` | 전체 338문항 + 80클러스터 (`ICM_QUESTIONS`, `ICM_CLUSTERS`) | `build_dataset.py`가 생성 (직접 수동 편집 지양) |
+| `icm-quiz/data/questions.js` | 전체 338문항 + 84클러스터 (`ICM_QUESTIONS`, `ICM_CLUSTERS`) | `build_dataset.py`가 생성 (직접 수동 편집 지양) |
 | `icm-quiz/images/{2021..2025}/` | 문제/보기/해설 이미지 **366개** | `extract_all.py`가 추출 |
 | `icm-quiz/scripts/extract_all.py` | PDF/DOCX 파싱 → `raw_extracted.json` + `images/` 생성 | 2022/2023 `"`/`#` 공백 복원, 2024 glyph gap 공백 복원 포함 |
 | `icm-quiz/scripts/raw_extracted.json` | 1차 추출 중간 데이터 | `extract_all.py` 산출물 |
 | `icm-quiz/scripts/overrides_2021_2024.json` | 2021–2024 이미지 전용 문항 텍스트화, `2021-64` 번호 보정, 2022 `틀림` 9문항 정답 보정 | 원본 해설은 건드리지 않음 |
 | `icm-quiz/scripts/answers_2025.json` | **2025년 전용** AI 추정 정답 및 해설 데이터 | 2025년에만 `isAiGenerated: true` 적용 |
+| `icm-quiz/scripts/cluster_overrides.json` | 수동 검수 완료된 유사 문항 병합(`forceMerge`)·분리(`forceSplit`) 규칙 | `build_dataset.py` 재빌드 시 자동 반영 |
 | `icm-quiz/scripts/build_dataset.py` | 강의 분류(`TOPIC_RULES`, `EXACT_TOPIC_OVERRIDES`), 연도별 출제 교수 매핑(`EXAM_PROF_BY_YEAR_TOPIC`), 유사 기출 클러스터링, `data/*.js` 출력 | 데이터 로직 변경 시 이 파일 수정 후 재빌드 |
 | `icm-quiz/scripts/verify_dataset.py` | 연도별 문항 수, 366개 이미지 실존, 정답 범위, 교수명·주제 무결성, `app.js` ↔ `index.html` DOM ID 일치 전수 검사 | 수정 후 반드시 `AUDIT PASSED 100%!` 확인 |
 
@@ -191,6 +192,12 @@
 - **오답노트 자동 연동 (`isInWrongNote`)**: `찍맞`이 표시된 문항은 틀리지 않았더라도 홈 화면 `오답노트`, 상단 바 `오답` 수, 사이드바 `오답노트` 필터에 자동 포함되며, 하단 `✓ 오답노트 해제` 버튼 또는 `🎲 찍맞` 재클릭으로 해제 가능.
 - 홈 화면 빠른 시작 버튼(`찍맞 🎲`), 사이드바 학습 모드(`찍맞 🎲`), 문항 번호 그리드 좌측 상단 `?` 배지, 유사 기출 패널(`· 🎲`) 및 백업 요약에 `찍맞` 항목 반영. 캐시 방지 쿼리스트링 `?v=1.12` 갱신.
 
+### `v1.13` — 전체 31강 유사 문항 클러스터 전수 개선, 이미지 dHash 매칭 도입 & `2025-10`·`2025-12` 분류 복구
+- **원인 해결 (`build_dataset.py`)**: 기존 텍스트 3-gram Jaccard 단일 기준이 동일 사진 재사용·패러프레이징·짧은 지문(`len < 12`)·진단/치료 변형 문항을 누락하던 한계를 보완하기 위해 **문제 이미지 지각 해시(`dHash ≤ 8`) 자동 매칭**, K-MMSE-2 짧은 지문·합산 문항 구분 개선, 그리고 명시적 검수 오버라이드(`scripts/cluster_overrides.json`, 38개 그룹)를 도입.
+- **전수조사 병합 반영**: `#14 이비인후과`(만성중이염 4문항 `2021-25/2022-56/2023-52/2025-74`, 삼출성중이염 4문항 `2021-26/2022-57/2023-53/2025-73`)를 비롯해 전체 19개 강의에 걸친 미병합·분리 사례(경계 사례 3건 포함)를 모두 반영해 **80클러스터 → 84클러스터(263문항 연결)**로 확대.
+- **`2025-10`·`2025-12` 분류 복구 및 드리프트 차단**: `v1.9` 강의록 해설의 `"병력"` 키워드 영향으로 `#4`로 이동했던 `2025-10`·`2025-12`를 `#7·8 장신아`로 복구하고, `classify_question()`에서 `2025`년은 해설 텍스트가 아닌 문제·선지만으로 분류하도록 고정.
+- **회귀 검증 강화 (`verify_dataset.py`)**: 2025년 연속 블록 검사 및 `cluster_overrides.json` 무결성·`#14` 클러스터 검증 추가. 캐시 방지 쿼리스트링 `?v=1.13` 갱신.
+
 ---
 
 ## 6. 향후 추가 작업 시 체크리스트
@@ -204,7 +211,7 @@
    - `extract_all.py`를 재실행해야 할 때는 기존 `icm-quiz/images/<year>/`의 잔여 파일 충돌 여부를 확인합니다.
 2. **UI 수정 시**:
    - `app.js`에서 `$("domId")`로 참조하는 모든 ID가 `index.html`에 존재하는지 `verify_dataset.py`가 자동 검증합니다.
-3. **버전 업데이트 시 (현재 `v1.12` → 다음 버전)**:
+3. **버전 업데이트 시 (현재 `v1.13` → 다음 버전)**:
    - `icm-quiz/app.js`의 `const APP_VERSION` 갱신
    - `icm-quiz/index.html`의 `#appVersionBadge` 초기 텍스트 갱신
    - `icm-quiz/PROJECT_HISTORY.md`의 현재 버전 및 `5. 버전별 작업 히스토리`에 새 버전 번호·변경 사항 추가

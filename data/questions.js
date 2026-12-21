@@ -12981,7 +12981,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 4번 D\n• 통증 양상 그래프(Cope's / 강의록 복통 그래프)에서:\n  - A: 서서히 호전되는 통증 (위장관염 등)\n  - B: 파동형·간헐적 악화와 호전 반복 (담도산통, 신장산통, 장폐색)\n  - C: 점진적 지속 악화 (비천공성 충수염, 췌장염, 게실염)\n  - **D: 급격히 치명적으로 치솟는 통증 (장 천공, 동맥류 파열, 장간막 허혈)**\n• 문제에서 이미 맹장이 **천공(perforation)**되어 복막염이 동반된 상태이므로, 천공 시 나타나는 급격한 통증 상승 곡선인 **D(4번)**가 일치합니다.",
+    "explanation": "[강의록 반영] 정답: 4번 D\n• 근거 강의록: `16. 소화기계 질환의 접근과 실습 - 복부진찰 (고윤미).pdf` (**p.14 ★ 복통 그래프**, p.16, p.20, p.50)\n• 강의록 **p.14 그래프 원문 매핑**:\n  - **A**: Subside spontaneously (서서히 호전) — `gastroenteritis`\n  - **B**: Colicky pain (파동형·간헐적 악화와 호전) — `renal and biliary colic`\n  - **C**: Progressive pain (점진적 지속 악화) — `appendicitis, diverticulitis, pancreatitis`\n  - **D**: **Catastrophic onset (급격히 치솟는 극심한 통증)** — **`perforated viscus, mesenteric infarction, ruptured aneurysm`**\n• 급성 충수돌기염의 전형적 통증 이동(명치/배꼽주위 내장통증 → 우하복부 반발압통, p.16·p.20·p.50) 후 이미 **맹장이 천공(perforation)**되어 복막염이 동반된 상태이므로 **D(4번)**가 일치합니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13028,7 +13028,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 5번 (2024-14 동일 기출)\n• 보기 1: 방광이 차 있으면 복부 불편감과 긴장을 유발하므로 검진 전 **배뇨하여 방광을 비워야** 합니다.\n• 보기 2: 팔을 복부 위에 올리면 복근이 긴장하므로 팔은 몸 옆에 가지런히 두거나 가슴 위에 놓도록 합니다.\n• 보기 3: 아픈 부위는 복근 긴장(방어)을 유발할 수 있으므로 **가장 마지막**에 촉진합니다.\n• 보기 4: 복근 이완을 위해 다리를 쭉 펴는 것이 아니라 **무릎과 고관절을 살짝 굽히게(세우게)** 합니다.\n• 보기 5 (맞음): 복부 진찰 중 환자의 표정 변화를 지속적으로 관찰하여 압통이나 불편감 여부를 파악해야 합니다.",
+    "explanation": "[강의록 반영] 정답: 5번 (2021-35, 2022-10, 2023-07, 2024-14 동일 기출)\n• 근거 강의록: `16. 소화기계 질환의 접근과 실습 - 복부진찰 (고윤미).pdf` (**p.21 `복부 근육을 이완시키고 복부 진단을 향상시키기 위한 조치`**)\n• 보기 1 (틀림, p.21 ①): 진찰 전 **환자의 방광을 비워야** 복부 불편감과 긴장을 줄일 수 있습니다.\n• 보기 2 (틀림, p.21 ③): 환자의 팔은 복부 위가 아니라 **옆에 가지런히 혹은 가슴 위에 포개도록** 합니다.\n• 보기 3 (틀림, p.21 ⑤): 촉진 전 환자에게 아픈 부위를 가리켜 보게 한 뒤, **이 부위는 가장 마지막으로 검진**합니다.\n• 보기 4 (틀림, p.21 ②): 다리를 쭉 펴는 것이 아니라 **머리·무릎 아래에 베개를 두거나 무릎을 구부리게** 하여 복근을 이완합니다.\n• **보기 5 (맞음, p.21 ⑧)**: 환자가 통증이나 불편감을 느끼는지 **진찰 중 환자의 표정을 가까이서 관찰**해야 합니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13124,7 +13124,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 2번 Left lateral position (2023-10 유사 기출)\n• 항문직장진찰(직장수지검사) 시 환자와 검사자 모두에게 가장 편안하고 널리 쓰이는 표준 자세는 **Left lateral position(좌측와위, 또는 Sims' position)**입니다.\n• (참고: Simon's position은 오타성 보기이며 실제 임상 용어는 Sims' position입니다.)",
+    "explanation": "[강의록 반영] 정답: 2번 Left lateral position (2023-10 유사 기출)\n• 근거 강의록: `17. 소화기계 질환의 접근과 실습 - 항문직장진찰 (최문석).pdf` (**p.21–22 `3. Position for rectal examination`**)\n• 강의록 **p.21 원문**: `Side-lying (left lateral or Sims') position` — **\"Most comfortable for patients and most commonly used position\"** (환자와 검사자 모두에게 가장 편안하고 흔히 쓰이는 표준 자세).\n• 반면 `Jack-Knife position`(p.22) 등은 검사자의 시야는 좋으나 **환자에게 불편한 자세**입니다.\n• (참고: `Simon's position`은 `Sims' position`을 변형한 오답 선지입니다.)",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13173,7 +13173,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 5번 9시 방향, 항문연으로부터 3cm (2024-02 변형 기출)\n• 사진상 환자는 **왼쪽 측와위(Left lateral position)**로 누워 있습니다(등이 왼쪽/위, 배가 오른쪽/아래 방향? 이미지 확인: 엉덩이가 앞/아래쪽이 아니라 머리가 왼쪽·등이 위쪽·다리가 오른쪽으로 뻗어 있는 좌측와위 자세).\n• 좌측와위에서 Anal clock 기준은 **12시=음낭/질(배쪽/복부측), 6시=미골(등쪽/둔부), 3시=좌측(바닥쪽), 9시=우측(천장쪽)**입니다.\n• 따라서 **천장쪽**에서 만져졌으므로 **9시 방향**이며, 손가락 **첫 번째 마디(DIP까지 약 2.5~3cm)** 깊이이므로 **항문연으로부터 3cm**가 적절합니다(두 번째 마디는 약 5cm).",
+    "explanation": "[강의록 반영] 정답: 5번 9시 방향, 항문연으로부터 3cm (2023-11, 2024-02 변형 기출)\n• 근거 강의록: `17. 소화기계 질환의 접근과 실습 - 항문직장진찰 (최문석).pdf` (**p.10, p.21, p.28 `Anal Clock` ★★★**)\n• **Anal Clock 기준(p.28 원문)**: **`\"The findings are described by convention according to the clock face in the lithotomy position.\"`** — 쇄석위 기준으로 **12시=앞(음낭/질), 6시=뒤(미골), 3시=환자 좌측, 9시=환자 우측**입니다.\n• 문제의 사진은 환자가 왼쪽을 아래로 둔 **좌측와위(Left lateral / Sims' position, p.21)**이므로 **바닥쪽=환자 좌측(3시), 천장쪽=환자 우측(9시)**에 해당합니다.\n• 따라서 **천장쪽**에서 만져졌으므로 **9시 방향**이며, 검지 **첫 번째 마디** 깊이(anal canal 길이 `2~4cm`, p.10)이므로 **항문연으로부터 3cm(5번)**가 적절합니다(두 번째 마디는 약 5cm).",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13831,7 +13831,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 1번 ASD (2021-15 유사 기출)\n• 좌측 흉골연 제2늑간(Pulmonic area)에서 청진되며 **호흡 주기에 따라 변하지 않는 고정 분열 제2심음(Fixed splitting of S2)**은 **심방중격결손(Atrial septal defect, ASD)**의 가장 특징적인 청진 소견입니다.",
+    "explanation": "[강의록 반영] 정답: 1번 ASD (2021-15, 2022-17, 2023-15 유사 기출)\n• 근거 강의록: `22. 순환기계 질환의 접근과 실습 - 심장진찰, 혈압측정, 심전도 검사 (최성환).pdf` (**p.5, p.8–10**, p.13–18)\n• 좌측 흉골연 제2늑간은 **Pulmonic area(p.5: 2nd–3rd left interspace)**이며, 이 부위에서 호흡 주기에 따른 변화 없이 들리는 **고정 분열 제2심음(`Wide Fixed S2 Splitting`, p.8–10)**은 **심방중격결손(`ASD`, 1번)**의 가장 특징적인 청진 소견입니다.\n• 감별: `VSD`(p.15: 범수축기 잡음 `pansystolic murmur`), `AS`(p.18: 수축기 박출성 잡음 `systolic ejection murmur`, p.8: paradoxical S2 splitting), `MS`(p.13–14: 심첨부 `opening snap`).",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13880,7 +13880,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 2번 Limb lead reversal (2021-16, 2022-18 유사 기출)\n• 그림 1 심전도를 보면 Lead I에서 P파·QRS·T파가 모두 음전(inverted)되어 있고 aVR에서 모두 양성(upright)을 보이지만, 흉부유도(V1~V6)의 R파 진행(R-wave progression)은 정상입니다.\n• 그림 2 재측정 시 Lead I이 정상 양성, aVR이 정상 음성으로 회복되었으므로, 이는 기저 심질환이 아닌 **좌우 상지 전극이 바뀌어 부착된 Limb lead reversal(LA/RA lead reversal)** 상황입니다.",
+    "explanation": "[강의록 반영] 정답: 2번 Limb lead reversal (2021-16, 2022-18, 2023-16 유사 기출)\n• 근거 강의록: `22. 순환기계 질환의 접근과 실습 - 심장진찰, 혈압측정, 심전도 검사 (최성환).pdf` (**p.47 `Lead reversal: left arm / right arm`**)\n• 좌·우 상지 전극이 바뀌어 부착되면(p.47 원문 도식): **`Lead I → -I`**(P·QRS·T 전부 음전), **`Lead II ↔ Lead III` 교환**, **`aVR ↔ aVL` 교환**(aVR이 양성으로 보임)이 나타나며 `aVF` 및 **흉부유도(V1~V6)의 R파 진행은 정상**으로 유지됩니다.\n• 그림 2 재측정 시 정상으로 회복되었으므로 기저 심질환에 대한 추가 검사(TTE/CAG/CT/TMT)가 아니라 **Limb lead reversal(2번)**로 판단합니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -14307,7 +14307,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 3번 저온으로 유지\n• 창상 치유를 촉진하기 위해서는 무균 환경, 괴사조직/이물질 제거(debridement), 충분한 혈액·산소 공급, 양호한 전신 영양상태, 그리고 **적절한 습윤 및 정상 체온 유지**가 필요합니다.\n• 창상이 **저온(hypothermia)**에 노출되면 혈관 수축으로 국소 혈류와 산소 공급이 감소하고 면역·대사 반응이 저하되어 창상 치유가 지연됩니다.",
+    "explanation": "[강의록 반영] 정답: 3번 저온으로 유지\n• 근거 강의록: `21. 외과 관련 술기 - 봉합술, 상처치료, 화상드레싱, 국소마취 (이수영).pdf` (**p.18 `창상 치유 조건`**)\n• 강의록 **p.18**에 제시된 창상 치유 조건 7가지: ① **습윤환경**, ② **감염 없도록 무균 조작**, ③ **괴사조직·이물질 제거**, ④ **`따뜻한 환경`**, ⑤ **혈액 공급**, ⑥ **고정(편안함)**, ⑦ **전신 상태 양호**.\n• 따라서 창상을 **저온으로 유지(3번)**하는 것은 혈관 수축·혈류 저하를 유발해 치유를 방해하므로 옳지 않습니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -14354,7 +14354,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 4번 3도 화상 (2021-70, 2024-20 유사 기출)\n• 진피 전층을 넘어 **피하지방층(subcutaneous fat layer)**까지 손상된 화상은 **3도 화상(전층 화상, Full-thickness burn)**입니다.\n• 피부 표면이 가죽 같거나 회백색/창백하며, 압력을 가해도 창백해지지 않고(blanching 없음), 신경 말단 파괴로 인해 가벼운 촉각에는 통증이 없고 깊은 압력을 가할 때만 둔한 감각을 느끼는 것이 특징입니다(4도는 근육·뼈까지 침범).",
+    "explanation": "[강의록 반영] 정답: 4번 3도 화상 (2021-71, 2024-20 유사 기출)\n• 근거 강의록: `21. 외과 관련 술기 - 봉합술, 상처치료, 화상드레싱, 국소마취 (이수영).pdf` (**p.6 `화상의 분류 (깊이)`**)\n• 강의록 **p.6 표**: 1도(표피·홍조·건조·통증+) / 표재성 2도(표재 진피·수포·습윤·통증+) / 심재성 2도(심부 진피·습윤·압력 감각) / **3도(진피층 전체 침범·흰색/갈색 가피·건조·가죽양상·강한 압력 감각)** / 4도(피부 전층과 피하조직·근육·뼈 침범).\n• 문제에서 광택/회색빛·압박 시 창백해지지 않음·**압력에만 감각**을 보이며 `Subcutaneous fat layer`까지 손상되었다고 제시되어 있고, 동일 기출(`2021-71`, `2024-20`)에서도 일관되게 **3도 화상(4번)**이 정답으로 출제되었습니다.\n• *(참고: 강의록 p.6 요약표에는 3도='진피층 전체', 4도='피하조직·근육·뼈까지'로 구분되어 있으므로 기출 기준과 함께 숙지하세요.)*",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -14396,12 +14396,12 @@ window.ICM_QUESTIONS = [
       }
     ],
     "answers": [
-      1
+      2
     ],
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 2번 0.75 vial\n• 에피네프린이 포함되지 않은 단순(plain) 리도카인의 안전 최대 용량은 **4.5 mg/kg (성인 1회 최대 상한 300 mg)**입니다(에피네프린 혼합 시 7 mg/kg, 최대 500 mg).\n• 80 kg 성인의 경우 `80 × 4.5 = 360 mg`이지만 최대 상한치 **300 mg**을 넘지 않아야 하므로, 1 vial(400 mg) 기준 `300 / 400 = 0.75 vial`(= 15 mL)이 최대 안전 용량입니다.",
+    "explanation": "[강의록 반영] 정답: 3번 1 vial\n• 근거 강의록: `21. 외과 관련 술기 - 봉합술, 상처치료, 화상드레싱, 국소마취 (이수영).pdf` (**p.27**)\n• 강의록 **p.27 원문**:\n  - `2% Lidocaine 1vial = 400mg/20ml`\n  - **`lidocaine ; maximum dose 5mg/kg`** *(별도 300mg 상한 언급 없음)*\n  - `60kg patient, maximum amount?` (슬라이드 예시: `60 × 5 = 300 mg = 0.75 vial`)\n• 본 문항은 슬라이드 예시의 체중만 **80 kg**로 변형해 출제한 것이므로, 강의록 기준 **`80 kg × 5 mg/kg = 400 mg = 1 vial(3번)`**이 정답입니다.\n• *(참고: 이전 `[AI 추정]`에서는 교과서의 성인 단순 리도카인 300 mg 상한을 적용해 `0.75 vial(2번)`로 추정했으나, 이수영 교수님 강의록 p.27 명시 기준에 따라 **3번(1 vial)**으로 정정했습니다.)*",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -14448,7 +14448,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 5번 Cutting needle\n• 각 이미지 확인 결과:\n  - 1번: 짧은 몸체와 끝이 가늘며 가로 홈이 있는 **Adson forceps** (맞음)\n  - 2번: 끝에 갈고리 모양 이빨(tooth)이 맞물리는 **Rat tooth forceps** (맞음)\n  - 3번: 이빨 없이 평평한 톱니 홈이 있는 **Smooth(dressing) forceps** (맞음)\n  - 4번: 바늘을 물고 잠그는 **Needle holder** (맞음)\n  - 5번: 도식의 `Point` 옆 단면이 **원형(○)**으로 그려져 있으므로 이는 **Round (taper-point) needle**입니다. Cutting needle은 단면이 삼각형(△/▽)으로 그려집니다.",
+    "explanation": "[강의록 반영] 정답: 5번 Cutting needle\n• 근거 강의록: `21. 외과 관련 술기 - 봉합술, 상처치료, 화상드레싱, 국소마취 (이수영).pdf` (**p.32, p.33, p.35, p.39, p.40, p.41**)\n• 강의록 이미지 대조 결과:\n  - 1번 (`image5.png`): **Adson forceps** — p.32 원문과 동일 (맞음)\n  - 2번 (`image4.png`): **Rat tooth forceps** — p.33 원문과 동일 (맞음)\n  - 3번 (`image16.png`): **Smooth forceps** — 이빨 없이 평평한 홈 (맞음)\n  - 4번 (`image11.png`): **Needle holder** — p.35 원문 파지 사진과 동일 (맞음)\n  - **5번 (`image10.png`, 정답)**: `Point` 옆 단면이 **빈 원(`○`)**이고 끝이 뭉툭한 **`Blunt needle`(p.41: Round and smooth end, for friable tissue)** 원문 이미지와 100% 일치합니다.\n• *(참고: `Tapered needle`(p.39)은 원 안에 점(`⊙`), `Cutting needle`(p.40)은 삼각형 단면(`△/▽`)으로 그려집니다. 이전 AI 해설에서 `Round/taper`로 잘못 적었던 내용을 `Blunt needle`로 정정했습니다.)*",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -15331,7 +15331,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 3번 반창고 (2023-78 동일 기출)\n• 도뇨관 세트(Foley catheterization set) 내부에는 멸균 도뇨관, 소변주머니, 곡반, 윤활젤리, 드레싱집게, 지혈집게, 구멍포, 거즈, 소독솜, 주사기, 증류수 등이 포함되지만, 도뇨관 고정용 **반창고**는 멸균 세트 안에 포함되어 있지 않아 별도로 준비합니다.",
+    "explanation": "[강의록 반영] 정답: 3번 반창고 (2023-78 동일 기출)\n• 근거 강의록: `19. 신장 및 비뇨기계 질환의 접근과 실습 - 도뇨관 삽입술 (김종원).pdf` (**p.15 `Pre-procedure`**)\n• 강의록 **p.15 도뇨관 세트 구성 11종 원문**: `도뇨관, 소변주머니, 곡반, 윤활젤리, 드레싱집게, 지혈집게, 구멍포, 거즈, 소독솜, 주사기, 증류수`.\n• 따라서 보기 1(주사기)·2(증류수)·4(지혈집게)·5(윤활젤리)는 모두 세트 안에 포함되어 있으며, 고정용 **반창고(3번)**만 별도로 준비해야 합니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -15380,7 +15380,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 3번 (구부요도 부위) (2023-79 동일 기출)\n• 남성 도뇨관 삽입 시 처음에는 음경을 복벽 쪽(약 60~90도 위쪽)으로 당겨 음경부 요도(②)의 굴곡을 펴서 진입한 뒤, **구부요도(③, bulbous/membranous urethra 영역의 곡선 부위)**에서 저항이 느껴지면 음경을 아래쪽(약 30도)으로 내려주어 요도가 자연스럽게 진입되도록 합니다.\n• 그림 번호: ① 외요도구, ② 해면체요도(음경요도), ③ 구부요도(만곡부), ④ 전립선요도, ⑤ 방광경부.",
+    "explanation": "[강의록 반영] 정답: 3번 (구부요도 부위) (2023-79 동일 기출)\n• 근거 강의록: `19. 신장 및 비뇨기계 질환의 접근과 실습 - 도뇨관 삽입술 (김종원).pdf` (**p.19 `Additional Attempt`**, **p.20 `Figure 1`**)\n• 강의록 **p.19**: 남성 도뇨관 삽입 시 음경을 **`30~60°` 각도**로 들어 올려 길게 펴서 진입합니다.\n• 강의록 **p.20 (`Figure 1: Urethral angulation, false passage production`)**: **`90% of false passages are done here`** — 구부요도와 전립선요도 사이 굴곡부(③, 정상 약 `30°`, 전립선비대증 시 최대 `60°`)에서 저항·손상이 가장 잘 발생하므로, 이 지점을 통과할 때 음경을 아래쪽(약 `30°`)으로 내려 각도를 완화해 진입합니다.\n• 그림 번호: ① 외요도구, ② 해면체요도(음경요도), **③ 구부요도(만곡부)**, ④ 전립선요도, ⑤ 방광경부.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -15807,7 +15807,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 4번 삼출성 중이염 (2023-53 동일 기출)\n• 감기 후 발열·귀 통증이나 귓물 없이 청력 저하(TV를 가까이 보거나 부를 때 잘 못 들음)를 보이며, 이경검사(`image1.png`)에서 고막 안쪽 중이강 내에 호박색(amber) 삼출액과 공기방울(air-fluid level/bubbles)이 비쳐 보이는 소견은 전형적인 **삼출성 중이염(Otitis media with effusion, OME)**입니다.",
+    "explanation": "[강의록 반영] 정답: 4번 삼출성 중이염 (2022-57, 2023-53 동일·유사 기출)\n• 근거 강의록: `14. 이비인후과 질환의 접근과 실습 - 이경검사, 목부위 진찰 (김현지).pdf` (**p.13 `Otitis Media with Effusion`**, p.14 `Ventilation Tube Insertion`)\n• 강의록 **p.13 좌측 이경 사진**이 문제 이미지(`image1.png`)와 **완전히 동일**합니다.\n• 감기 후 발열·통증·귓물 없이 청력 저하(TV 가까이 시청, 호명 시 잘 못 들음)를 보이며, 고막 안쪽 중이강 내 호박색(amber) 삼출액과 공기방울이 관찰되는 전형적인 **삼출성 중이염(`OME`, 4번)**입니다(3개월 이상 지속·양측 먹먹함 시 환기관 삽입술 고려, p.14 / `2021-26` 연계).",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -15856,7 +15856,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 3번 수술적 치료가 필요한 상태이다. (2021-25, 2023-52 동일 기출)\n• 수년 전부터 간헐적 이루(귓물)와 난청이 있고 통증이나 어지럼이 없으며, 이경검사(`image14.png`)상 고막 중심부에 큰 천공(large central perforation)과 중이 점막이 노출된 소견은 **만성 화농성 중이염(Chronic otitis media)**입니다.\n• 만성 중이염은 약물 치료로 이루를 조절한 뒤 고막 성형술(tympanoplasty) 등 **수술적 치료**가 필요하며, 주로 **전음성 난청**을 보입니다.",
+    "explanation": "[강의록 반영] 정답: 3번 수술적 치료가 필요한 상태이다. (2021-25, 2022-56, 2023-52 동일 기출)\n• 근거 강의록: `14. 이비인후과 질환의 접근과 실습 - 이경검사, 목부위 진찰 (김현지).pdf` (**p.15 `Chronic Otitis Media`**, p.16–21 감별)\n• 강의록 **p.15 이경 사진**이 문제 이미지(`image14.png`)와 **완전히 동일**합니다.\n• 수년간의 간헐적 이루(귓물)·난청이 있으나 통증/어지럼은 없고, 고막 중심부의 큰 천공과 노출된 중이 점막이 보이는 **만성 화농성 중이염(Chronic otitis media)**입니다.\n• 만성 중이염은 주로 **전음성 난청**을 보이며, 고막 성형술 등 **수술적 치료가 필요(3번)**합니다(감별: p.16 외상성 천공, p.17 유착성 중이염, p.19–20 진주종, p.21 고막경화증).",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [

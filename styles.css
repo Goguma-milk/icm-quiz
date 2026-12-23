@@ -1411,6 +1411,40 @@ body {
   color: var(--text-muted);
 }
 
+.matrix-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.matrix-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.matrix-legend-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  border: 1px solid var(--border);
+  display: inline-block;
+}
+
+.matrix-legend-dot.is-complete {
+  background: var(--success-bg);
+  border-color: var(--success-border);
+}
+
+.matrix-legend-dot.is-complete-warn {
+  background: var(--warn-bg);
+  border-color: var(--warn-border);
+}
+
 .matrix-scroll {
   overflow-x: auto;
 }
@@ -1536,6 +1570,40 @@ body {
   background: var(--primary-soft);
   border-color: var(--primary);
   color: var(--primary);
+}
+
+.matrix-cell-btn.is-complete,
+.matrix-total-btn.is-complete {
+  background: var(--success-bg);
+  border-color: var(--success-border);
+  color: var(--success);
+}
+
+.matrix-cell-btn.is-complete:hover,
+.matrix-total-btn.is-complete:hover:not(:disabled) {
+  filter: brightness(0.96);
+  border-color: var(--success);
+  color: var(--success);
+}
+
+.matrix-cell-btn.is-complete-warn,
+.matrix-total-btn.is-complete-warn {
+  background: var(--warn-bg);
+  border-color: var(--warn-border);
+  color: var(--warn);
+}
+
+.matrix-cell-btn.is-complete-warn:hover,
+.matrix-total-btn.is-complete-warn:hover:not(:disabled) {
+  filter: brightness(0.96);
+  border-color: var(--warn);
+  color: var(--warn);
+}
+
+.matrix-cell-btn.is-complete .matrix-exprof,
+.matrix-cell-btn.is-complete-warn .matrix-exprof {
+  color: inherit;
+  opacity: 0.9;
 }
 
 .matrix-cell-cnt {

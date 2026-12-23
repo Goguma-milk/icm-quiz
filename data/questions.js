@@ -12419,7 +12419,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 2번\n• 보기 1: Spasticity(경직)는 상위운동신경(UMN) 징후입니다.\n• 보기 2: 바빈스키 징후(Babinski sign) 양성은 추체로(corticospinal tract) 등 상위운동신경(UMN) 손상을 시사하는 소견으로 옳습니다.\n• 보기 3: 온도·통각 감각은 척수시상로(spinothalamic tract)가 담당하며, dorsal column-medial lemniscus pathway는 진동·위치 감각을 담당합니다.\n• 보기 4: 중력을 이겨 다리를 들 수 있으나 약한 저항에 버티지 못하는 상태는 MRC Grade 4(또는 중력만 이기는 경우 Grade 3)에 해당하며, Grade 2는 중력을 배제한 상태에서 관절 운동이 가능한 수준입니다.\n• 보기 5: 눈을 뜬 상태에서도 균형을 잡지 못하고 쓰러지는 것은 소뇌(cerebellar) 병변을 시사하며, Romberg sign 양성은 눈을 떴을 때는 버티다가 눈을 감았을 때 균형을 잃는 고유수용감각 이상을 의미합니다.",
+    "explanation": "[강의록 반영] 정답: 2번\n• 근거 강의록: `24. 사지말초신경과 척추 진찰 (권순욱).pdf` (**p.11, p.15, p.18–19, p.22, p.32**)\n• 보기 1 (틀림, p.11·p.32 `UMN vs LMN`): `Spasticity`(경직, clasp-knife)는 **상위운동신경(`UMN`, pyramidal tract)** 징후입니다.\n• **보기 2 (맞음, p.32)**: `Babinski sign` 양성은 **상위운동신경(`UMN`)** 병변을 시사합니다.\n• 보기 3 (틀림, p.18–19 `Sensory Examination`): 온도·통각 감각은 **`Spinothalamic tract`(anterolateral system)**가 담당합니다(`dorsal column-medial lemniscus`는 진동·위치·가벼운 촉각).\n• 보기 4 (틀림, p.15 `MRC`): 중력에 대항해 들 수 있는 상태는 `Grade 3`, 약한 저항이라도 이기는 상태는 `Grade 4`이며, **`Grade 2`**는 중력을 배제한 상태에서 관절 운동이 가능한 수준입니다.\n• 보기 5 (틀림, p.22 `Romberg sign`): 눈을 뜬 상태에서도 흔들리는 것은 **소뇌 병변(`cerebellar ataxia`)**이며, **눈을 감을 때만** 균형을 잃는 것이 `positive Romberg's` (**`proprioceptive deficit`**)입니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -12466,7 +12466,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 1번\n• 보기 1 (맞음): Thumb extension(EPL, 요골신경) 및 finger flexion(FDP/FDS, 정중/척골신경)의 주된 분절은 C8입니다.\n• 보기 2: 엄지발가락 신전(Great toe extension, EHL)은 L5 분절입니다.\n• 보기 3: 이두근 심부건반사(Biceps DTR)는 C5-C6 분절입니다 (C7은 Triceps DTR).\n• 보기 4: 배꼽(Umbilicus)의 피부절은 T10입니다 (T4는 유두).\n• 보기 5: 발의 내측(medial side of foot) 감각은 L4(또는 L5)이며, S1은 발의 외측(lateral aspect of foot)을 담당합니다.",
+    "explanation": "[강의록 반영] 정답: 1번\n• 근거 강의록: `24. 사지말초신경과 척추 진찰 (권순욱).pdf` (**p.16 `Myotome`, p.21 `Dermatome`, p.29 `Deep tendon reflex`**)\n• **보기 1 (맞음, p.16 `Myotome` 표 원문)**: **`C8` — `Thumb extension and finger flexion`**.\n• 보기 2 (틀림, p.16): `Great toe extension`은 **`L5`** 분절입니다(`L3`는 `Knee extension`).\n• 보기 3 (틀림, p.29 `DTR` 표): `Biceps` DTR은 **`C5`** (`C7`은 `Triceps`).\n• 보기 4 (틀림, p.21 `Dermatome`): 배꼽(umbilicus) 피부절은 **`T10`**입니다.\n• 보기 5 (틀림, p.21 `Dermatome`): 발의 내측은 **`L4`**, **`S1`**은 발의 외측을 담당합니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -12513,7 +12513,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 2번\n• 보기 1: 근섬유다발수축(Fasciculation)은 하위운동신경(LMN, 앞뿔세포/말초신경) 질환에서 특징적으로 관찰됩니다.\n• 보기 2 (맞음): 진동 감각과 고유수용감각은 굵은 유수신경섬유(large fiber)를 통해 전달되므로, 진동 감각 저하는 large fiber neuropathy를 시사합니다.\n• 보기 3: 심부건반사 검사 시 환자는 검사 부위의 힘을 완전히 빼고 이완한 상태여야 합니다(긴장 시 반사 억제; 필요하면 Jendrassik maneuver 활용).\n• 보기 4: 하나의 근육은 대개 여러 척수 분절(cord segment)의 지배를 받습니다.\n• 보기 5: Lead-pipe rigidity(납관 경직)는 추체외로(extrapyramidal, 기저핵/파킨슨병 등) 손상에서 나타나며, 추체로(pyramidal tract) 손상에서는 spasticity(접칼 경직)가 나타납니다.",
+    "explanation": "[강의록 반영] 정답: 2번\n• 근거 강의록: `24. 사지말초신경과 척추 진찰 (권순욱).pdf` (**p.7, p.11, p.18, p.25, p.27, p.31–32**)\n• 보기 1 (틀림, p.7·p.31–32): **`Fasciculation`**은 **`ALS` / `LMN` / `Neuropathy`**에서 관찰되며 `Myopathy`에서는 `None`입니다.\n• **보기 2 (맞음, p.18)**: 진동 감각(Pacini's corpuscle, `dorsal column`)은 굵은 신경섬유를 통해 전달되므로 진동 감각 이상은 **`Large fiber neuropathy`**를 시사합니다.\n• 보기 3 (틀림, p.25·p.27): 심부건반사(DTR) 검사 시 환자는 검사 부위를 **완전히 이완**해야 합니다(잘 안 나오면 `Jendrassik maneuver` 활용).\n• 보기 4 (틀림): 하나의 근육은 대개 여러 척수 분절(`cord segment`)의 지배를 받습니다.\n• 보기 5 (틀림, p.11 `Muscle tone`): **`Lead-pipe rigidity`**는 **추체외로(`extrapyramidal tract`, 예: 파킨슨병)** 병변 소견이며, `pyramidal tract` 손상에서는 **`Spasticity`**가 나타납니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13455,7 +13455,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 4번\n• 성인 기본소생술(BLS, 병원 밖 목격 심정지) 표준 순서:\n  1) 현장 안전 확인 → **반응(의식) 확인**\n  2) **119 신고 및 자동제세동기(AED) 요청**\n  3) **호흡 및 맥박 확인** (10초 이내 동시 확인)\n  4) **심폐소생술(가슴압박 30:2) 시작**\n  5) **자동제세동기 도착 시 즉시 사용**",
+    "explanation": "[강의록 반영] 정답: 4번\n• 근거 강의록: `23. 성인 기본 소생술 (강수).pdf` (**p.2 `성인 병원밖 심폐소생술 순서`**)\n• 강의록 **p.2 원문 순서**(대한심폐소생협회 『기본소생술』 제3판):\n  1) 현장 안전 확인 → **2) 반응 확인**(두드려 깨워보기)\n  3) **구조요청, 119 신고, 제세동기(AED) 요청**\n  4) **맥박과 호흡 확인** (10초 이내)\n  5) **심폐소생술 30:2 반복**\n  6) **제세동기 사용, 심장리듬 분석** → 7) 2분간 심폐소생술",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13498,7 +13498,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 2번 심정지 방송 요청, 전문소생술 팀 및 자동제세동기 요청\n• 병원 내(In-hospital)에서 의식 및 반응이 없는 환자를 발견했을 때 **가장 먼저** 해야 할 행동은 즉시 도움을 요청하는 것(원내 심정지 방송, 전문소생술 팀 및 제세동기 요청)입니다(그 다음 호흡·맥박 확인 후 즉시 가슴압박 시작).",
+    "explanation": "[강의록 반영] 정답: 2번 심정지 방송 요청, 전문소생술 팀 및 자동제세동기 요청\n• 근거 강의록: `23. 성인 기본 소생술 (강수).pdf` (**p.3 `심정지 인식과 구조요청`, p.14 `평가①`**)\n• 강의록 **p.3 (`병원 안에서`)**: 원내에서 의식 및 반응이 없는 성인을 발견하면 가장 먼저 **\"원내 심정지 호출체계로 전문소생팀과 제세동기를 요청\"**해야 합니다(그 다음 호흡·맥박 5~10초 동시 확인 → 심폐소생술 시작, p.14).",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13545,7 +13545,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 3번 최소 5cm의 깊이로 압박한다.\n• AHA 성인 심폐소생술 고품질 가슴압박 기준:\n  - 위치: **가슴뼈(복장뼈) 아래쪽 1/2 부위** (보기 1 오답)\n  - 가슴압박:인공호흡 비율 = **30:2** (보기 2의 15:2는 2인 소아 심폐소생술 비율)\n  - 깊이: **최소 5cm 이상 (최대 6cm 이하)** (보기 3 정답)\n  - 속도: **분당 100~120회** (보기 4의 130회 이상은 너무 빠름)\n  - 맥박 확인: **10초 이내** (10초 이상 지연 금지, 보기 5 오답)",
+    "explanation": "[강의록 반영] 정답: 3번 최소 5cm의 깊이로 압박한다.\n• 근거 강의록: `23. 성인 기본 소생술 (강수).pdf` (**p.4–8, p.14–15 `고품질 가슴압박`**)\n• 보기 1 (틀림, p.7·15): 압박 위치는 **가슴뼈(흉골)의 아래쪽 절반**입니다.\n• 보기 2 (틀림, p.8): 성인 가슴압박:인공호흡 비율은 **`30:2`**입니다(`15:2`는 2인 소아 심폐소생술).\n• **보기 3 (맞음, p.7·15)**: 압박 깊이는 **`최소 5 cm, 6 cm를 넘지 않게`** 시행합니다.\n• 보기 4 (틀림, p.6·15): 압박 속도는 **분당 `100~120회`**입니다.\n• 보기 5 (틀림, p.4·14): 맥박 확인은 **`5초 이상 10초 이내`**에 호흡과 동시에 마쳐야 합니다.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -13587,12 +13587,12 @@ window.ICM_QUESTIONS = [
       }
     ],
     "answers": [
-      2
+      4
     ],
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 3번 (2023-35 동일 기출)\n• 자동제세동기(AED) 올바른 사용 순서:\n  **전원 켜기 → 패드 부착(우측 쇄골 아래, 좌측 유두 바깥쪽 아래) → 심장리듬 분석(모두 물러나기) → (필요 시) 제세동 시행 → 즉시 가슴압박 재개**",
+    "explanation": "[강의록 반영] 정답: 5번 (2023-35 유사 기출 — 보기 순서 변경 주의)\n• 근거 강의록: `23. 성인 기본 소생술 (강수).pdf` (**p.10–11, p.16 `평가③ 자동심장충격기와 가슴압박 재개`**)\n• 올바른 자동제세동기(AED) 사용 순서:\n  **`전원 켜기` → `패드 부착`(오른쪽 쇄골 아래 세로, 왼쪽 중간겨드랑선 아래 가로) → `심장리듬분석`(모두 떨어짐) → `제세동`(음성안내 따라 실시) → `즉시 가슴압박` 재개**\n• *(참고: 이전 `[AI 추정]` 해설 본문은 올바른 순서를 설명했으나 `2023-35`의 번호(3번)를 그대로 가져와 보기 순서가 바뀐 `2025-26`에서 오답이 지정되어 있었습니다. 실제 정답은 **5번**입니다.)*",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -15427,7 +15427,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 2번 초기 임산부 (2024-29 동일 기출)\n• 어려운 기도 관리(Difficult airway) 예측 인자: 큰 혀(macroglossia), 작은 아래턱(micrognathia) 및 작은 입, 굵고 짧은 목, 비만/수면무호흡증(OSA), 목 신전 제한, 3-3-2 rule 이상, Mallampati III~IV 등입니다.\n• 임신 말기(후기)에는 부종과 체중 증가 등으로 기도 관리가 어려워질 수 있으나, **초기 임산부**는 해부학적으로 어려운 기도의 대표적 예측 인자에 해당하지 않습니다.",
+    "explanation": "[강의록 반영] 정답: 2번 초기 임산부 (2024-29 동일 기출)\n• 근거 강의록: `26. 성인 기관내 삽관, 기관내 흡인 (김현주).pdf` (**p.2–3 `2. 기도 평가`**, p.11)\n• 어려운 기도 예측 인자(p.2–3): **짧고 굵은 목**, **후퇴한 턱(`retrognathia`) 및 작은 입(`입 벌리기 <3cm`)**, **큰 혀**, `Mallampati 3–4`, 목 운동 제한(`sternomental <12.5cm`), `thyromental <6cm`, `upper lip bite class 3`(및 비만·수면무호흡증).\n• **초기 임산부(2번)**는 해부학적 어려운 기도 예측 인자에 해당하지 않습니다(참고: p.11에서 임신은 흡인 위험으로 LMA 금기로만 언급).",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -15474,7 +15474,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 5번 (2022-41 유사 기출)\n• 보기 5 (맞음): 안면마스크 양압환기 시 E-C clamp법으로 엄지와 검지로 마스크를 안면에 밀착시키고 중지·약지·소지로 하악골(턱뼈각)을 들어 올려(jaw thrust) 기도를 확보합니다.\n• 보기 1: 비인두 기도유지기(nasal airway)는 두개골 기저부 골절 환자에서 뇌내 삽입 위험이 있어 **금기**입니다.\n• 보기 2: 소아 및 후두덮개를 직접 들어 올리는 데에는 **직형날(Miller blade)**이 이용됩니다(매킨토시 곡형날은 vallecula에 거치).\n• 보기 3: 기관삽관 성공 여부의 가장 빠르고 객관적인 확인 지표는 **호기말 이산화탄소(ETCO2)**이며, SpO2 변화는 가장 늦게 나타납니다.\n• 보기 4: 안면마스크 양압환기 자체보다 기관내삽관 시 ETCO2를 통해 환기 적절성 및 기도 내 거치를 실시간 확인합니다.",
+    "explanation": "[강의록 반영] 정답: 5번 (2021-37, 2022-41, 2023-40 동일 기출)\n• 근거 강의록: `26. 성인 기관내 삽관, 기관내 흡인 (김현주).pdf` (**p.5, p.6, p.7, p.8**)\n• **보기 5 (맞음, p.5 `손 모양: 왼손`)**: `E-C clamp`법으로 엄지·검지는 마스크를 얼굴에 밀착시키고 중지·약지·소지로 아래턱뼈와 턱뼈각을 들어 올려(`jaw thrust`) 기도를 유지합니다.\n• 보기 1 (틀림, p.6): **코인두기도기(`nasal airway`)**는 **두개바닥 골절**, 응고장애, 코 감염/변형 시 **금기**입니다.\n• 보기 2 (틀림, p.7 `6-3. 후두경날`): 소아 및 후두덮개를 직접 들어 올리는 것은 **`Miller` 직선날**입니다(`Macintosh` 곡날은 `vallecula`에 거치하여 간접 거상).\n• 보기 3 (틀림, p.8 `6-5. 튜브 위치 확인`): 전산소화 시 식도에 삽관되어도 몇 분간 `SpO2`가 정상일 수 있으므로, **`ETCO2` 지속 검출**이 가장 신뢰할 수 있는 확인법입니다.\n• 보기 4 (틀림 — 참고 병기): 안면마스크 양압환기 시에는 누출·사강 때문에 정량적 분압 수치만으로 실시간 환기 적절성을 단정할 수 없어 기출 오답으로 처리됩니다*(단, 2026 강의록 p.5에도 마스크 환기 확인 시 가슴 상승·SpO₂와 함께 `ETCO2 파형 출현` 여부 확인이 언급되어 있습니다)*.",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -15521,7 +15521,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 4번\n• 각 심전도 리듬 판독 (맥박 없는 심정지 상태):\n  - 1번 (`image8.png`): 불규칙하고 빠른 잔물결 모양의 **심실세동(VF)** → **제세동 필요 (Shockable)**\n  - 2번 (`image18.png`): 진폭과 축이 변하는 **다형성 심실빈맥(Polymorphic VT / VF)** → **제세동 필요 (Shockable)**\n  - 3번 (`image3.png`): 빠르고 불규칙한 넓은 QRS 빈맥/VF → **제세동 필요 (Shockable)**\n  - **4번 (`image15.png`): 편평한 직선 모양의 무수축(Asystole)** → **제세동 금기 (Non-shockable; 가슴압박 + 에피네프린 투여)**\n  - 5번 (`image25.png`): 규칙적인 넓은 QRS 빈맥인 **단형성 심실빈맥(Monomorphic VT)** → **제세동 필요 (Shockable)**\n• 따라서 1·2·3·5번은 제세동을 시행하지만, **4번**만 제세동을 시행하지 않고 즉시 가슴압박과 에피네프린 투여를 진행합니다.",
+    "explanation": "[강의록 반영] 정답: 4번\n• 근거 강의록: `25. 성인 전문소생술, 전기 제세동법 (이제섭).pdf` (**p.6–10 `Monitor-guided CPR`**, **p.18–27 `심정지 리듬`**, **p.31–32 `형성평가 2/3`**)\n• 각 심전도 리듬 판독 (맥박 없는 심정지 상태):\n  - 1번 (`image8.png`): **심실세동(`VF`, p.23–26)** → **충격필요 리듬 (제세동)**\n  - 2번 (`image18.png`): **다형성 심실빈맥(`polymorphic VT`, p.22)** → **충격필요 리듬 (제세동)**\n  - 3번 (`image3.png`): **심실세동/무맥성 심실빈맥(`VF/pVT`)** → **충격필요 리듬 (제세동)**\n  - **4번 (`image15.png`, 정답)**: 평탄한 직선의 **무수축(`Asystole`, p.18)** → **충격불필요 리듬 (제세동 없이 즉시 2분 CPR + 가능한 빠른 에피네프린, p.10)**\n  - 5번 (`image25.png`): **단형성 심실빈맥(`monomorphic VT`, p.21·27)** → **충격필요 리듬 (제세동)**",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -15568,7 +15568,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 2번 제세동을 시행하였으니 즉시 흉부 압박을 시행한다.\n• ACLS 심정지 알고리즘상 심실세동(VF)/무맥성 심실빈맥(pVT)에 대해 **제세동(전기충격)을 시행한 직후에는 리듬이나 맥박을 확인하지 않고 즉시 2분간 흉부 압박(가슴압박)을 재개**해야 합니다(흉부 압박 중단 시간 최소화).",
+    "explanation": "[강의록 반영] 정답: 2번 제세동을 시행하였으니 즉시 흉부 압박을 시행한다.\n• 근거 강의록: `25. 성인 전문소생술, 전기 제세동법 (이제섭).pdf` (**p.6–9, p.15–16 `형성평가 1/3`, p.51 `수동 제세동의 방법` ⑥**)\n• **2025 한국심폐소생술 가이드라인(p.6–9, p.51)**: 제세동 방전 **직후에는 리듬이나 맥박을 확인하지 않고 즉시 2분간 흉부 압박과 인공호흡을 재개**해야 합니다(충격필요 리듬의 첫 충격 직후 2분 CPR 주기에 에피네프린 투여 시작, p.9·16).",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [
@@ -15617,7 +15617,7 @@ window.ICM_QUESTIONS = [
     "multiSelect": false,
     "noAnswer": false,
     "noAnswerReason": "",
-    "explanation": "[AI 추정] 정답: 5번 즉시 흉부 압박을 시행하며 제세동을 시행한다.\n• 무의식·무호흡·무맥박의 심정지 환자의 모니터 리듬(`image17.jpg`)에서 빠른 다형성 심실빈맥/심실세동(Polymorphic VT / VF)이 관찰됩니다.\n• 이는 **제세동 가능 리듬(Shockable rhythm)**이므로 흉부 압박을 유지하면서 충전 후 즉시 **비동기화 제세동(Defibrillation)**을 시행해야 합니다(아데노신/동기화 율동전환은 맥박이 있는 빈맥에 사용).",
+    "explanation": "[강의록 반영] 정답: 5번 즉시 흉부 압박을 시행하며 제세동을 시행한다.\n• 근거 강의록: `25. 성인 전문소생술, 전기 제세동법 (이제섭).pdf` (**p.6·12, p.22 `다형심실빈맥`, p.33–39 `형성평가 3/3`**)\n• 무의식·무호흡·무맥박 심정지 환자의 심전도(`image17.jpg`)는 **다형성 심실빈맥(`polymorphic VT`, p.22)** 또는 심실세동으로 **충격필요 리듬**입니다.\n• 강의록 **p.33·37·39**: 제세동이 필요한 리듬 및 `polymorphic VT`에서는 **동기화(`synchronization`)를 켜지 않고 비동기화 제세동**을 시행하며, 흉부 압박을 유지하며 준비 즉시 **제세동(5번)**을 시행합니다(아미오다론은 3번째 제세동 이후 투여, p.6·12; 아데노신/동기화 율동전환은 맥박 있는 빈맥 대상).",
     "explanationImages": [],
     "isAiGenerated": true,
     "tags": [

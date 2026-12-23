@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "v1.14";
+  const APP_VERSION = "v1.15";
   const BASE_QUESTIONS = window.ICM_QUESTIONS || [];
   const TOPICS = window.ICM_TOPICS || [];
   const CLUSTERS = window.ICM_CLUSTERS || [];
@@ -629,7 +629,24 @@
     wrap.classList.remove("hidden");
 
     const yearTotals = { 2021: 0, 2022: 0, 2023: 0, 2024: 0, 2025: 0 };
+    const yearItems = { 2021: [], 2022: [], 2023: [], 2024: [], 2025: [] };
+    const allDisplayedItems = [];
     let grandTotal = 0;
+
+    function getMatrixCellStatus(qsList) {
+      if (!qsList.length) return { cls: "", done: 0, wrong: 0 };
+      let done = 0;
+      let wrong = 0;
+      for (const q of qsList) {
+        const p = getProg(q.id);
+        if (q.noAnswer ? p.revealed : p.attempts > 0) done++;
+        if (isInWrongNote(q.id)) wrong++;
+      }
+      if (done === qsList.length) {
+        return { cls: wrong > 0 ? "is-complete-warn" : "is-complete", done, wrong };
+      }
+      return { cls: "", done, wrong };
+    }
 
     const bodyRows = rows
       .map((t) => {
@@ -645,15 +662,24 @@
             if (cnt === 0) {
               return `<td><span class="matrix-zero">-</span></td>`;
             }
+            yearItems[yr].push(...sub);
+            allDisplayedItems.push(...sub);
+            const st = getMatrixCellStatus(sub);
             const exProfs = Array.from(
               new Set(sub.map((q) => q.examProfessor).filter((ep) => ep && ep !== t.professor))
             );
             const exHtml = exProfs.length
               ? `<span class="matrix-exprof" title="당시 출제 교수님">${escapeHtml(exProfs.join("/"))}</span>`
               : "";
-            return `<td><button type="button" class="matrix-cell-btn" data-matrix-topic="${t.id}" data-matrix-year="${yr}" title="${escapeHtml(t.title)} (${yr}년 ${cnt}문항 풀기)"><span class="matrix-cell-cnt">${cnt}</span>${exHtml}</button></td>`;
+            const titleMeta = `${yr}년 ${cnt}문항 · 풀이 ${st.done}/${cnt}${st.wrong ? ` · 오답/찍맞 ${st.wrong}` : ""}`;
+            return `<td><button type="button" class="matrix-cell-btn ${st.cls}" data-matrix-topic="${t.id}" data-matrix-year="${yr}" title="${escapeHtml(t.title)} (${titleMeta})"><span class="matrix-cell-cnt">${cnt}</span>${exHtml}</button></td>`;
           })
           .join("");
+
+        const rowSt = getMatrixCellStatus(items);
+        const rowTitle = rowTotal > 0
+          ? `${t.title} 전체 (풀이 ${rowSt.done}/${rowTotal}${rowSt.wrong ? ` · 오답/찍맞 ${rowSt.wrong}` : ""})`
+          : "";
 
         return `
           <tr>
@@ -665,7 +691,7 @@
               </button>
             </td>
             ${cells}
-            <td><button type="button" class="matrix-total-btn" data-matrix-topic="${t.id}" ${rowTotal === 0 ? "disabled" : ""}>${rowTotal}</button></td>
+            <td><button type="button" class="matrix-total-btn ${rowSt.cls}" data-matrix-topic="${t.id}" title="${escapeHtml(rowTitle)}" ${rowTotal === 0 ? "disabled" : ""}>${rowTotal}</button></td>
           </tr>
         `;
       })
@@ -679,16 +705,28 @@
       .join("");
 
     const footerCells = years
-      .map(
-        (yr) =>
-          `<td><button type="button" class="matrix-total-btn" data-matrix-year="${yr}" ${yearTotals[yr] === 0 ? "disabled" : ""}>${yearTotals[yr]}</button></td>`
-      )
+      .map((yr) => {
+        const yrSt = getMatrixCellStatus(yearItems[yr]);
+        const yrTitle = yearTotals[yr] > 0
+          ? `${yr}년 합계 (풀이 ${yrSt.done}/${yearTotals[yr]}${yrSt.wrong ? ` · 오답/찍맞 ${yrSt.wrong}` : ""})`
+          : "";
+        return `<td><button type="button" class="matrix-total-btn ${yrSt.cls}" data-matrix-year="${yr}" title="${escapeHtml(yrTitle)}" ${yearTotals[yr] === 0 ? "disabled" : ""}>${yearTotals[yr]}</button></td>`;
+      })
       .join("");
+
+    const grandSt = getMatrixCellStatus(allDisplayedItems);
+    const grandTitle = grandTotal > 0
+      ? `전체 합계 (풀이 ${grandSt.done}/${grandTotal}${grandSt.wrong ? ` · 오답/찍맞 ${grandSt.wrong}` : ""})`
+      : "";
 
     wrap.innerHTML = `
       <div class="matrix-header">
         <h3 class="matrix-title">연도별 · 강의별 출제 문항 수 매트릭스 (${rows.length}개 강의)</h3>
-        <span class="matrix-hint">숫자 셀이나 강의명을 누르면 해당 문항을 바로 풀 수 있습니다</span>
+        <div class="matrix-legend">
+          <span class="matrix-legend-item"><span class="matrix-legend-dot is-complete"></span>풀이 완료</span>
+          <span class="matrix-legend-item"><span class="matrix-legend-dot is-complete-warn"></span>완료 · 오답/찍맞 남음</span>
+          <span class="matrix-hint">셀·강의명 클릭 시 바로 풀기</span>
+        </div>
       </div>
       <div class="matrix-scroll">
         <table class="matrix-table">
@@ -706,7 +744,7 @@
               <td class="col-num">합계</td>
               <td class="col-topic">표시된 강의 전체 합계</td>
               ${footerCells}
-              <td><button type="button" class="matrix-total-btn" data-matrix-all="1">${grandTotal}</button></td>
+              <td><button type="button" class="matrix-total-btn ${grandSt.cls}" data-matrix-all="1" title="${escapeHtml(grandTitle)}">${grandTotal}</button></td>
             </tr>
           </tfoot>
         </table>

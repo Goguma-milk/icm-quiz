@@ -1,6 +1,6 @@
 # 임상의학입문 족보 퀴즈 (`icm-quiz`) 프로젝트 맥락 & 버전 히스토리
 
-> **현재 버전**: `v1.15` (최종 업데이트: 2026-12-23)
+> **현재 버전**: `v1.16` (최종 업데이트: 2026-12-29)
 > **대상 과목**: 인하대학교 의과대학 본과 2학년 2학기 *임상의학입문 (UMD2018)*
 > **문항 현황**: 2021–2025년 기출 **총 338문항** · 참조 이미지 **366개** · 유사 기출 클러스터 **84개** (총 **263문항** 포함, 2026 시간표 기준 31강, `7·8`강 통합 운영)
 
@@ -39,7 +39,10 @@
 |---|---|---|
 | `icm-quiz/index.html` | 앱 마크업 (상단 바, 홈 화면, 사이드바, 퀴즈 카드, 라이트박스/편집/백업/단축키 모달) | `$("id")`와 1:1 매칭 필수 |
 | `icm-quiz/styles.css` | 라이트/다크 테마, 홈 화면 블럭 그리드, 출제 현황 매트릭스, 퀴즈 카드 반응형 CSS | CSS 변수 기반 테마 |
-| `icm-quiz/app.js` | 상태 관리, 홈/퀴즈 화면 전환, 필터링, 채점, 클러스터 비교, 편집기, 히스토리(`popstate`), `APP_VERSION` | `window.ICM_TOPICS/QUESTIONS/CLUSTERS` 사용 |
+| `icm-quiz/app.js` | 상태 관리, 홈/퀴즈 화면 전환, 필터링, 채점, 클러스터 비교, 편집기, 히스토리(`popstate`), 오프라인 캐시 동기화, `APP_VERSION` | `window.ICM_TOPICS/QUESTIONS/CLUSTERS` 사용 |
+| `icm-quiz/manifest.json` | PWA 웹앱 매니페스트 (`display: standalone`, 상대 경로 `start_url`/`scope`) | 아이패드·태블릿 홈 화면 설치용 |
+| `icm-quiz/sw.js` | Service Worker (핵심 앱 파일 network-first, 이미지 cache-first 분리 캐시) | 버전 업데이트 시 `APP_VER` 함께 갱신 |
+| `icm-quiz/icons/` | PWA/iOS 앱 아이콘 (`icon-180.png`, `icon-192.png`, `icon-512.png`) | `apple-touch-icon`·홈 화면 아이콘 |
 | `icm-quiz/start_server.bat` | 로컬 Python HTTP 서버 실행 스크립트 | 포트 8765 |
 | `icm-quiz/data/topics.js` | 2026 시간표 기준 강의 목록 (`ICM_TOPICS`) | `build_dataset.py`가 생성 |
 | `icm-quiz/data/questions.js` | 전체 338문항 + 84클러스터 (`ICM_QUESTIONS`, `ICM_CLUSTERS`) | `build_dataset.py`가 생성 (직접 수동 편집 지양) |
@@ -210,6 +213,11 @@
 - **정답 오류 정정**: `2025-26` (성인 기본 소생술 강수 — AED 사용 순서): `2023-35` 번호가 잘못 복사되어 오답 `3번`이 지정되어 있던 것을 강의록 p.10–11·p.16 원문 순서와 일치하는 **`5번`**으로 정정.
 - **홈 화면 `출제 현황` 매트릭스 완료 셀 색상 표시 (`renderHomeMatrix`)**: 문항 풀이가 모두 끝난 셀 및 행·열 합계 셀에 색상 구분 적용(`is-complete` 초록 = 전체 풀이 완료·오답/찍맞 없음, `is-complete-warn` 주황 = 전체 풀이 완료·오답/찍맞 남음), 상단 범례 및 툴팁 풀이/오답 수 추가. 캐시 방지 쿼리스트링 `?v=1.15` 갱신.
 
+### `v1.16` — PWA 오프라인 모드 지원 (아이패드·태블릿 인터넷 없이 실행)
+- `manifest.json`, `sw.js`(Service Worker), 앱 아이콘 3종(`icons/icon-180/192/512.png`)을 추가해 iPadOS Safari 「홈 화면에 추가」 및 태블릿 오프라인 실행을 지원.
+- **이중 캐시 전략 (`sw.js`)**: 핵심 앱 파일(`icm-quiz-core-vX.Y`, network-first)과 문제·해설 이미지 366장(`icm-quiz-media-v1`, cache-first)을 분리해, 추후 코드·해설 업데이트 시에도 대용량 이미지를 다시 받지 않도록 설계.
+- 홈 화면 오프라인 상태 버튼(`#btnHomeOffline`) 및 `백업/복원` 모달 내 **오프라인 전체 저장(진행률 바)·캐시 비우기** UI 추가. 기존 `file://` 환경과 완전 호환. 캐시 방지 쿼리스트링 `?v=1.16` 갱신.
+
 ---
 
 ## 6. 향후 추가 작업 시 체크리스트
@@ -223,8 +231,9 @@
    - `extract_all.py`를 재실행해야 할 때는 기존 `icm-quiz/images/<year>/`의 잔여 파일 충돌 여부를 확인합니다.
 2. **UI 수정 시**:
    - `app.js`에서 `$("domId")`로 참조하는 모든 ID가 `index.html`에 존재하는지 `verify_dataset.py`가 자동 검증합니다.
-3. **버전 업데이트 시 (현재 `v1.15` → 다음 버전)**:
+3. **버전 업데이트 시 (현재 `v1.16` → 다음 버전)**:
    - `icm-quiz/app.js`의 `const APP_VERSION` 갱신
-   - `icm-quiz/index.html`의 `#appVersionBadge` 초기 텍스트 갱신
+   - `icm-quiz/sw.js`의 `const APP_VER` 및 `CORE_ASSETS` 쿼리스트링 갱신
+   - `icm-quiz/index.html`의 `#appVersionBadge` 초기 텍스트 및 `?v=` 쿼리스트링 갱신
    - `icm-quiz/PROJECT_HISTORY.md`의 현재 버전 및 `5. 버전별 작업 히스토리`에 새 버전 번호·변경 사항 추가
    - `python icm-quiz\scripts\verify_dataset.py` 실행 후 **`AUDIT PASSED 100%!`** 확인

@@ -1,7 +1,9 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "v1.15";
+  const APP_VERSION = "v1.16";
+  const CORE_CACHE_NAME = "icm-quiz-core-" + APP_VERSION;
+  const MEDIA_CACHE_NAME = "icm-quiz-media-v1";
   const BASE_QUESTIONS = window.ICM_QUESTIONS || [];
   const TOPICS = window.ICM_TOPICS || [];
   const CLUSTERS = window.ICM_CLUSTERS || [];
@@ -52,6 +54,7 @@
   let homeTab = "topics"; // "topics" | "professors" | "years"
   let homeSearch = "";
   let memoMobileExpanded = false;
+  let offlineSyncing = false;
 
   // Lightbox state
   let lbImages = []; // [{ src, caption }]
@@ -166,6 +169,203 @@
     rebuildFilteredList(true);
     showHomeView({ fromPopstate: true });
     replaceHistorySafe({ view: "home" }, "#home");
+    registerServiceWorker();
+    refreshOfflineStatus();
+  }
+
+  function isOfflineSupported() {
+    return (
+      "serviceWorker" in navigator &&
+      "caches" in window &&
+      (window.location.protocol === "https:" ||
+        window.location.hostname === "localhost" ||
+        window.location.hostname === "127.0.0.1")
+    );
+  }
+
+  function getCoreAssetUrls() {
+    return [
+      "./",
+      "./index.html",
+      `./styles.css?v=${APP_VERSION.slice(1)}`,
+      `./data/topics.js?v=${APP_VERSION.slice(1)}`,
+      `./data/questions.js?v=${APP_VERSION.slice(1)}`,
+      `./app.js?v=${APP_VERSION.slice(1)}`,
+      `./manifest.json?v=${APP_VERSION.slice(1)}`,
+      "./icons/icon-180.png",
+      "./icons/icon-192.png",
+      "./icons/icon-512.png",
+    ];
+  }
+
+  function collectAllImagePaths() {
+    const set = new Set();
+    for (const q of BASE_QUESTIONS) {
+      (q.questionImages || []).forEach((p) => { if (p) set.add(p); });
+      (q.explanationImages || []).forEach((p) => { if (p) set.add(p); });
+      (q.choices || []).forEach((c) => { if (c && c.image) set.add(c.image); });
+    }
+    return Array.from(set);
+  }
+
+  async function registerServiceWorker() {
+    if (!isOfflineSupported()) return;
+    try {
+      await navigator.serviceWorker.register("./sw.js");
+    } catch {
+      // Ignore registration failure gracefully (app still works online)
+    }
+  }
+
+  async function refreshOfflineStatus() {
+    const bar = $("homeOfflineBar");
+    const homeBtn = $("btnHomeOffline");
+    const statusEl = $("offlineStatusText");
+    const syncBtn = $("btnOfflineSync");
+    const clearBtn = $("btnOfflineClear");
+
+    if (!isOfflineSupported()) {
+      bar.classList.add("hidden");
+      statusEl.textContent = "HTTPS(GitHub Pages) 또는 로컬 서버 접속 시 지원";
+      statusEl.classList.remove("is-ready");
+      syncBtn.disabled = true;
+      clearBtn.disabled = true;
+      return;
+    }
+
+    bar.classList.remove("hidden");
+    const allImgs = collectAllImagePaths();
+    let cachedImgCnt = 0;
+    let hasCore = false;
+    try {
+      const coreCache = await caches.open(CORE_CACHE_NAME);
+      hasCore = Boolean(await coreCache.match("./index.html", { ignoreSearch: true }));
+      const mediaCache = await caches.open(MEDIA_CACHE_NAME);
+      const keys = await mediaCache.keys();
+      const keySet = new Set(keys.map((req) => new URL(req.url).pathname));
+      for (const rel of allImgs) {
+        const targetPath = new URL(rel, window.location.href).pathname;
+        if (keySet.has(targetPath)) cachedImgCnt++;
+      }
+    } catch {
+      // Fall back to uncached indicator
+    }
+
+    const total = allImgs.length;
+    const isReady = hasCore && total > 0 && cachedImgCnt === total;
+    const isOfflineNow = !navigator.onLine;
+
+    homeBtn.classList.toggle("is-ready", isReady && !isOfflineNow);
+    homeBtn.classList.toggle("is-offline", isOfflineNow);
+    if (isOfflineNow) {
+      homeBtn.textContent = isReady
+        ? "✈️ 오프라인 모드 실행 중 (전체 저장됨)"
+        : `✈️ 오프라인 모드 (${cachedImgCnt}/${total} 이미지)`;
+    } else if (isReady) {
+      homeBtn.textContent = "✓ 오프라인 사용 가능 (전체 저장됨)";
+    } else if (cachedImgCnt > 0) {
+      homeBtn.textContent = `📶 오프라인 저장 (${cachedImgCnt}/${total})`;
+    } else {
+      homeBtn.textContent = "📶 오프라인 저장하기 (약 34MB)";
+    }
+
+    statusEl.classList.toggle("is-ready", isReady);
+    if (isReady) {
+      statusEl.textContent = `준비 완료 · 이미지 ${cachedImgCnt}/${total}장 저장됨`;
+      syncBtn.textContent = "🔄 오프라인 캐시 다시 확인";
+    } else {
+      statusEl.textContent = `이미지 ${cachedImgCnt}/${total}장 저장됨`;
+      syncBtn.textContent = cachedImgCnt > 0 ? "📥 남은 파일 이어서 저장" : "📥 오프라인용 전체 저장 (약 34MB)";
+    }
+    syncBtn.disabled = offlineSyncing;
+    clearBtn.disabled = offlineSyncing || cachedImgCnt === 0;
+  }
+
+  async function syncAllOfflineAssets() {
+    if (!isOfflineSupported() || offlineSyncing) return;
+    offlineSyncing = true;
+    const statusEl = $("offlineStatusText");
+    const syncBtn = $("btnOfflineSync");
+    const clearBtn = $("btnOfflineClear");
+    const progWrap = $("offlineProgressWrap");
+    const progFill = $("offlineProgressFill");
+
+    syncBtn.disabled = true;
+    clearBtn.disabled = true;
+    progWrap.classList.remove("hidden");
+    progFill.style.width = "2%";
+    statusEl.classList.remove("is-ready");
+    statusEl.textContent = "앱 파일 저장 중...";
+
+    try {
+      const coreCache = await caches.open(CORE_CACHE_NAME);
+      for (const url of getCoreAssetUrls()) {
+        try {
+          const res = await fetch(url, { cache: "no-cache" });
+          if (res && res.ok) await coreCache.put(url, res);
+        } catch {
+          // Skip individual core failure if already cached
+        }
+      }
+
+      const mediaCache = await caches.open(MEDIA_CACHE_NAME);
+      const allImgs = collectAllImagePaths();
+      const existingKeys = await mediaCache.keys();
+      const existingPaths = new Set(existingKeys.map((req) => new URL(req.url).pathname));
+      const missing = allImgs.filter((rel) => !existingPaths.has(new URL(rel, window.location.href).pathname));
+
+      let done = allImgs.length - missing.length;
+      let failed = 0;
+      const total = allImgs.length;
+      const updateProgress = () => {
+        const pct = total > 0 ? Math.round((done / total) * 100) : 100;
+        progFill.style.width = `${pct}%`;
+        statusEl.textContent = `저장 중... ${done}/${total} (${pct}%)`;
+      };
+      updateProgress();
+
+      const BATCH = 6;
+      for (let i = 0; i < missing.length; i += BATCH) {
+        const slice = missing.slice(i, i + BATCH);
+        await Promise.all(
+          slice.map(async (rel) => {
+            try {
+              const res = await fetch(rel);
+              if (res && res.ok) {
+                await mediaCache.put(rel, res);
+                done++;
+              } else {
+                failed++;
+              }
+            } catch {
+              failed++;
+            }
+          })
+        );
+        updateProgress();
+      }
+
+      await refreshOfflineStatus();
+      if (failed > 0) {
+        statusEl.classList.remove("is-ready");
+        statusEl.textContent = `${failed}개 실패 — 다시 누르면 남은 파일만 이어서 저장합니다`;
+      }
+    } finally {
+      offlineSyncing = false;
+      progWrap.classList.add("hidden");
+      refreshOfflineStatus();
+    }
+  }
+
+  async function clearOfflineMediaCache() {
+    if (!isOfflineSupported() || offlineSyncing) return;
+    if (!confirm("기기에 저장된 오프라인 이미지 캐시를 비울까요? (풀이 기록·오답노트·메모는 유지됩니다)")) return;
+    try {
+      await caches.delete(MEDIA_CACHE_NAME);
+    } catch {
+      // ignore
+    }
+    await refreshOfflineStatus();
   }
 
   function snapshotFilters() {
@@ -1483,6 +1683,7 @@
       <div>편집된 문항: <strong>${editCnt}</strong></div>
     `;
     $("backupModal").classList.remove("hidden");
+    refreshOfflineStatus();
   }
 
   function exportJsonBackup() {
@@ -1851,6 +2052,11 @@
 
     // Backup & Shortcuts modals
     $("btnOpenBackup").addEventListener("click", openBackupModal);
+    $("btnHomeOffline").addEventListener("click", openBackupModal);
+    $("btnOfflineSync").addEventListener("click", syncAllOfflineAssets);
+    $("btnOfflineClear").addEventListener("click", clearOfflineMediaCache);
+    window.addEventListener("online", refreshOfflineStatus);
+    window.addEventListener("offline", refreshOfflineStatus);
     $("btnExportJson").addEventListener("click", exportJsonBackup);
     $("inputImportJson").addEventListener("change", (e) => {
       if (e.target.files && e.target.files[0]) {

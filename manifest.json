@@ -1,0 +1,25 @@
+{
+  "name": "임상의학입문 족보 마스터 (2021–2025)",
+  "short_name": "ICM 족보",
+  "description": "인하대학교 의과대학 임상의학입문 기출 퀴즈 (오프라인 지원)",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

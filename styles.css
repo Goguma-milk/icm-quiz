@@ -1377,6 +1377,37 @@ body {
 }
 .backup-actions { display: flex; gap: 10px; flex-wrap: wrap; }
 .file-btn { cursor: pointer; }
+.offline-box { display: flex; flex-direction: column; gap: 8px; }
+.offline-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.offline-status { font-size: 12px; font-weight: 700; color: var(--text-muted); }
+.offline-status.is-ready { color: var(--success); }
+.offline-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.offline-progress-track { height: 7px; }
+.offline-tip { margin: 0; font-size: 12px; line-height: 1.5; color: var(--text-muted); }
+
+.home-offline-bar { margin-top: 10px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.offline-pill-btn {
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text-muted);
+  cursor: pointer;
+}
+.offline-pill-btn:hover { border-color: var(--primary); color: var(--primary); }
+.offline-pill-btn.is-ready {
+  background: var(--success-bg);
+  border-color: var(--success-border);
+  color: var(--success);
+}
+.offline-pill-btn.is-offline {
+  background: var(--warn-bg);
+  border-color: var(--warn-border);
+  color: var(--warn);
+}
 .divider { border: none; border-top: 1px solid var(--border); width: 100%; margin: 4px 0; }
 .danger-zone { display: flex; flex-direction: column; gap: 10px; }
 .danger-btns { display: flex; gap: 8px; flex-wrap: wrap; }

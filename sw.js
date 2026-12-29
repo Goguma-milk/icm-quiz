@@ -1,15 +1,15 @@
-const APP_VER = "v1.17";
+const APP_VER = "v1.18";
 const CORE_CACHE = "icm-quiz-core-" + APP_VER;
 const MEDIA_CACHE = "icm-quiz-media-v1";
 
 const CORE_ASSETS = [
   "./",
   "./index.html",
-  "./styles.css?v=1.17",
-  "./data/topics.js?v=1.17",
-  "./data/questions.js?v=1.17",
-  "./app.js?v=1.17",
-  "./manifest.json?v=1.17",
+  "./styles.css?v=1.18",
+  "./data/topics.js?v=1.18",
+  "./data/questions.js?v=1.18",
+  "./app.js?v=1.18",
+  "./manifest.json?v=1.18",
   "./icons/icon-180.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png",

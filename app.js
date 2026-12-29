@@ -1,9 +1,30 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "v1.17";
+  const APP_VERSION = "v1.18";
   const CORE_CACHE_NAME = "icm-quiz-core-" + APP_VERSION;
   const MEDIA_CACHE_NAME = "icm-quiz-media-v1";
+  const PATCH_NOTES = [
+    { version: "v1.18", title: "홈 화면 패치노트 추가", desc: "홈 화면 버전 표시 옆에 '패치노트' 버튼을 추가해, 각 버전별 주요 변경 사항을 한눈에 볼 수 있게 했습니다." },
+    { version: "v1.17", title: "3·4주차 강의록 5개 반영 (누적 70/74)", desc: "안전수혈·동맥혈·K-MMSE-2·혈액배양·유방진찰 강의록으로 2025년 14문항 해설을 업그레이드하고, 2025-61 구판 K-MMSE 오기를 정정했습니다." },
+    { version: "v1.16", title: "태블릿·아이패드 오프라인 모드(PWA)", desc: "홈 화면에 추가 후 이미지 366장을 오프라인 저장해 인터넷 없이 풀 수 있으며, 업데이트 시 해설·코드만 가볍게 갱신됩니다." },
+    { version: "v1.15", title: "3주차 강의록 4개 반영 · 매트릭스 완료 색 표시", desc: "BLS·말초신경·ACLS·기관삽관 2025년 12문항 해설을 업그레이드(2025-26 정답 정정)하고, 출제 현황 완료 셀 색상 표시를 추가했습니다." },
+    { version: "v1.14", title: "2·3주차 강의록 6개 반영 (누적 44/74)", desc: "이비인후과·복부·항문직장·도뇨관·외과술기·순환기 2025년 14문항 해설을 업그레이드하고, 2025-43 정답과 2025-44 바늘 표기를 정정했습니다." },
+    { version: "v1.13", title: "유사 기출 클러스터 전수 개선 (84개)", desc: "이미지 유사도(dHash) 매칭과 전 강의 검수 규칙을 도입해 동일 사진·케이스 문항 263개를 연결하고, 2025-10·12 분류를 복구했습니다." },
+    { version: "v1.12", title: "'찍맞' 표시 및 오답노트 자동 연동", desc: "찍어서 맞춘 문항을 🎲 찍맞(단축키 G)으로 표시하고 오답노트에 자동 포함해 복습할 수 있도록 추가했습니다." },
+    { version: "v1.11", title: "재진입 시 기출 재풀이 지원", desc: "누적 풀이 기록과 정답률은 보존하면서, 홈에서 다시 진입하면 답을 가린 채 새로 풀 수 있도록 개선했습니다." },
+    { version: "v1.10", title: "해설 마크다운 서식 렌더링", desc: "해설의 굵게(**) 및 코드(`) 표기를 실제 서식으로 렌더링하고, '강의록 반영 해설 (2025)' 배지를 구분했습니다." },
+    { version: "v1.9", title: "1·2주차 강의록 13개 반영 (2025년 30문항)", desc: "공식 강의록 근거로 2025년 30문항 해설을 업그레이드하고, 2025-10 및 2025-38 정답을 강의록 원문대로 정정했습니다." },
+    { version: "v1.8", title: "태블릿 가로모드 1단 UI 원복", desc: "시험 적용했던 2단 분할을 해제하고 1단 컴팩트 레이아웃으로 되돌렸으며, 모바일 상단 바 개선은 유지했습니다." },
+    { version: "v1.7", title: "모바일 상단 바 겹침 수정 · 캐시 방지", desc: "휴대폰 화면의 상단 메뉴 겹침을 수정하고, 배포 시 최신 파일이 바로 반영되도록 버전 쿼리를 적용했습니다." },
+    { version: "v1.6", title: "태블릿·모바일 한 화면 최적화", desc: "터치 기기용 컴팩트 문제 카드, 썸네일 높이 조절, 접이식 메모, 하단 고정 네비게이션 바를 추가했습니다." },
+    { version: "v1.5", title: "마우스 측면 뒤로가기 · 버전 표기", desc: "마우스 뒤로가기 버튼으로 홈 화면 복귀를 지원하고, 상단 제목 옆 버전 표기와 프로젝트 히스토리 문서를 추가했습니다." },
+    { version: "v1.4", title: "홈 화면 '출제 현황' 매트릭스 탭 추가", desc: "강의 × 연도별 출제 문항 수와 당시 출제 교수 표를 추가해 셀 클릭 즉시 풀 수 있게 하고, 2021-64 번호 오기를 교정했습니다." },
+    { version: "v1.3", title: "전용 홈 화면(블럭 탐색형 UI) 개편", desc: "강의별·교수별·연도별 블럭 카드와 실시간 검색, 전체 진도율 히어로 카드를 도입했습니다." },
+    { version: "v1.2", title: "전면 무결성 감사 · #7·8 통합 (338문항)", desc: "누락된 2021-18 분리 복원, #7·8 산부인과 강의 통합, 2017–2023 시간표 기준 전 연도 출제 교수를 확정했습니다." },
+    { version: "v1.1", title: "시간표 대조 · 이중 교수명 표기", desc: "2023–2025 공식 시간표로 오분류 50여 건을 교정하고, 출제 당시 교수와 2026 담당 교수를 함께 표기했습니다." },
+    { version: "v1.0", title: "2021–2025 족보 퀴즈 앱 최초 구축", desc: "5개년 기출·이미지 통합, 유사 기출 비교, 이미지 확대, 오답노트·북마크·메모·JSON 백업/복원·다크 모드를 구현했습니다." },
+  ];
   const BASE_QUESTIONS = window.ICM_QUESTIONS || [];
   const TOPICS = window.ICM_TOPICS || [];
   const CLUSTERS = window.ICM_CLUSTERS || [];
@@ -2092,6 +2113,22 @@
 
     $("btnOpenShortcuts").addEventListener("click", () => $("shortcutsModal").classList.remove("hidden"));
 
+    $("btnOpenChangelog").addEventListener("click", (e) => {
+      e.stopPropagation();
+      openChangelogModal();
+    });
+    $("btnOpenChangelog").addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.stopPropagation();
+      }
+    });
+    $("appVersionBadge").addEventListener("click", (e) => {
+      if (currentView === "home") {
+        e.stopPropagation();
+        openChangelogModal();
+      }
+    });
+
     document.querySelectorAll(".modal-close").forEach((btn) => {
       btn.addEventListener("click", () => {
         const target = btn.getAttribute("data-close");
@@ -2237,6 +2274,29 @@
         $("memoTextarea").focus();
       }
     });
+  }
+
+  function renderChangelog() {
+    $("changelogHeaderVer").textContent = APP_VERSION;
+    const list = $("changelogList");
+    list.innerHTML = PATCH_NOTES.map((item) => {
+      const isLatest = item.version === APP_VERSION;
+      return `
+        <li class="changelog-item${isLatest ? " is-latest" : ""}">
+          <div class="changelog-head">
+            <span class="changelog-ver">${escapeHtml(item.version)}</span>
+            ${isLatest ? `<span class="changelog-latest-tag">최신</span>` : ""}
+            <span class="changelog-title">${escapeHtml(item.title)}</span>
+          </div>
+          <p class="changelog-desc">${escapeHtml(item.desc)}</p>
+        </li>
+      `;
+    }).join("");
+  }
+
+  function openChangelogModal() {
+    renderChangelog();
+    $("changelogModal").classList.remove("hidden");
   }
 
   function escapeHtml(str) {

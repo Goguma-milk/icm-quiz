@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const APP_VERSION = "v1.16";
+  const APP_VERSION = "v1.17";
   const CORE_CACHE_NAME = "icm-quiz-core-" + APP_VERSION;
   const MEDIA_CACHE_NAME = "icm-quiz-media-v1";
   const BASE_QUESTIONS = window.ICM_QUESTIONS || [];
